@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corriger le buffering sur Apple TV : guide pas à pas | iptvplayermax</title>
+<meta name="description" content="Solutions au buffering de la TV en direct sur Apple TV : les réglages de l’appareil à modifier, puis un diagnostic gratuit en 1 minute.">
+<link rel="canonical" href="https://www.YOURDOMAIN.com/fr/guides/buffering/apple-tv">
+<meta property="og:title" content="Corriger le buffering sur Apple TV : guide pas à pas">
+<meta property="og:description" content="Solutions au buffering de la TV en direct sur Apple TV : les réglages de l’appareil à modifier, puis un diagnostic gratuit en 1 minute.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/fr/tools/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Encore du buffering après ces réglages sur Apple TV?","acceptedAnswer":{"@type":"Answer","text":"Alors la source est sans doute saturée à ce moment-là. Essayez un autre flux ou une qualité plus basse. Si tout coupe en même temps, appelez votre fournisseur internet."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides appareils","item":"https://www.YOURDOMAIN.com/fr/guides"},{"@type":"ListItem","position":2,"name":"Corriger le buffering sur Apple TV : guide pas à pas","item":"https://www.YOURDOMAIN.com/fr/guides/buffering/apple-tv"}]}</script>
+<!--i18n-->
+<link rel="alternate" hreflang="en" href="https://www.YOURDOMAIN.com/guides/buffering/apple-tv">
+<link rel="alternate" hreflang="fr" href="https://www.YOURDOMAIN.com/fr/guides/buffering/apple-tv">
+<link rel="alternate" hreflang="ar" href="https://www.YOURDOMAIN.com/ar/guides/buffering/apple-tv">
+<link rel="alternate" hreflang="es" href="https://www.YOURDOMAIN.com/es/guides/buffering/apple-tv">
+<link rel="alternate" hreflang="de" href="https://www.YOURDOMAIN.com/de/guides/buffering/apple-tv">
+<link rel="alternate" hreflang="x-default" href="https://www.YOURDOMAIN.com/guides/buffering/apple-tv">
+<style>.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>
+<!--/i18n-->
+</head>
+<body>
+<header class="band">
+  <nav class="in nav" aria-label="Principal">
+    <a class="logo" href="/fr"><i aria-hidden="true"></i>iptvplayermax</a>
+    <a class="btn btn-solid btn-sm" href="https://iptvplayermax.com/">Obtenir le lecteur</a>
+  </nav>
+</header>
+<main class="band"><div class="in">
+<nav class="page-top crumbs" aria-label="Fil d’Ariane"><a href="/fr/guides">Guides appareils</a> › Apple TV</nav>
+<article class="guide">
+<h1>Corriger le buffering sur Apple TV : guide pas à pas</h1>
+<h2>Solutions pour cet appareil</h2>
+<ol>
+<li><b>Activez Adapter le contenu.</b> Réglages › Vidéo et audio › Adapter le contenu › Adapter la fréquence d’images. Cela supprime les saccades qui ressemblent à du buffering sur le sport en 50 i/s.</li>
+<li><b>Redémarrez le boîtier.</b> Réglages › Système › Redémarrer.</li>
+<li><b>Utilisez le port Ethernet.</b> La plupart des Apple TV 4K en ont un. Le modèle 2022 Wi-Fi seul de 64 Go n’en a pas.</li>
+</ol>
+<h2>Bon à savoir</h2>
+<p>Si une seule application coupe alors que les autres fonctionnent bien, le problème vient de la source, pas de votre Apple TV.</p>
+<h2>Ensuite, vérifiez votre connexion</h2>
+<p>La plupart du buffering vient de la connexion, pas de l’appareil. Lancez le diagnostic ci-dessous au moment où ça coupe, depuis le même appareil.</p>
+</article>
+<section class="tool" id="buffering" aria-labelledby="t1">
+    <div class="tool-head"><span class="eyebrow">Outil gratuit</span><h2 id="t1">Diagnostic des coupures</h2><p class="muted">Décrivez votre installation. Nous classons les causes les plus probables, en commençant par celle à corriger en premier.</p></div>
+    <div class="cols">
+      <form id="buf-form">
+        <label for="buf-speed">Votre débit descendant (Mbit/s)<span class="hint">Faites un test sur fast.com depuis l’appareil sur lequel vous regardez, au moment où ça coupe.</span><input id="buf-speed" type="number" min="0" step="1" value="18" inputmode="decimal"></label>
+        <fieldset><legend>Connexion</legend><div class="chips">
+          <label><input type="radio" name="conn" value="eth"><span>Câble Ethernet</span></label>
+          <label><input type="radio" name="conn" value="wifi5"><span>Wi-Fi 5 GHz</span></label>
+          <label><input type="radio" name="conn" value="wifi24" checked><span>Wi-Fi 2,4 GHz / je ne sais pas</span></label>
+          <label><input type="radio" name="conn" value="mobile"><span>4G / 5G</span></label>
+        </div></fieldset>
+        <fieldset><legend>Qualité de visionnage</legend><div class="chips">
+          <label><input type="radio" name="bq" value="SD"><span>SD</span></label>
+          <label><input type="radio" name="bq" value="HD"><span>HD</span></label>
+          <label><input type="radio" name="bq" value="FHD" checked><span>Full HD</span></label>
+          <label><input type="radio" name="bq" value="4K"><span>4K</span></label>
+        </div></fieldset>
+        <fieldset><legend>Quand est-ce que ça coupe ?</legend><div class="chips">
+          <label><input type="radio" name="when" value="always"><span>Tout le temps</span></label>
+          <label><input type="radio" name="when" value="evening"><span>Seulement le soir</span></label>
+          <label><input type="radio" name="when" value="matches" checked><span>Pendant les grands matchs</span></label>
+          <label><input type="radio" name="when" value="channels"><span>Seulement certaines chaînes</span></label>
+          <label><input type="radio" name="when" value="later"><span>Après 20 minutes ou plus</span></label>
+        </div></fieldset>
+        <fieldset><legend>Appareil</legend><div class="chips">
+          <label><input type="radio" name="dev" value="tv"><span>Appli Smart TV</span></label>
+          <label><input type="radio" name="dev" value="stick" checked><span>Clé de streaming</span></label>
+          <label><input type="radio" name="dev" value="box"><span>Box Android</span></label>
+          <label><input type="radio" name="dev" value="phone"><span>Téléphone / tablette</span></label>
+          <label><input type="radio" name="dev" value="pc"><span>Ordinateur</span></label>
+        </div></fieldset>
+        <fieldset><legend>D’autres personnes utilisent internet en même temps ?</legend><div class="chips">
+          <label><input type="radio" name="others" value="yes" checked><span>Oui, souvent</span></label>
+          <label><input type="radio" name="others" value="no"><span>Non, surtout moi</span></label>
+        </div></fieldset>
+      </form>
+      <div class="out" aria-live="polite"><h3>Causes les plus probables</h3><div id="buf-out" style="display:grid;gap:10px"></div></div>
+    </div>
+    <div class="cta"><p>iptvplayermax vous permet d’augmenter le tampon et de changer de décodeur en deux clics.</p><a class="btn btn-solid btn-sm" href="https://iptvplayermax.com/">Essayer le lecteur</a></div>
+  </section>
+<section class="about" aria-label="Questions">
+<div><h3>Encore du buffering après ces réglages sur Apple TV?</h3><p>Alors la source est sans doute saturée à ce moment-là. Essayez un autre flux ou une qualité plus basse. Si tout coupe en même temps, appelez votre fournisseur internet.</p></div>
+</section>
+<section class="more" aria-labelledby="rel-h"><h2 id="rel-h">Le même guide pour d’autres appareils</h2>
+<ul class="links"><li><a href="/fr/guides/buffering/fire-tv-stick">Fire TV Stick</a></li><li><a href="/fr/guides/buffering/roku">Roku</a></li><li><a href="/fr/guides/buffering/samsung-tv">Samsung TV</a></li><li><a href="/fr/guides/buffering/lg-tv">LG TV</a></li><li><a href="/fr/guides/buffering/android-tv-box">Android TV Box</a></li></ul>
+<p><a href="/fr/tools/iptv-buffering-fix">Ouvrir le diagnostic de buffering complet</a></p></section>
+</div></main>
+<footer class="band"><div class="in"><span>iptvplayermax est un lecteur multimédia. Il ne fournit, ne vend et n’inclut aucune chaîne ni aucun contenu.</span><span><a href="/fr/terms">Conditions</a> · <a href="/fr/privacy">Confidentialité</a></span></div><!--i18n--><nav class="langs" aria-label="Language"><a href="/guides/buffering/apple-tv" hreflang="en" lang="en">English</a><a href="/fr/guides/buffering/apple-tv" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="/ar/guides/buffering/apple-tv" hreflang="ar" lang="ar">العربية</a><a href="/es/guides/buffering/apple-tv" hreflang="es" lang="es">Español</a><a href="/de/guides/buffering/apple-tv" hreflang="de" lang="de">Deutsch</a></nav><!--/i18n--></footer>
+<script src="/fr/tools/tools.js"></script>
+</body>
+</html>

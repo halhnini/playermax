@@ -1,0 +1,516 @@
+<title>iptvplayermax Tools</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Free streaming tools: fix buffering, calculate the internet speed you need, validate an M3U playlist, format a MAC address, convert match kick-off times and pick the right device.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: brand-dark hub. Grid of 6 tool cards on top, the selected tool opens below as a focused panel. */
+:root{
+  --bg:#050605; --surface:#0e110d; --surface-2:#161a14; --fg:#f3f6ef; --muted:#a3ab9c; --line:#262c22;
+  --accent:#9ef01a; --accent-ink:#0a0f03; --bad:#ff7a6b; --warn:#f2c46b; --good:#9ef01a;
+  --display:"MuseoModerno","Trebuchet MS",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
+.band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.in{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw,3rem)} h2{font-size:clamp(1.5rem,3vw,2rem)} h3{font-size:1.1rem}
+p{margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.eyebrow{font:600 .76rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.mono{font-family:var(--mono)}
+
+header.band{border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.logo{font:700 1.3rem var(--display);color:var(--fg);text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo i{width:26px;height:26px;border-radius:7px;background:var(--accent);display:grid;place-items:center}
+.logo i::after{content:"";border-left:9px solid var(--accent-ink);border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .95rem var(--body);text-decoration:none;border-radius:999px;padding:11px 22px;border:2px solid var(--accent);cursor:pointer;background:transparent;color:var(--accent)}
+.btn-solid{background:var(--accent);color:var(--accent-ink)}
+.btn-sm{padding:7px 14px;font-size:.85rem}
+
+.hero{padding-block:48px 28px;display:grid;gap:12px}
+.hero p{max-width:60ch;color:var(--muted);font-size:1.08rem}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-bottom:40px}
+.card{display:grid;gap:8px;align-content:start;text-decoration:none;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card[aria-current="page"]{border-color:var(--accent);background:var(--surface-2)}
+.card svg{width:28px;height:28px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);font-size:.92rem}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.grid{grid-template-columns:1fr}}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:22px;margin-bottom:56px;scroll-margin-top:16px}
+.tool-head{display:grid;gap:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.cols>*{min-width:0}
+@media (max-width:820px){.cols{grid-template-columns:1fr}.tool{padding:20px}}
+form,.form{display:grid;gap:16px}
+label{font-weight:600;font-size:.92rem;display:grid;gap:6px}
+.hint{font-weight:400;color:var(--muted);font-size:.84rem}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+textarea{font-family:var(--mono);font-size:.82rem;min-height:220px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+legend{font-weight:600;font-size:.92rem;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{font-weight:500;display:block}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;background:var(--bg)}
+.chips input:checked+span{border-color:var(--accent);color:var(--accent);background:rgba(158,240,26,.08)}
+.chips input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+
+.out{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:14px}
+.big{font:700 2.2rem var(--display);color:var(--accent);font-variant-numeric:tabular-nums;line-height:1}
+.kv{display:grid;grid-template-columns:1fr auto;gap:8px 16px;font-variant-numeric:tabular-nums}
+.kv dt{color:var(--muted)} .kv dd{margin:0;font-weight:600;text-align:end}
+.result{display:grid;gap:4px;padding:14px;border-radius:10px;border:1px solid var(--line);border-inline-start:4px solid var(--muted)}
+.result.high{border-inline-start-color:var(--bad)} .result.med{border-inline-start-color:var(--warn)} .result.low{border-inline-start-color:var(--good)}
+.result p{color:var(--muted);font-size:.93rem}
+.pill{font:600 .7rem var(--body);letter-spacing:.08em;text-transform:uppercase;justify-self:start;padding:3px 8px;border-radius:4px;background:var(--surface-2)}
+.high .pill{color:var(--bad)} .med .pill{color:var(--warn)} .low .pill{color:var(--good)}
+.row-screen{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}
+.row-screen .x{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;width:36px;height:40px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:500}
+.tablewrap{overflow-x:auto}
+.issues{display:grid;gap:6px;max-height:280px;overflow:auto;font-size:.88rem}
+.issues li{color:var(--muted)}
+.copyrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fmt{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}
+.fmt code{font:500 1.05rem var(--mono);overflow-wrap:anywhere}
+.note{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:linear-gradient(160deg,#141b0d,#0a0d08);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+footer.band{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.86rem}
+footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+
+<header class="band">
+  <nav class="in nav" aria-label="Main">
+    <a class="logo" href="/"><i aria-hidden="true"></i>iptvplayermax</a>
+    <a class="btn btn-solid btn-sm" href="https://iptvplayermax.com/">Get the player</a>
+  </nav>
+</header>
+
+<main class="band">
+<div class="in">
+  <section class="hero">
+    <span class="eyebrow">Free tools</span>
+    <h1>Fix your stream before it ruins the match</h1>
+    <p>Six free tools to diagnose buffering, size your connection, check your playlist and set up your device. Everything runs in your browser. Nothing you type is sent anywhere.</p>
+  </section>
+
+  <nav class="grid" aria-label="Tools">
+    <a class="card" href="#buffering"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg><h3>Buffering diagnostic</h3><p>Answer 6 questions, get the likely cause and the fix.</p></a>
+    <a class="card" href="#bandwidth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M2 9a14 14 0 0 1 20 0"/></svg><h3>Speed &amp; data calculator</h3><p>How many Mbps and GB per month your screens need.</p></a>
+    <a class="card" href="#m3u"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><h3>M3U playlist checker</h3><p>Find broken lines, duplicates and missing EPG ids.</p></a>
+    <a class="card" href="#mac"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><h3>MAC address formatter</h3><p>Format and check a MAC, and find it on your device.</p></a>
+    <a class="card" href="#match-times"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Match time converter</h3><p>Kick-off time in your time zone, for any league.</p></a>
+    <a class="card" href="#device"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Which device?</h3><p>The best streaming setup for your TV and budget.</p></a>
+  </nav>
+
+  <!-- 1. Buffering -->
+  <section class="tool" id="buffering" aria-labelledby="t1" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 1</span><h2 id="t1">Buffering diagnostic</h2><p class="muted">Tell us about your setup. We rank the most likely causes, starting with the one to fix first.</p></div>
+    <div class="cols">
+      <form id="buf-form">
+        <label for="buf-speed">Your download speed (Mbps)<span class="hint">Run a test on fast.com from the device you watch on, at the time it buffers.</span><input id="buf-speed" type="number" min="0" step="1" value="18" inputmode="decimal"></label>
+        <fieldset><legend>Connection</legend><div class="chips">
+          <label><input type="radio" name="conn" value="eth"><span>Ethernet cable</span></label>
+          <label><input type="radio" name="conn" value="wifi5"><span>Wi-Fi 5 GHz</span></label>
+          <label><input type="radio" name="conn" value="wifi24" checked><span>Wi-Fi 2.4 GHz / not sure</span></label>
+          <label><input type="radio" name="conn" value="mobile"><span>4G / 5G</span></label>
+        </div></fieldset>
+        <fieldset><legend>Quality you watch in</legend><div class="chips">
+          <label><input type="radio" name="bq" value="SD"><span>SD</span></label>
+          <label><input type="radio" name="bq" value="HD"><span>HD</span></label>
+          <label><input type="radio" name="bq" value="FHD" checked><span>Full HD</span></label>
+          <label><input type="radio" name="bq" value="4K"><span>4K</span></label>
+        </div></fieldset>
+        <fieldset><legend>When does it buffer?</legend><div class="chips">
+          <label><input type="radio" name="when" value="always"><span>All the time</span></label>
+          <label><input type="radio" name="when" value="evening"><span>Evenings only</span></label>
+          <label><input type="radio" name="when" value="matches" checked><span>During big matches</span></label>
+          <label><input type="radio" name="when" value="channels"><span>Only some channels</span></label>
+          <label><input type="radio" name="when" value="later"><span>After 20+ minutes</span></label>
+        </div></fieldset>
+        <fieldset><legend>Device</legend><div class="chips">
+          <label><input type="radio" name="dev" value="tv"><span>Smart TV app</span></label>
+          <label><input type="radio" name="dev" value="stick" checked><span>Streaming stick</span></label>
+          <label><input type="radio" name="dev" value="box"><span>Android box</span></label>
+          <label><input type="radio" name="dev" value="phone"><span>Phone / tablet</span></label>
+          <label><input type="radio" name="dev" value="pc"><span>Computer</span></label>
+        </div></fieldset>
+        <fieldset><legend>Others using the internet at the same time?</legend><div class="chips">
+          <label><input type="radio" name="others" value="yes" checked><span>Yes, often</span></label>
+          <label><input type="radio" name="others" value="no"><span>No, mostly me</span></label>
+        </div></fieldset>
+      </form>
+      <div class="out" aria-live="polite"><h3>Most likely causes</h3><div id="buf-out" style="display:grid;gap:10px"></div></div>
+    </div>
+    <div class="cta"><p>iptvplayermax lets you raise the buffer size and switch decoders in two taps.</p><a class="btn btn-solid btn-sm" href="https://iptvplayermax.com/">Try the player</a></div>
+  </section>
+
+  <!-- 2. Bandwidth -->
+  <section class="tool" id="bandwidth" aria-labelledby="t2" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 2</span><h2 id="t2">Speed &amp; data calculator</h2><p class="muted">Add every screen that can stream at the same time.</p></div>
+    <div class="cols">
+      <div class="form">
+        <div id="bw-screens" style="display:grid;gap:10px"></div>
+        <button class="btn btn-sm" type="button" id="bw-add" style="justify-self:start">+ Add a screen</button>
+        <label for="bw-hours">Hours of streaming per day, per screen<input id="bw-hours" type="number" min="0" max="24" step="0.5" value="3"></label>
+      </div>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Recommended minimum speed</p><p class="big" id="bw-speed"></p></div>
+        <dl class="kv">
+          <dt>Peak stream load</dt><dd id="bw-load"></dd>
+          <dt>Data per day</dt><dd id="bw-day"></dd>
+          <dt>Data per month (30 days)</dt><dd id="bw-month"></dd>
+        </dl>
+        <p class="note">Based on typical bitrates: SD 3 Mbps, HD 5, Full HD 8, 4K 20, plus 50% headroom so live streams don't stall. Your provider's streams may use more or less.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. M3U -->
+  <section class="tool" id="m3u" aria-labelledby="t3" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 3</span><h2 id="t3">M3U playlist checker</h2><p class="muted">Paste the playlist your provider gave you, or open the file. It is read in your browser only and never uploaded.</p></div>
+    <div class="cols">
+      <div class="form">
+        <label for="m3u-file">Open a .m3u / .m3u8 file<input id="m3u-file" type="file" accept=".m3u,.m3u8,.txt,audio/x-mpegurl"></label>
+        <label for="m3u-text">Or paste it here<textarea id="m3u-text" spellcheck="false"></textarea></label>
+        <div class="copyrow"><button class="btn btn-solid btn-sm" type="button" id="m3u-run">Check playlist</button><button class="btn btn-sm" type="button" id="m3u-sample">Load example</button></div>
+      </div>
+      <div class="out" aria-live="polite" id="m3u-out"><p class="muted">Results appear here.</p></div>
+    </div>
+  </section>
+
+  <!-- 4. MAC -->
+  <section class="tool" id="mac" aria-labelledby="t4" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 4</span><h2 id="t4">MAC address formatter</h2><p class="muted">Type it any way you like. We clean it up and check it.</p></div>
+    <div class="cols">
+      <div class="form">
+        <label for="mac-in">MAC address<input id="mac-in" class="mono" value="001a2b3c4d5e" autocomplete="off" spellcheck="false"></label>
+        <div class="out" aria-live="polite" id="mac-out"></div>
+      </div>
+      <div class="out">
+        <h3>Where to find it</h3>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Device</th><th>Path</th></tr></thead>
+          <tbody>
+            <tr><td>Player app (any device)</td><td>Shown on the app's start or settings screen. Use this one first.</td></tr>
+            <tr><td>Samsung TV</td><td>Settings › Support › About This TV</td></tr>
+            <tr><td>LG TV</td><td>Settings › Support › TV Information</td></tr>
+            <tr><td>Fire TV</td><td>Settings › My Fire TV › About › Network</td></tr>
+            <tr><td>Android / Google TV</td><td>Settings › System › About › Status</td></tr>
+            <tr><td>MAG box</td><td>Sticker under the box, or Settings › System info</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Match times -->
+  <section class="tool" id="match-times" aria-labelledby="t5" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 5</span><h2 id="t5">Match time converter</h2><p class="muted">Enter the official kick-off time in the league's local time. We show it in yours, daylight saving included.</p></div>
+    <div class="cols">
+      <form id="mt-form">
+        <label for="mt-league">Competition<select id="mt-league"></select></label>
+        <label for="mt-date">Match date<input id="mt-date" type="date"></label>
+        <label for="mt-time">Kick-off, league local time<input id="mt-time" type="time" value="21:00"></label>
+        <label for="mt-mine">Your time zone<select id="mt-mine"></select></label>
+      </form>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Kick-off for you</p><p class="big" id="mt-big"></p><p class="muted" id="mt-day"></p></div>
+        <div class="tablewrap"><table><thead><tr><th>City</th><th>Kick-off</th></tr></thead><tbody id="mt-table"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Device -->
+  <section class="tool" id="device" aria-labelledby="t6" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 6</span><h2 id="t6">Which device should I use?</h2><p class="muted">Three questions, one clear recommendation.</p></div>
+    <div class="cols">
+      <form id="dv-form">
+        <fieldset><legend>Your TV</legend><div class="chips">
+          <label><input type="radio" name="tv" value="sl" checked><span>Samsung or LG smart TV</span></label>
+          <label><input type="radio" name="tv" value="atv"><span>Android / Google TV</span></label>
+          <label><input type="radio" name="tv" value="other"><span>Other smart TV</span></label>
+          <label><input type="radio" name="tv" value="none"><span>Not a smart TV</span></label>
+        </div></fieldset>
+        <fieldset><legend>What matters most?</legend><div class="chips">
+          <label><input type="radio" name="prio" value="simple" checked><span>Simple to use</span></label>
+          <label><input type="radio" name="prio" value="stable"><span>Stable live sport</span></label>
+          <label><input type="radio" name="prio" value="4k"><span>Best 4K picture</span></label>
+          <label><input type="radio" name="prio" value="travel"><span>Watch on the go</span></label>
+        </div></fieldset>
+        <fieldset><legend>Budget for new hardware</legend><div class="chips">
+          <label><input type="radio" name="budget" value="0" checked><span>Nothing</span></label>
+          <label><input type="radio" name="budget" value="low"><span>Small</span></label>
+          <label><input type="radio" name="budget" value="mid"><span>Medium</span></label>
+        </div></fieldset>
+      </form>
+      <div class="out" aria-live="polite" id="dv-out"></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="band"><div class="in"><span>iptvplayermax is a media player. It does not provide, sell or include any channels or content.</span><span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></span></div></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const radio = (form, name) => form.querySelector(`input[name="${name}"]:checked`).value;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const fmt = (n, d = 1) => n.toLocaleString("en-US", { maximumFractionDigits: d });
+
+/* ---------- shared bitrates ---------- */
+const BITRATE = { SD: 3, HD: 5, FHD: 8, "4K": 20 };   // Mbps, typical
+const HEADROOM = 1.5;
+const gbPerHour = mbps => mbps * 3600 / 8 / 1000;     // decimal GB
+console.assert(gbPerHour(5) === 2.25, "GB/hour");
+
+/* ---------- 1. buffering ---------- */
+function diagnose(i) {
+  const need = BITRATE[i.q] * HEADROOM, r = [];
+  const fits = Object.keys(BITRATE).filter(q => BITRATE[q] * HEADROOM <= i.speed).pop();
+  if (i.speed < need) r.push({ s: 3, t: `Your connection is too slow for ${i.q}`, d: `${i.q} needs about ${fmt(need, 0)} Mbps. You have ${fmt(i.speed, 0)}. ${fits ? `Switch to ${fits} for a stable picture, or upgrade your plan.` : "Even SD will struggle. Check your internet plan with your provider."}` });
+  if (i.others === "yes" && i.speed < need * 2) r.push({ s: 2, t: "Other devices are eating your bandwidth", d: "Downloads, game updates and video calls share the same line. Pause them during matches, or turn on QoS in your router and give priority to the TV." });
+  if (i.conn === "wifi24") r.push({ s: 2, t: "2.4 GHz Wi-Fi is crowded and slow", d: "Connect to your router's 5 GHz network, or better, use an Ethernet cable. On a stick, a small Ethernet adapter fixes most drops." });
+  if (i.conn === "mobile") r.push({ s: 2, t: "Mobile data speed changes all the time", d: "4G and 5G speeds drop when the cell is busy. Raise the buffer size in your player and prefer Wi-Fi for live sport." });
+  if (i.when === "evening") r.push({ s: 2, t: "Your internet provider is congested at peak hours", d: "Run a speed test at 9 pm and compare with the morning. If it drops a lot, contact your provider with both results." });
+  if (i.when === "matches") r.push({ s: 2, t: "The stream source is overloaded during big events", d: "When millions watch at once, the problem is often upstream, not in your home. Raise the player buffer to 10 to 15 seconds and contact your content provider." });
+  if (i.when === "channels") r.push({ s: 3, t: "The problem is those channels, not your setup", d: "If other channels play fine, the source of those streams is weak. Report the exact channel names to your content provider." });
+  if (i.when === "later") r.push({ s: 2, t: "Your device is overheating or running out of memory", d: "Restart it, clear the app cache and close other apps. Sticks behind the TV get hot: an HDMI extender cable gives them air." });
+  if (i.conn === "wifi5" && i.dev === "stick") r.push({ s: 1, t: "Stick Wi-Fi antennas are small", d: "Move the router closer or add an Ethernet adapter if drops continue." });
+  if (i.q === "4K" && (i.dev === "phone" || i.dev === "stick")) r.push({ s: 1, t: "4K may be more than your device handles well", d: "Some phones and older sticks decode 4K poorly. Try Full HD: on most screens under 55 inches you won't see the difference." });
+  r.push({ s: 1, t: "Tune your player settings", d: "Increase the buffer size, try switching between hardware and software decoder, and keep the app updated." });
+  return r.sort((a, b) => b.s - a.s).slice(0, 4);
+}
+console.assert(diagnose({ speed: 5, q: "4K", conn: "eth", when: "always", dev: "pc", others: "no" })[0].t.includes("too slow"), "slow first");
+function runBuf() {
+  const f = $("buf-form");
+  const res = diagnose({ speed: +$("buf-speed").value || 0, conn: radio(f, "conn"), q: radio(f, "bq"), when: radio(f, "when"), dev: radio(f, "dev"), others: radio(f, "others") });
+  const lab = { 3: ["high", "Fix first"], 2: ["med", "Likely"], 1: ["low", "Worth a try"] };
+  $("buf-out").innerHTML = res.map(x => `<div class="result ${lab[x.s][0]}"><span class="pill">${lab[x.s][1]}</span><h3>${x.t}</h3><p>${x.d}</p></div>`).join("");
+}
+$("buf-form").addEventListener("input", runBuf);
+
+/* ---------- 2. bandwidth ---------- */
+let screens = ["FHD", "HD"];
+function calcBandwidth(list, hours) {
+  const load = list.reduce((s, q) => s + BITRATE[q], 0);
+  return { load, speed: Math.ceil(load * HEADROOM), day: gbPerHour(load) * hours, month: gbPerHour(load) * hours * 30 };
+}
+console.assert(calcBandwidth(["HD"], 2).month === 135, "bw month");
+function renderScreens() {
+  $("bw-screens").innerHTML = screens.map((q, i) => `<div class="row-screen"><span class="muted">Screen ${i + 1}</span>
+    <select aria-label="Screen ${i + 1} quality" data-i="${i}">${Object.keys(BITRATE).map(k => `<option ${k === q ? "selected" : ""}>${k}</option>`).join("")}</select>
+    <button class="x" type="button" data-rm="${i}" aria-label="Remove screen ${i + 1}" ${screens.length < 2 ? "disabled" : ""}>×</button></div>`).join("");
+  runBw();
+}
+function runBw() {
+  const r = calcBandwidth(screens, +$("bw-hours").value || 0);
+  $("bw-speed").textContent = r.speed + " Mbps";
+  $("bw-load").textContent = r.load + " Mbps";
+  $("bw-day").textContent = fmt(r.day) + " GB";
+  $("bw-month").textContent = fmt(r.month, 0) + " GB";
+}
+$("bw-screens").addEventListener("change", e => { if (e.target.dataset.i) { screens[+e.target.dataset.i] = e.target.value; runBw(); } });
+$("bw-screens").addEventListener("click", e => { if (e.target.dataset.rm) { screens.splice(+e.target.dataset.rm, 1); renderScreens(); } });
+$("bw-add").addEventListener("click", () => { if (screens.length < 8) { screens.push("HD"); renderScreens(); } });
+$("bw-hours").addEventListener("input", runBw);
+
+/* ---------- 3. M3U ---------- */
+const URL_OK = /^(https?|rtmp|rtsp|udp|rtp):\/\/\S+$/i;
+function parseM3U(text) {
+  const lines = text.split(/\r?\n/).map(l => l.trim());
+  const out = { header: lines.find(Boolean) || "", entries: [], issues: [] };
+  out.hasHeader = out.header.startsWith("#EXTM3U");
+  out.epg = (out.header.match(/(?:url-tvg|x-tvg-url)="([^"]+)"/i) || [])[1] || "";
+  let cur = null;
+  lines.forEach((l, idx) => {
+    const n = idx + 1;
+    if (!l || l.startsWith("#EXTM3U")) return;
+    if (l.startsWith("#EXTINF")) {
+      if (cur) out.issues.push(`Line ${cur.line}: "${cur.name}" has no stream URL`);
+      const attrs = {}; for (const m of l.matchAll(/([\w-]+)="([^"]*)"/g)) attrs[m[1].toLowerCase()] = m[2];
+      cur = { line: n, raw: l, name: (l.split(",").pop() || "").trim() || "(no name)", attrs };
+    } else if (l.startsWith("#")) {
+      if (cur && l.startsWith("#EXTGRP:")) cur.attrs["group-title"] ||= l.slice(8).trim();
+      if (cur) cur.extra = (cur.extra || []).concat(l);
+    } else if (cur) {
+      cur.url = l; cur.urlOk = URL_OK.test(l);
+      if (!cur.urlOk) out.issues.push(`Line ${n}: "${cur.name}" has an invalid URL`);
+      out.entries.push(cur); cur = null;
+    } else out.issues.push(`Line ${n}: URL without an #EXTINF line above it`);
+  });
+  if (cur) out.issues.push(`Line ${cur.line}: "${cur.name}" has no stream URL`);
+  const seenU = new Map(), seenN = new Map();
+  out.entries.forEach(e => { seenU.set(e.url, (seenU.get(e.url) || 0) + 1); seenN.set(e.name.toLowerCase(), (seenN.get(e.name.toLowerCase()) || 0) + 1); });
+  out.dupUrls = [...seenU.values()].reduce((s, c) => s + c - 1, 0);
+  out.dupNames = [...seenN.entries()].filter(([, c]) => c > 1).length;
+  out.noTvgId = out.entries.filter(e => !e.attrs["tvg-id"]).length;
+  out.noLogo = out.entries.filter(e => !e.attrs["tvg-logo"]).length;
+  out.groups = out.entries.reduce((m, e) => { const g = e.attrs["group-title"] || "(no group)"; m[g] = (m[g] || 0) + 1; return m; }, {});
+  return out;
+}
+function cleanM3U(p) {
+  const seen = new Set(), keep = p.entries.filter(e => e.urlOk && !seen.has(e.url) && seen.add(e.url));
+  return [p.hasHeader ? p.header : "#EXTM3U", ...keep.flatMap(e => [e.raw, ...(e.extra || []), e.url])].join("\n") + "\n";
+}
+const SAMPLE = `#EXTM3U url-tvg="https://example.com/epg.xml"
+#EXTINF:-1 tvg-id="news.one" tvg-logo="https://example.com/n1.png" group-title="News",News One
+https://example.com/live/news1.m3u8
+#EXTINF:-1 tvg-id="" group-title="News",News Two
+https://example.com/live/news2.m3u8
+#EXTINF:-1 tvg-id="sport.one" group-title="Sport",Sport One
+https://example.com/live/sport1.m3u8
+#EXTINF:-1 tvg-id="sport.one" group-title="Sport",Sport One
+https://example.com/live/sport1.m3u8
+#EXTINF:-1 group-title="Sport",Sport Two
+example.com/live/sport2
+#EXTINF:-1 group-title="Kids",Kids One`;
+{ const t = parseM3U(SAMPLE); console.assert(t.entries.length === 5 && t.dupUrls === 1 && t.issues.length === 2 && t.noTvgId === 2 && cleanM3U(t).split("\n").filter(l => l.startsWith("http")).length === 3, "m3u parse"); }
+let lastClean = "";
+function runM3U() {
+  const text = $("m3u-text").value;
+  if (!text.trim()) { $("m3u-out").innerHTML = '<p class="muted">Paste a playlist or open a file first.</p>'; return; }
+  const p = parseM3U(text); lastClean = cleanM3U(p);
+  const bad = p.entries.filter(e => !e.urlOk).length;
+  const removed = p.entries.length - lastClean.split("\n").filter(l => l && !l.startsWith("#")).length;
+  const groups = Object.entries(p.groups).sort((a, b) => b[1] - a[1]);
+  $("m3u-out").innerHTML = `
+    <div><p class="muted">Channels found</p><p class="big">${p.entries.length.toLocaleString("en-US")}</p></div>
+    <dl class="kv">
+      <dt>#EXTM3U header</dt><dd>${p.hasHeader ? "OK" : "Missing"}</dd>
+      <dt>EPG guide link</dt><dd>${p.epg ? "Found" : "Missing"}</dd>
+      <dt>Groups</dt><dd>${groups.length}</dd>
+      <dt>Duplicate streams</dt><dd>${p.dupUrls}</dd>
+      <dt>Names used twice or more</dt><dd>${p.dupNames}</dd>
+      <dt>Invalid URLs</dt><dd>${bad}</dd>
+      <dt>Missing EPG id (tvg-id)</dt><dd>${p.noTvgId}</dd>
+      <dt>Missing logo</dt><dd>${p.noLogo}</dd>
+    </dl>
+    ${p.issues.length ? `<h3>Problems (${p.issues.length})</h3><ul class="issues">${p.issues.slice(0, 200).map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : '<div class="result low"><span class="pill">Clean</span><p>No broken lines found.</p></div>'}
+    <div class="tablewrap"><table><thead><tr><th>Group</th><th>Channels</th></tr></thead><tbody>${groups.slice(0, 15).map(([g, c]) => `<tr><td>${esc(g)}</td><td>${c}</td></tr>`).join("")}</tbody></table></div>
+    <div class="copyrow"><button class="btn btn-solid btn-sm" type="button" id="m3u-copy">Copy cleaned playlist</button><span class="muted" id="m3u-copied">${removed} entr${removed === 1 ? "y" : "ies"} removed (duplicates and invalid URLs).</span></div>
+    <p class="note">This checks the structure of the file. It does not test whether each stream is online.</p>`;
+}
+$("m3u-run").addEventListener("click", runM3U);
+$("m3u-sample").addEventListener("click", () => { $("m3u-text").value = SAMPLE; runM3U(); });
+$("m3u-file").addEventListener("change", e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => { $("m3u-text").value = r.result; runM3U(); }; r.readAsText(f); });
+$("m3u-out").addEventListener("click", async e => {
+  if (e.target.id !== "m3u-copy") return;
+  try { await navigator.clipboard.writeText(lastClean); $("m3u-copied").textContent = "Copied. Paste it into a new .m3u file."; }
+  catch { $("m3u-text").value = lastClean; $("m3u-text").select(); $("m3u-copied").textContent = "Copy blocked by your browser: the cleaned playlist is now selected in the box, press Ctrl+C."; }
+});
+
+/* ---------- 4. MAC ---------- */
+function parseMac(s) {
+  const hex = s.replace(/[^0-9a-f]/gi, "").toUpperCase();
+  if (hex.length !== 12) return { ok: false, len: hex.length };
+  const pairs = hex.match(/../g), first = parseInt(pairs[0], 16);
+  return { ok: true, colon: pairs.join(":"), dash: pairs.join("-"), plain: hex.toLowerCase(), multicast: !!(first & 1), local: !!(first & 2), zero: /^0+$/.test(hex) };
+}
+console.assert(parseMac("00-1a.2b 3c:4d5e").colon === "00:1A:2B:3C:4D:5E" && parseMac("02aabbccddee").local && !parseMac("123").ok, "mac");
+function runMac() {
+  const m = parseMac($("mac-in").value);
+  if (!m.ok) { $("mac-out").innerHTML = `<div class="result high"><span class="pill">Not valid</span><p>A MAC address has 12 characters (0 to 9, A to F). You typed ${m.len}.</p></div>`; return; }
+  const warn = m.zero ? ["high", "Not valid", "All zeros is not a real device address."]
+    : m.multicast ? ["high", "Not a device address", "This is a group (multicast) address. Check that you copied it correctly."]
+    : m.local ? ["med", "Random address", "This looks like a randomly generated address, common on phones with Wi-Fi privacy on. Use the MAC shown inside the player app instead."]
+    : ["low", "Looks good", "Valid format for a device."];
+  $("mac-out").innerHTML = `<div class="result ${warn[0]}"><span class="pill">${warn[1]}</span><p>${warn[2]}</p></div>` +
+    [["Standard", m.colon], ["With dashes", m.dash], ["Plain", m.plain]].map(([l, v]) => `<div class="fmt"><span class="muted">${l}</span><code>${v}</code><button class="btn btn-sm" type="button" data-copy="${v}">Copy</button></div>`).join("");
+}
+$("mac-in").addEventListener("input", runMac);
+$("mac-out").addEventListener("click", async e => {
+  const v = e.target.dataset.copy; if (!v) return;
+  try { await navigator.clipboard.writeText(v); e.target.textContent = "Copied"; } catch { e.target.textContent = "Select it"; }
+  setTimeout(() => { e.target.textContent = "Copy"; }, 1500);
+});
+
+/* ---------- 5. match times ---------- */
+const LEAGUES = [
+  ["Botola Pro (Morocco)", "Africa/Casablanca"], ["Premier League (England)", "Europe/London"], ["LaLiga (Spain)", "Europe/Madrid"],
+  ["Serie A (Italy)", "Europe/Rome"], ["Bundesliga (Germany)", "Europe/Berlin"], ["Ligue 1 (France)", "Europe/Paris"],
+  ["UEFA Champions League (CET)", "Europe/Paris"], ["Saudi Pro League", "Asia/Riyadh"], ["Egyptian Premier League", "Africa/Cairo"],
+  ["Süper Lig (Turkey)", "Europe/Istanbul"], ["MLS (US Eastern)", "America/New_York"], ["Liga Portugal", "Europe/Lisbon"]
+];
+const CITIES = [["Casablanca", "Africa/Casablanca"], ["Paris", "Europe/Paris"], ["London", "Europe/London"], ["Dubai", "Asia/Dubai"], ["Riyadh", "Asia/Riyadh"], ["Cairo", "Africa/Cairo"], ["New York", "America/New_York"], ["Montreal", "America/Toronto"]];
+function tzOffset(utcMs, tz) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" }).formatToParts(utcMs).map(x => [x.type, x.value]));
+  return Date.UTC(+p.year, p.month - 1, +p.day, +p.hour, +p.minute, +p.second) - utcMs;
+}
+function wallToUtc(date, time, tz) {
+  const [y, mo, d] = date.split("-").map(Number), [h, mi] = time.split(":").map(Number);
+  const guess = Date.UTC(y, mo - 1, d, h, mi);
+  let utc = guess - tzOffset(guess, tz);
+  return guess - tzOffset(utc, tz);   // second pass settles DST edges
+}
+console.assert(new Date(wallToUtc("2026-07-01", "21:00", "Europe/Madrid")).toISOString() === "2026-07-01T19:00:00.000Z", "tz summer");
+console.assert(new Date(wallToUtc("2026-01-15", "20:00", "Europe/London")).toISOString() === "2026-01-15T20:00:00.000Z", "tz winter");
+const showIn = (utc, tz, opt) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, ...opt }).format(utc);
+const ymd = (utc, tz) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(utc);
+function runMt() {
+  const tzL = $("mt-league").value, mine = $("mt-mine").value, date = $("mt-date").value, time = $("mt-time").value;
+  if (!date || !time) return;
+  const utc = wallToUtc(date, time, tzL);
+  $("mt-big").textContent = showIn(utc, mine, { hour: "2-digit", minute: "2-digit" });
+  $("mt-day").textContent = showIn(utc, mine, { weekday: "long", day: "numeric", month: "long" }) + (ymd(utc, mine) !== date ? " (different day from the league date)" : "");
+  $("mt-table").innerHTML = CITIES.map(([c, tz]) => `<tr><td>${c}</td><td>${showIn(utc, tz, { weekday: "short", hour: "2-digit", minute: "2-digit" })}</td></tr>`).join("");
+}
+$("mt-league").innerHTML = LEAGUES.map(([n, tz], i) => `<option value="${tz}" ${i === 0 ? "selected" : ""}>${n}</option>`).join("");
+const myTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+const zoneList = [...new Set([myTz, ...CITIES.map(c => c[1]), ...LEAGUES.map(l => l[1])])];
+$("mt-mine").innerHTML = zoneList.map(z => `<option value="${z}">${z.replace(/_/g, " ")}${z === myTz ? " (detected)" : ""}</option>`).join("");
+$("mt-date").value = new Date().toLocaleDateString("en-CA");
+$("mt-form").addEventListener("input", runMt);
+
+/* ---------- 6. device ---------- */
+// To earn affiliate revenue, add your own links in the "link" fields below.
+function pickDevice(tv, prio, budget) {
+  const tvApp = { t: "Use the app built into your TV", d: "No extra hardware. Install the player from your TV's app store and connect the TV with a cable if you can.", link: "" };
+  const stick = { t: "A 4K streaming stick", d: "Cheap, plugs into HDMI and works on any TV. Add an Ethernet adapter for live sport.", link: "" };
+  const box = { t: "An Android TV / Google TV box with Ethernet", d: "The most stable option for live sport and 4K: more memory, better cooling and a wired connection.", link: "" };
+  const phone = { t: "Your phone or tablet", d: "Watch anywhere, and cast to a TV when you're home.", link: "" };
+  const laptop = { t: "A laptop with an HDMI cable", d: "Zero cost if you already own both. Fine to start, less comfortable every day.", link: "" };
+  if (prio === "travel") return [phone, budget === "0" ? tvApp : stick];
+  if (tv === "sl" || tv === "atv") {
+    if ((prio === "stable" || prio === "4k") && budget === "mid") return [box, tvApp];
+    return [tvApp, budget === "0" ? laptop : stick];
+  }
+  if (budget === "0") return [laptop, phone];
+  if (budget === "mid" || prio === "stable" || prio === "4k") return budget === "low" ? [stick, box] : [box, stick];
+  return [stick, box];
+}
+console.assert(pickDevice("none", "stable", "mid")[0].t.includes("box") && pickDevice("sl", "simple", "0")[0].t.includes("TV"), "device");
+function runDv() {
+  const f = $("dv-form"), [main, alt] = pickDevice(radio(f, "tv"), radio(f, "prio"), radio(f, "budget"));
+  const a = x => x.link ? ` <a href="${x.link}" target="_blank" rel="noopener sponsored">See options</a>` : "";
+  $("dv-out").innerHTML = `<p class="muted">Our pick</p><div class="result low"><h3>${main.t}</h3><p>${main.d}${a(main)}</p></div>
+    <p class="muted">Also good</p><div class="result"><h3>${alt.t}</h3><p>${alt.d}${a(alt)}</p></div>`;
+}
+$("dv-form").addEventListener("input", runDv);
+
+/* ---------- routing ---------- */
+const TOOLS = ["buffering", "bandwidth", "m3u", "mac", "match-times", "device"];
+function route() {
+  const id = TOOLS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "buffering";
+  TOOLS.forEach(t => { $(t).hidden = t !== id; });
+  document.querySelectorAll(".card").forEach(c => c.getAttribute("href") === "#" + id ? c.setAttribute("aria-current", "page") : c.removeAttribute("aria-current"));
+  if (location.hash) $(id).scrollIntoView({ block: "start" });
+}
+window.addEventListener("hashchange", route);
+
+runBuf(); renderScreens(); runMac(); runMt(); runDv(); route();
+</script>

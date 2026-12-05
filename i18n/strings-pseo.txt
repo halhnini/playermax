@@ -1,0 +1,503 @@
+== PSEO GUIDES (build-pseo.mjs). Same format as strings.txt. Device names stay in English.
+
+Device Guides: MAC Address and Buffering Fixes
+Guides appareils : adresse MAC et solutions au buffering
+أدلة الأجهزة: عنوان MAC وحلول التقطيع
+Guías por dispositivo: dirección MAC y soluciones al buffering
+Geräte-Anleitungen: MAC-Adresse finden und Ruckeln beheben
+
+Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.
+Guides pas à pas pour Samsung, LG, Fire TV, Android TV, Apple TV, Roku et d’autres : trouvez l’adresse MAC et stoppez le buffering.
+أدلة خطوة بخطوة لأجهزة Samsung وLG وFire TV وAndroid TV وApple TV وRoku وغيرها: اعثر على عنوان MAC وأوقف التقطيع.
+Guías paso a paso para Samsung, LG, Fire TV, Android TV, Apple TV, Roku y más: encuentra la dirección MAC y acaba con el buffering.
+Schritt-für-Schritt-Anleitungen für Samsung, LG, Fire TV, Android TV, Apple TV, Roku und mehr: MAC-Adresse finden und Ruckeln stoppen.
+
+Device guides
+Guides appareils
+أدلة الأجهزة
+Guías por dispositivo
+Geräte-Anleitungen
+
+Find the MAC address
+Trouver l’adresse MAC
+العثور على عنوان MAC
+Encontrar la dirección MAC
+MAC-Adresse finden
+
+Fix buffering
+Corriger le buffering
+إصلاح التقطيع
+Solucionar el buffering
+Ruckeln beheben
+
+Same guide for other devices
+Le même guide pour d’autres appareils
+نفس الدليل لأجهزة أخرى
+La misma guía para otros dispositivos
+Dieselbe Anleitung für andere Geräte
+
+How to Find the MAC Address on
+Trouver l’adresse MAC sur
+كيفية العثور على عنوان MAC على
+Cómo encontrar la dirección MAC en
+So findest du die MAC-Adresse auf
+
+Where to find the MAC address on
+Où trouver l’adresse MAC sur
+أين تجد عنوان MAC على
+Dónde encontrar la dirección MAC en
+Wo du die MAC-Adresse findest auf
+
+, with the exact menu path and a free checker to format it for your player app.
+, avec le chemin exact dans les menus et un vérificateur gratuit pour la formater pour votre application.
+، مع المسار الدقيق في القوائم وأداة مجانية لتنسيقه لتطبيق المشغل.
+, con la ruta exacta del menú y un verificador gratuito para darle formato en tu app.
+, mit dem genauen Menüpfad und einem kostenlosen Prüfer, der sie für deine Player-App formatiert.
+
+Where is the MAC address on
+Où se trouve l’adresse MAC sur
+أين يوجد عنوان MAC على
+¿Dónde está la dirección MAC en
+Wo ist die MAC-Adresse auf
+
+Is the MAC address the same as the IP address?
+L’adresse MAC est-elle la même chose que l’adresse IP ?
+هل عنوان MAC هو نفسه عنوان IP؟
+¿La dirección MAC es lo mismo que la dirección IP?
+Ist die MAC-Adresse dasselbe wie die IP-Adresse?
+
+No. The MAC is tied to the network chip and does not change. The IP address comes from your router and can change.
+Non. L’adresse MAC est liée à la puce réseau et ne change pas. L’adresse IP vient de votre box et peut changer.
+لا. عنوان MAC مرتبط بشريحة الشبكة ولا يتغير. أما عنوان IP فيمنحه الراوتر ويمكن أن يتغير.
+No. La MAC está ligada al chip de red y no cambia. La IP la asigna tu router y puede cambiar.
+Nein. Die MAC hängt am Netzwerkchip und ändert sich nicht. Die IP-Adresse kommt vom Router und kann sich ändern.
+
+Menu path
+Chemin dans les menus
+المسار في القوائم
+Ruta del menú
+Menüpfad
+
+Other models
+Autres modèles
+طرازات أخرى
+Otros modelos
+Andere Modelle
+
+Good to know
+Bon à savoir
+معلومة مفيدة
+Conviene saber
+Gut zu wissen
+
+Copy the address exactly as shown, then paste it into the checker below.
+Copiez l’adresse telle qu’elle s’affiche, puis collez-la dans le vérificateur ci-dessous.
+انسخ العنوان كما يظهر تمامًا، ثم الصقه في أداة التحقق أدناه.
+Copia la dirección tal como aparece y pégala en el verificador de abajo.
+Kopiere die Adresse genau so, wie sie angezeigt wird, und füge sie unten in den Prüfer ein.
+
+Your player app may show its own MAC. If it does, use that one.
+Votre application peut afficher sa propre adresse MAC. Si c’est le cas, utilisez celle-là.
+قد يعرض تطبيق المشغل عنوان MAC خاصًا به. إن حدث ذلك، فاستخدمه.
+Tu app puede mostrar su propia MAC. Si es así, usa esa.
+Deine Player-App zeigt eventuell eine eigene MAC an. Dann nimm diese.
+
+Open the full MAC address formatter
+Ouvrir le formateur d’adresse MAC complet
+افتح أداة تنسيق عنوان MAC الكاملة
+Abrir el formateador de MAC completo
+Zum vollständigen MAC-Adressen-Formatierer
+
+Fix Buffering on
+Corriger le buffering sur
+إصلاح التقطيع على
+Solucionar el buffering en
+Ruckeln beheben auf
+
+: Step-by-Step Guide
+ : guide pas à pas
+: دليل خطوة بخطوة
+: guía paso a paso
+: Schritt-für-Schritt-Anleitung
+
+Live TV buffering fixes for
+Solutions au buffering de la TV en direct sur
+حلول تقطيع البث المباشر على
+Soluciones al buffering de la TV en directo en
+Lösungen gegen Ruckeln bei Live-TV auf
+
+: the device settings to change, then a free 1-minute diagnostic.
+ : les réglages de l’appareil à modifier, puis un diagnostic gratuit en 1 minute.
+: إعدادات الجهاز التي يجب تغييرها، ثم تشخيص مجاني في دقيقة واحدة.
+: los ajustes del dispositivo que debes cambiar y un diagnóstico gratuito de 1 minuto.
+: die Geräteeinstellungen, die du ändern solltest, und eine kostenlose 1-Minuten-Diagnose.
+
+Still buffering after these fixes on
+Encore du buffering après ces réglages sur
+هل ما زال التقطيع مستمرًا بعد هذه الحلول على
+¿Sigue el buffering después de estos ajustes en
+Ruckelt es nach diesen Schritten immer noch auf
+
+Then the source is probably overloaded at that moment. Try another stream or a lower quality. If everything buffers at once, call your internet provider.
+Alors la source est sans doute saturée à ce moment-là. Essayez un autre flux ou une qualité plus basse. Si tout coupe en même temps, appelez votre fournisseur internet.
+إذن المصدر على الأرجح مضغوط في تلك اللحظة. جرّب بثًا آخر أو جودة أقل. وإذا تقطع كل شيء في الوقت نفسه، فاتصل بمزود الإنترنت.
+Entonces la fuente probablemente está saturada en ese momento. Prueba otra emisión o una calidad más baja. Si todo se corta a la vez, llama a tu proveedor de internet.
+Dann ist die Quelle in dem Moment wahrscheinlich überlastet. Probiere einen anderen Stream oder eine niedrigere Qualität. Wenn alles gleichzeitig ruckelt, ruf deinen Internetanbieter an.
+
+Fixes for this device
+Solutions pour cet appareil
+حلول لهذا الجهاز
+Soluciones para este dispositivo
+Lösungen für dieses Gerät
+
+Then check your connection
+Ensuite, vérifiez votre connexion
+ثم افحص اتصالك
+Después revisa tu conexión
+Dann die Verbindung prüfen
+
+Most buffering comes from the connection, not the device. Run the diagnostic below at the moment it buffers, from the same device.
+La plupart du buffering vient de la connexion, pas de l’appareil. Lancez le diagnostic ci-dessous au moment où ça coupe, depuis le même appareil.
+معظم التقطيع سببه الاتصال وليس الجهاز. شغّل التشخيص أدناه لحظة حدوث التقطيع ومن الجهاز نفسه.
+La mayor parte del buffering viene de la conexión, no del dispositivo. Haz el diagnóstico de abajo justo cuando se corta, desde el mismo dispositivo.
+Das meiste Ruckeln liegt an der Verbindung, nicht am Gerät. Starte die Diagnose unten genau dann, wenn es ruckelt, und auf demselben Gerät.
+
+Open the full buffering diagnostic
+Ouvrir le diagnostic de buffering complet
+افتح أداة تشخيص التقطيع الكاملة
+Abrir el diagnóstico de buffering completo
+Zur vollständigen Ruckel-Diagnose
+
+== MAC device content
+
+On 2022 and newer models the menu starts with Settings › All Settings. On older models, Support › Contact Samsung also lists it.
+Sur les modèles 2022 et plus récents, le menu commence par Paramètres › Tous les paramètres. Sur les modèles plus anciens, Assistance › Contacter Samsung l’affiche aussi.
+في طرازات 2022 والأحدث تبدأ القائمة بـ الإعدادات › كل الإعدادات. وفي الطرازات الأقدم يظهر أيضًا في الدعم › الاتصال بـ Samsung.
+En los modelos de 2022 y posteriores el menú empieza por Ajustes › Todos los ajustes. En modelos antiguos, Asistencia › Contactar con Samsung también la muestra.
+Bei Modellen ab 2022 beginnt das Menü mit Einstellungen › Alle Einstellungen. Bei älteren Modellen steht sie auch unter Support › Samsung kontaktieren.
+
+Samsung shows a Wireless MAC and a Wired MAC. Copy the one that matches how the TV connects.
+Samsung affiche une MAC sans fil et une MAC filaire. Copiez celle qui correspond à la façon dont le téléviseur est connecté.
+يعرض Samsung عنوان MAC لاسلكيًا وآخر سلكيًا. انسخ العنوان الذي يطابق طريقة اتصال التلفاز.
+Samsung muestra una MAC inalámbrica y una MAC por cable. Copia la que corresponde a cómo se conecta el televisor.
+Samsung zeigt eine WLAN-MAC und eine LAN-MAC. Kopiere die, die zur Verbindung des Fernsehers passt.
+
+Settings › All Settings › Support › TV Information
+Paramètres › Tous les paramètres › Assistance › Informations sur le téléviseur
+الإعدادات › كل الإعدادات › الدعم › معلومات التلفاز
+Ajustes › Todos los ajustes › Soporte › Información del televisor
+Einstellungen › Alle Einstellungen › Support › TV-Informationen
+
+On older webOS versions: Settings › All Settings › General › About This TV.
+Sur les anciennes versions de webOS : Paramètres › Tous les paramètres › Général › À propos de ce téléviseur.
+في إصدارات webOS الأقدم: الإعدادات › كل الإعدادات › عام › حول هذا التلفاز.
+En versiones antiguas de webOS: Ajustes › Todos los ajustes › General › Acerca de este televisor.
+Bei älteren webOS-Versionen: Einstellungen › Alle Einstellungen › Allgemein › Über dieses TV-Gerät.
+
+LG lists the wired and the wireless MAC separately. If the TV uses a cable, copy the wired one.
+LG affiche séparément la MAC filaire et la MAC sans fil. Si le téléviseur est branché par câble, copiez la filaire.
+يعرض LG عنوان MAC السلكي واللاسلكي بشكل منفصل. إذا كان التلفاز متصلًا بكابل، فانسخ السلكي.
+LG muestra por separado la MAC por cable y la inalámbrica. Si el televisor usa cable, copia la de cable.
+LG zeigt die LAN-MAC und die WLAN-MAC getrennt an. Hängt der Fernseher am Kabel, kopiere die LAN-MAC.
+
+On older software the menu is called Device or System instead of My Fire TV.
+Sur les anciens logiciels, le menu s’appelle Appareil ou Système au lieu de Mon Fire TV.
+في البرامج الأقدم تسمى القائمة الجهاز أو النظام بدلًا من My Fire TV.
+En software antiguo el menú se llama Dispositivo o Sistema en lugar de Mi Fire TV.
+Bei älterer Software heißt das Menü Gerät oder System statt Mein Fire TV.
+
+A Fire TV Stick only shows the Wi-Fi MAC unless an Ethernet adapter is plugged in. Plug it in first if you plan to use a cable.
+Un Fire TV Stick n’affiche que la MAC Wi-Fi tant qu’aucun adaptateur Ethernet n’est branché. Branchez-le d’abord si vous comptez utiliser un câble.
+لا يعرض Fire TV Stick إلا عنوان MAC الخاص بالواي فاي ما لم يكن محول Ethernet موصولًا. صِله أولًا إذا كنت ستستخدم كابلًا.
+Un Fire TV Stick solo muestra la MAC wifi si no hay un adaptador Ethernet conectado. Conéctalo antes si vas a usar cable.
+Ein Fire TV Stick zeigt nur die WLAN-MAC, solange kein Ethernet-Adapter steckt. Steck ihn zuerst ein, wenn du ein Kabel nutzen willst.
+
+Google TV: Settings › System › About › Status
+Google TV : Paramètres › Système › À propos › État
+Google TV: الإعدادات › النظام › حول › الحالة
+Google TV: Ajustes › Sistema › Información › Estado
+Google TV: Einstellungen › System › Info › Status
+
+Android TV: Settings › Device Preferences › About › Status. Some boxes show it under Network instead.
+Android TV : Paramètres › Préférences de l’appareil › À propos › État. Certains boîtiers l’affichent plutôt dans Réseau.
+Android TV: الإعدادات › تفضيلات الجهاز › حول › الحالة. بعض الأجهزة تعرضه ضمن الشبكة بدلًا من ذلك.
+Android TV: Ajustes › Preferencias del dispositivo › Información › Estado. Algunos boxes la muestran en Red.
+Android TV: Einstellungen › Geräteeinstellungen › Info › Status. Manche Boxen zeigen sie stattdessen unter Netzwerk.
+
+Cheap Android boxes sometimes change the MAC after a factory reset. Check it again after any reset.
+Les box Android bon marché changent parfois de MAC après une réinitialisation. Revérifiez-la après chaque réinitialisation.
+أجهزة Android الرخيصة قد تغيّر عنوان MAC بعد إعادة ضبط المصنع. افحصه مجددًا بعد كل إعادة ضبط.
+Los boxes Android baratos a veces cambian la MAC tras un restablecimiento de fábrica. Revísala después de cada restablecimiento.
+Billige Android-Boxen ändern nach einem Werksreset manchmal die MAC. Prüfe sie nach jedem Reset erneut.
+
+Settings › General › About
+Réglages › Général › Informations
+الإعدادات › عام › حول
+Ajustes › General › Información
+Einstellungen › Allgemein › Info
+
+Look for Wi-Fi Address or Ethernet Address in the list.
+Cherchez Adresse Wi-Fi ou Adresse Ethernet dans la liste.
+ابحث عن عنوان Wi-Fi أو عنوان Ethernet في القائمة.
+Busca Dirección Wi-Fi o Dirección Ethernet en la lista.
+Suche in der Liste nach WLAN-Adresse oder Ethernet-Adresse.
+
+Apple TV does not use the word MAC here. The Wi-Fi Address and the Ethernet Address are the MAC addresses.
+Apple TV n’utilise pas le mot MAC ici. L’adresse Wi-Fi et l’adresse Ethernet sont les adresses MAC.
+لا يستخدم Apple TV كلمة MAC هنا. عنوان Wi-Fi وعنوان Ethernet هما عنوانا MAC.
+Apple TV no usa la palabra MAC aquí. La dirección Wi-Fi y la dirección Ethernet son las direcciones MAC.
+Apple TV nennt es hier nicht MAC. Die WLAN-Adresse und die Ethernet-Adresse sind die MAC-Adressen.
+
+Settings › Network › About
+Paramètres › Réseau › À propos
+الإعدادات › الشبكة › حول
+Configuración › Red › Acerca de
+Einstellungen › Netzwerk › Info
+
+Models with an Ethernet port list both a wireless and a wired MAC address on that screen.
+Les modèles avec port Ethernet affichent sur cet écran une MAC sans fil et une MAC filaire.
+الطرازات المزودة بمنفذ Ethernet تعرض في هذه الشاشة عنوان MAC لاسلكيًا وآخر سلكيًا.
+Los modelos con puerto Ethernet muestran en esa pantalla una MAC inalámbrica y una por cable.
+Modelle mit Ethernet-Anschluss zeigen dort eine WLAN- und eine LAN-MAC-Adresse.
+
+Roku Streaming Sticks are Wi-Fi only, so you will only see the wireless MAC.
+Les Roku Streaming Stick n’ont que le Wi-Fi, vous ne verrez donc que la MAC sans fil.
+أجهزة Roku Streaming Stick تعمل بالواي فاي فقط، لذلك سترى عنوان MAC اللاسلكي وحده.
+Los Roku Streaming Stick solo tienen wifi, así que solo verás la MAC inalámbrica.
+Roku Streaming Sticks haben nur WLAN, du siehst also nur die WLAN-MAC.
+
+Settings › General › Network settings › Advanced settings
+Paramètres › Général › Paramètres réseau › Paramètres avancés
+الإعدادات › عام › إعدادات الشبكة › الإعدادات المتقدمة
+Configuración › General › Configuración de red › Configuración avanzada
+Einstellungen › Allgemein › Netzwerkeinstellungen › Erweiterte Einstellungen
+
+The wired and wireless MAC are both listed on that screen, on Xbox Series X, Series S and Xbox One.
+La MAC filaire et la MAC sans fil figurent toutes les deux sur cet écran, sur Xbox Series X, Series S et Xbox One.
+يظهر عنوانا MAC السلكي واللاسلكي معًا في هذه الشاشة، على Xbox Series X وSeries S وXbox One.
+La MAC por cable y la inalámbrica aparecen en esa pantalla, en Xbox Series X, Series S y Xbox One.
+LAN- und WLAN-MAC stehen beide auf diesem Bildschirm, bei Xbox Series X, Series S und Xbox One.
+
+Leave Alternate MAC address alone unless your internet provider asked you to set one.
+Ne touchez pas à Adresse MAC alternative, sauf si votre fournisseur internet vous l’a demandé.
+لا تغيّر عنوان MAC البديل إلا إذا طلب منك مزود الإنترنت ذلك.
+No toques Dirección MAC alternativa salvo que tu proveedor de internet te lo pida.
+Lass Alternative MAC-Adresse in Ruhe, außer dein Internetanbieter verlangt es.
+
+Settings › System › System Software › Console Information
+Paramètres › Système › Logiciel système › Informations sur la console
+الإعدادات › النظام › برنامج النظام › معلومات الجهاز
+Ajustes › Sistema › Software del sistema › Información de la consola
+Einstellungen › System › Systemsoftware › Konsoleninformationen
+
+You can also open Settings › Network › Connection Status › View Connection Status.
+Vous pouvez aussi ouvrir Paramètres › Réseau › État de la connexion › Afficher l’état de la connexion.
+يمكنك أيضًا فتح الإعدادات › الشبكة › حالة الاتصال › عرض حالة الاتصال.
+También puedes abrir Ajustes › Red › Estado de la conexión › Ver el estado de la conexión.
+Du kannst auch Einstellungen › Netzwerk › Verbindungsstatus › Verbindungsstatus anzeigen öffnen.
+
+The PS5 shows one MAC for LAN and one for Wi-Fi. Copy the one for the connection you use.
+La PS5 affiche une MAC pour le LAN et une pour le Wi-Fi. Copiez celle de la connexion que vous utilisez.
+يعرض PS5 عنوان MAC للكابل وآخر للواي فاي. انسخ عنوان الاتصال الذي تستخدمه.
+La PS5 muestra una MAC para LAN y otra para wifi. Copia la de la conexión que usas.
+Die PS5 zeigt eine MAC für LAN und eine für WLAN. Kopiere die für deine Verbindung.
+
+Google TV models: Settings › System › About › Status
+Modèles Google TV : Paramètres › Système › À propos › État
+طرازات Google TV: الإعدادات › النظام › حول › الحالة
+Modelos Google TV: Ajustes › Sistema › Información › Estado
+Google-TV-Modelle: Einstellungen › System › Info › Status
+
+Roku TV models: Settings › Network › About. Android TV models: Settings › Device Preferences › About › Status.
+Modèles Roku TV : Paramètres › Réseau › À propos. Modèles Android TV : Paramètres › Préférences de l’appareil › À propos › État.
+طرازات Roku TV: الإعدادات › الشبكة › حول. طرازات Android TV: الإعدادات › تفضيلات الجهاز › حول › الحالة.
+Modelos Roku TV: Configuración › Red › Acerca de. Modelos Android TV: Ajustes › Preferencias del dispositivo › Información › Estado.
+Roku-TV-Modelle: Einstellungen › Netzwerk › Info. Android-TV-Modelle: Einstellungen › Geräteeinstellungen › Info › Status.
+
+TCL sells TVs with three different systems. The logo on the start screen tells you which menu to follow.
+TCL vend des téléviseurs avec trois systèmes différents. Le logo au démarrage vous indique quel menu suivre.
+تبيع TCL أجهزة تلفاز بثلاثة أنظمة مختلفة. الشعار في شاشة البدء يخبرك بالقائمة التي يجب اتباعها.
+TCL vende televisores con tres sistemas distintos. El logotipo de la pantalla de inicio te dice qué menú seguir.
+TCL verkauft Fernseher mit drei verschiedenen Systemen. Das Logo beim Start zeigt dir, welchem Menü du folgen musst.
+
+VIDAA models: Settings › Support › System Info
+Modèles VIDAA : Paramètres › Assistance › Infos système
+طرازات VIDAA: الإعدادات › الدعم › معلومات النظام
+Modelos VIDAA: Ajustes › Soporte › Información del sistema
+VIDAA-Modelle: Einstellungen › Support › Systeminfo
+
+Google TV models: Settings › System › About › Status. Roku TV models: Settings › Network › About.
+Modèles Google TV : Paramètres › Système › À propos › État. Modèles Roku TV : Paramètres › Réseau › À propos.
+طرازات Google TV: الإعدادات › النظام › حول › الحالة. طرازات Roku TV: الإعدادات › الشبكة › حول.
+Modelos Google TV: Ajustes › Sistema › Información › Estado. Modelos Roku TV: Configuración › Red › Acerca de.
+Google-TV-Modelle: Einstellungen › System › Info › Status. Roku-TV-Modelle: Einstellungen › Netzwerk › Info.
+
+Hisense uses VIDAA, Google TV or Roku depending on the model. The start screen shows which one you have.
+Hisense utilise VIDAA, Google TV ou Roku selon le modèle. L’écran de démarrage montre lequel vous avez.
+تستخدم Hisense نظام VIDAA أو Google TV أو Roku حسب الطراز. شاشة البدء تُظهر أيها لديك.
+Hisense usa VIDAA, Google TV o Roku según el modelo. La pantalla de inicio muestra cuál tienes.
+Hisense nutzt je nach Modell VIDAA, Google TV oder Roku. Der Startbildschirm zeigt, welches du hast.
+
+The sticker under the box, next to the serial number
+L’étiquette sous le boîtier, à côté du numéro de série
+الملصق أسفل الجهاز، بجانب الرقم التسلسلي
+La etiqueta debajo del aparato, junto al número de serie
+Der Aufkleber unter der Box, neben der Seriennummer
+
+On screen, open Settings and look for System info or Device info.
+À l’écran, ouvrez Paramètres et cherchez Infos système ou Infos appareil.
+على الشاشة، افتح الإعدادات وابحث عن معلومات النظام أو معلومات الجهاز.
+En pantalla, abre Ajustes y busca Información del sistema o Información del dispositivo.
+Am Bildschirm Einstellungen öffnen und nach Systeminfo oder Geräteinfo suchen.
+
+MAG addresses usually start with 00:1A:79. That is the address your portal is linked to.
+Les adresses MAG commencent en général par 00:1A:79. C’est l’adresse à laquelle votre portail est lié.
+عناوين MAG تبدأ عادة بـ 00:1A:79. وهو العنوان المرتبط بالبوابة الخاصة بك.
+Las direcciones MAG suelen empezar por 00:1A:79. Es la dirección a la que está vinculado tu portal.
+MAG-Adressen beginnen meist mit 00:1A:79. An diese Adresse ist dein Portal gebunden.
+
+== Buffering device content
+
+<b>Clear the app cache.</b> Settings › Applications › Manage Installed Applications, pick your player, then Clear cache.
+<b>Videz le cache de l’application.</b> Paramètres › Applications › Gérer les applications installées, choisissez votre lecteur, puis Vider le cache.
+<b>امسح ذاكرة التخزين المؤقت للتطبيق.</b> الإعدادات › التطبيقات › إدارة التطبيقات المثبتة، اختر المشغل، ثم مسح ذاكرة التخزين المؤقت.
+<b>Borra la caché de la app.</b> Configuración › Aplicaciones › Administrar aplicaciones instaladas, elige tu reproductor y pulsa Borrar caché.
+<b>App-Cache leeren.</b> Einstellungen › Anwendungen › Installierte Anwendungen verwalten, Player wählen, dann Cache leeren.
+
+<b>Restart it properly.</b> Hold Select and Play/Pause together for 5 seconds. Sleep mode does not clear the memory.
+<b>Redémarrez-le vraiment.</b> Maintenez Sélection et Lecture/Pause ensemble pendant 5 secondes. La mise en veille ne vide pas la mémoire.
+<b>أعد تشغيله بالشكل الصحيح.</b> اضغط زر التحديد وزر التشغيل/الإيقاف معًا لمدة 5 ثوانٍ. وضع السكون لا يفرغ الذاكرة.
+<b>Reinícialo de verdad.</b> Mantén pulsados Seleccionar y Reproducir/Pausa a la vez durante 5 segundos. El modo reposo no libera la memoria.
+<b>Richtig neu starten.</b> Halte Auswahl und Play/Pause 5 Sekunden gleichzeitig gedrückt. Der Ruhemodus leert den Speicher nicht.
+
+<b>Free up storage.</b> A Firestick slows down when its storage is nearly full. Uninstall the apps you never open.
+<b>Libérez de l’espace.</b> Un Firestick ralentit quand son stockage est presque plein. Désinstallez les applications que vous n’ouvrez jamais.
+<b>حرّر مساحة التخزين.</b> يصبح Firestick أبطأ عندما تمتلئ ذاكرته تقريبًا. احذف التطبيقات التي لا تفتحها أبدًا.
+<b>Libera espacio.</b> Un Firestick va más lento cuando el almacenamiento está casi lleno. Desinstala las apps que nunca abres.
+<b>Speicher freimachen.</b> Ein Firestick wird langsam, wenn der Speicher fast voll ist. Deinstalliere Apps, die du nie öffnest.
+
+Fire TV Sticks have no Ethernet port. Amazon sells an Ethernet adapter that plugs into the power cable, and it is the biggest single fix for live sport.
+Les Fire TV Stick n’ont pas de port Ethernet. Amazon vend un adaptateur Ethernet qui se branche sur le câble d’alimentation, et c’est la solution la plus efficace pour le sport en direct.
+لا يحتوي Fire TV Stick على منفذ Ethernet. تبيع Amazon محول Ethernet يوصل بكابل الطاقة، وهو أكبر حل منفرد لمشاهدة الرياضة المباشرة.
+Los Fire TV Stick no tienen puerto Ethernet. Amazon vende un adaptador Ethernet que se conecta al cable de alimentación, y es la mejor solución para el deporte en directo.
+Fire TV Sticks haben keinen Ethernet-Anschluss. Amazon verkauft einen Ethernet-Adapter für das Stromkabel, und das ist die wirksamste Einzelmaßnahme für Live-Sport.
+
+<b>Turn on Match Content.</b> Settings › Video and Audio › Match Content › Match Frame Rate. It removes the judder that looks like buffering on 50 fps sport.
+<b>Activez Adapter le contenu.</b> Réglages › Vidéo et audio › Adapter le contenu › Adapter la fréquence d’images. Cela supprime les saccades qui ressemblent à du buffering sur le sport en 50 i/s.
+<b>فعّل مطابقة المحتوى.</b> الإعدادات › الفيديو والصوت › مطابقة المحتوى › مطابقة معدل الإطارات. يزيل ذلك الاهتزاز الذي يشبه التقطيع في الرياضة بمعدل 50 إطارًا.
+<b>Activa Ajustar contenido.</b> Ajustes › Vídeo y audio › Ajustar contenido › Ajustar frecuencia de fotogramas. Elimina los tirones que parecen buffering en el deporte a 50 fps.
+<b>Inhalt anpassen aktivieren.</b> Einstellungen › Video und Audio › Inhalt anpassen › Bildrate anpassen. Das entfernt das Ruckeln, das bei 50-fps-Sport wie Puffern aussieht.
+
+<b>Restart the box.</b> Settings › System › Restart.
+<b>Redémarrez le boîtier.</b> Réglages › Système › Redémarrer.
+<b>أعد تشغيل الجهاز.</b> الإعدادات › النظام › إعادة التشغيل.
+<b>Reinicia el aparato.</b> Ajustes › Sistema › Reiniciar.
+<b>Box neu starten.</b> Einstellungen › System › Neustart.
+
+<b>Use the Ethernet port.</b> Most Apple TV 4K models have one. The 2022 Wi-Fi only 64 GB model does not.
+<b>Utilisez le port Ethernet.</b> La plupart des Apple TV 4K en ont un. Le modèle 2022 Wi-Fi seul de 64 Go n’en a pas.
+<b>استخدم منفذ Ethernet.</b> معظم طرازات Apple TV 4K تحتوي عليه. أما طراز 2022 بسعة 64 جيجابايت المزود بالواي فاي فقط فلا.
+<b>Usa el puerto Ethernet.</b> La mayoría de los Apple TV 4K lo tienen. El modelo de 2022 solo wifi de 64 GB no.
+<b>Den Ethernet-Anschluss nutzen.</b> Die meisten Apple TV 4K haben einen. Das 2022er Modell mit 64 GB und nur WLAN nicht.
+
+If only one app buffers while the others play fine, the problem is the source, not your Apple TV.
+Si une seule application coupe alors que les autres fonctionnent bien, le problème vient de la source, pas de votre Apple TV.
+إذا كان تطبيق واحد فقط يتقطع بينما تعمل التطبيقات الأخرى جيدًا، فالمشكلة في المصدر وليست في Apple TV.
+Si solo una app se corta y las demás van bien, el problema es la fuente, no tu Apple TV.
+Wenn nur eine App ruckelt und die anderen laufen, liegt es an der Quelle, nicht an deinem Apple TV.
+
+<b>Restart from the menu.</b> Settings › System › Power › System restart.
+<b>Redémarrez depuis le menu.</b> Paramètres › Système › Alimentation › Redémarrage du système.
+<b>أعد التشغيل من القائمة.</b> الإعدادات › النظام › الطاقة › إعادة تشغيل النظام.
+<b>Reinicia desde el menú.</b> Configuración › Sistema › Energía › Reiniciar el sistema.
+<b>Über das Menü neu starten.</b> Einstellungen › System › Energie › Systemneustart.
+
+<b>Clear the cache.</b> On the Home screen press Home 5 times, Up once, Rewind twice and Fast Forward twice. The Roku restarts after a few seconds.
+<b>Videz le cache.</b> Sur l’écran d’accueil, appuyez 5 fois sur Accueil, 1 fois sur Haut, 2 fois sur Retour rapide et 2 fois sur Avance rapide. Le Roku redémarre après quelques secondes.
+<b>امسح ذاكرة التخزين المؤقت.</b> في الشاشة الرئيسية اضغط زر Home خمس مرات، ثم أعلى مرة، ثم الترجيع مرتين، ثم التقديم السريع مرتين. يعيد Roku التشغيل بعد ثوانٍ.
+<b>Borra la caché.</b> En la pantalla de inicio pulsa Inicio 5 veces, Arriba una vez, Retroceso dos veces y Avance rápido dos veces. El Roku se reinicia a los pocos segundos.
+<b>Cache leeren.</b> Auf dem Startbildschirm 5-mal Home, 1-mal Hoch, 2-mal Zurückspulen und 2-mal Vorspulen drücken. Der Roku startet nach ein paar Sekunden neu.
+
+<b>Check the signal.</b> Settings › Network › Check connection shows the signal strength. Poor or Fair means the router is too far.
+<b>Vérifiez le signal.</b> Paramètres › Réseau › Vérifier la connexion affiche la force du signal. Faible ou Moyen veut dire que la box est trop loin.
+<b>افحص الإشارة.</b> الإعدادات › الشبكة › فحص الاتصال يعرض قوة الإشارة. ضعيفة أو متوسطة تعني أن الراوتر بعيد جدًا.
+<b>Revisa la señal.</b> Configuración › Red › Comprobar conexión muestra la intensidad de la señal. Baja o Regular significa que el router está demasiado lejos.
+<b>Signal prüfen.</b> Einstellungen › Netzwerk › Verbindung prüfen zeigt die Signalstärke. Schwach oder Mittel heißt, der Router ist zu weit weg.
+
+Roku Streaming Sticks are Wi-Fi only. Roku Ultra and Roku TVs have an Ethernet port, and using it fixes most buffering.
+Les Roku Streaming Stick n’ont que le Wi-Fi. Le Roku Ultra et les téléviseurs Roku ont un port Ethernet, et l’utiliser règle la plupart des coupures.
+أجهزة Roku Streaming Stick تعمل بالواي فاي فقط. أما Roku Ultra وأجهزة تلفاز Roku ففيها منفذ Ethernet، واستخدامه يحل معظم مشاكل التقطيع.
+Los Roku Streaming Stick solo tienen wifi. El Roku Ultra y los televisores Roku tienen puerto Ethernet, y usarlo resuelve casi todo el buffering.
+Roku Streaming Sticks haben nur WLAN. Roku Ultra und Roku-Fernseher haben einen Ethernet-Anschluss, und der behebt das meiste Ruckeln.
+
+<b>Cold restart the TV.</b> Hold the power button on the remote until the Samsung logo appears. Turning it off normally only puts it on standby.
+<b>Faites un redémarrage complet.</b> Maintenez le bouton marche de la télécommande jusqu’à l’apparition du logo Samsung. L’éteindre normalement ne fait que le mettre en veille.
+<b>أعد تشغيل التلفاز بالكامل.</b> اضغط زر التشغيل في جهاز التحكم مطولًا حتى يظهر شعار Samsung. الإطفاء العادي يضعه في وضع الاستعداد فقط.
+<b>Haz un reinicio completo.</b> Mantén pulsado el botón de encendido del mando hasta que aparezca el logotipo de Samsung. Apagarlo normalmente solo lo deja en reposo.
+<b>Kaltstart des Fernsehers.</b> Halte die Ein/Aus-Taste der Fernbedienung, bis das Samsung-Logo erscheint. Normales Ausschalten schickt ihn nur in den Standby.
+
+<b>Clear the app cache.</b> On 2020 and newer models: Settings › Support › Device Care › Manage Storage, select the app, then Clear cache.
+<b>Videz le cache de l’application.</b> Sur les modèles 2020 et plus récents : Paramètres › Assistance › Entretien de l’appareil › Gérer le stockage, choisissez l’application, puis Vider le cache.
+<b>امسح ذاكرة التخزين المؤقت للتطبيق.</b> في طرازات 2020 والأحدث: الإعدادات › الدعم › العناية بالجهاز › إدارة التخزين، اختر التطبيق ثم مسح ذاكرة التخزين المؤقت.
+<b>Borra la caché de la app.</b> En modelos de 2020 y posteriores: Ajustes › Asistencia › Mantenimiento del dispositivo › Gestionar almacenamiento, elige la app y pulsa Borrar caché.
+<b>App-Cache leeren.</b> Bei Modellen ab 2020: Einstellungen › Support › Gerätepflege › Speicher verwalten, App wählen, dann Cache leeren.
+
+<b>Try the cable.</b> Many Samsung TVs have a 100 Mbps Ethernet port. That is enough for 4K and steadier than Wi-Fi.
+<b>Essayez le câble.</b> Beaucoup de téléviseurs Samsung ont un port Ethernet à 100 Mbit/s. C’est suffisant pour la 4K et plus stable que le Wi-Fi.
+<b>جرّب الكابل.</b> كثير من أجهزة Samsung فيها منفذ Ethernet بسرعة 100 ميغابت. وهذا يكفي لـ 4K وأكثر ثباتًا من الواي فاي.
+<b>Prueba el cable.</b> Muchos televisores Samsung tienen un puerto Ethernet de 100 Mbps. Basta para 4K y es más estable que el wifi.
+<b>Das Kabel testen.</b> Viele Samsung-Fernseher haben einen 100-Mbit/s-Ethernet-Anschluss. Das reicht für 4K und ist stabiler als WLAN.
+
+On a TV older than 6 or 7 years, the app itself can be too heavy. A cheap streaming stick often solves it.
+Sur un téléviseur de plus de 6 ou 7 ans, l’application elle-même peut être trop lourde. Une clé de streaming bon marché règle souvent le problème.
+على تلفاز عمره أكثر من 6 أو 7 سنوات قد يكون التطبيق نفسه ثقيلًا عليه. غالبًا ما يحل جهاز بث رخيص المشكلة.
+En un televisor de más de 6 o 7 años, la propia app puede ser demasiado pesada. Un stick de streaming barato suele solucionarlo.
+Bei einem Fernseher, der älter als 6 oder 7 Jahre ist, kann die App selbst zu schwer sein. Ein günstiger Streaming-Stick löst das oft.
+
+<b>Turn off Quick Start+.</b> Settings › All Settings › General › Devices › TV Management › Quick Start+. With it on, the TV never fully restarts.
+<b>Désactivez Quick Start+.</b> Paramètres › Tous les paramètres › Général › Appareils › Gestion du téléviseur › Quick Start+. Tant qu’il est actif, le téléviseur ne redémarre jamais complètement.
+<b>أوقف Quick Start+.</b> الإعدادات › كل الإعدادات › عام › الأجهزة › إدارة التلفاز › Quick Start+. ما دام مفعلًا فلن يُعاد تشغيل التلفاز بالكامل أبدًا.
+<b>Desactiva Quick Start+.</b> Ajustes › Todos los ajustes › General › Dispositivos › Gestión del televisor › Quick Start+. Mientras esté activo, el televisor nunca se reinicia del todo.
+<b>Quick Start+ ausschalten.</b> Einstellungen › Alle Einstellungen › Allgemein › Geräte › TV-Verwaltung › Quick Start+. Solange es an ist, startet der Fernseher nie ganz neu.
+
+<b>Restart for real.</b> With Quick Start+ off, switch the TV off, wait 30 seconds and switch it back on.
+<b>Redémarrez pour de bon.</b> Quick Start+ désactivé, éteignez le téléviseur, attendez 30 secondes et rallumez-le.
+<b>أعد التشغيل فعليًا.</b> بعد إيقاف Quick Start+، أطفئ التلفاز وانتظر 30 ثانية ثم شغّله من جديد.
+<b>Reinicia de verdad.</b> Con Quick Start+ desactivado, apaga el televisor, espera 30 segundos y vuelve a encenderlo.
+<b>Wirklich neu starten.</b> Mit ausgeschaltetem Quick Start+ den Fernseher ausschalten, 30 Sekunden warten und wieder einschalten.
+
+<b>Use the cable.</b> Plug Ethernet into the LAN port. The TV then stops using Wi-Fi on its own.
+<b>Utilisez le câble.</b> Branchez l’Ethernet sur le port LAN. Le téléviseur arrête alors d’utiliser le Wi-Fi tout seul.
+<b>استخدم الكابل.</b> وصّل Ethernet بمنفذ LAN. عندها يتوقف التلفاز عن استخدام الواي فاي تلقائيًا.
+<b>Usa el cable.</b> Conecta el Ethernet al puerto LAN. El televisor deja de usar el wifi por sí solo.
+<b>Das Kabel nutzen.</b> Steck das Ethernet-Kabel in den LAN-Anschluss. Der Fernseher nutzt dann von selbst kein WLAN mehr.
+
+webOS has no Clear cache button. If one app buffers and the others do not, delete it and reinstall it from the LG Content Store.
+webOS n’a pas de bouton Vider le cache. Si une seule application coupe, supprimez-la et réinstallez-la depuis le LG Content Store.
+لا يوجد في webOS زر لمسح ذاكرة التخزين المؤقت. إذا كان تطبيق واحد فقط يتقطع، فاحذفه وأعد تثبيته من LG Content Store.
+webOS no tiene botón para borrar la caché. Si solo una app se corta, elimínala y reinstálala desde LG Content Store.
+webOS hat keine Schaltfläche zum Cache leeren. Wenn nur eine App ruckelt, lösche sie und installiere sie neu aus dem LG Content Store.
+
+<b>Clear the app cache.</b> Settings › Apps › your player › Clear cache. Do not press Clear data, it removes your playlist.
+<b>Videz le cache de l’application.</b> Paramètres › Applications › votre lecteur › Vider le cache. N’appuyez pas sur Effacer les données, cela supprime votre playlist.
+<b>امسح ذاكرة التخزين المؤقت للتطبيق.</b> الإعدادات › التطبيقات › المشغل › مسح ذاكرة التخزين المؤقت. لا تضغط مسح البيانات، فهو يحذف قائمة التشغيل.
+<b>Borra la caché de la app.</b> Ajustes › Aplicaciones › tu reproductor › Borrar caché. No pulses Borrar datos, elimina tu lista.
+<b>App-Cache leeren.</b> Einstellungen › Apps › dein Player › Cache leeren. Nicht auf Daten löschen tippen, das entfernt deine Playlist.
+
+<b>Watch the heat.</b> Cheap boxes slow down when they get hot. Keep yours out of closed cabinets and off the top of the router.
+<b>Surveillez la chaleur.</b> Les box bon marché ralentissent quand elles chauffent. Ne la mettez pas dans un meuble fermé ni sur la box internet.
+<b>انتبه للحرارة.</b> الأجهزة الرخيصة تبطؤ عندما تسخن. أبعد جهازك عن الخزائن المغلقة ولا تضعه فوق الراوتر.
+<b>Vigila el calor.</b> Los boxes baratos van más lentos cuando se calientan. No lo metas en un mueble cerrado ni lo pongas encima del router.
+<b>Auf die Wärme achten.</b> Billige Boxen werden langsam, wenn sie heiß werden. Stell sie nicht in geschlossene Schränke und nicht auf den Router.
+
+<b>Raise the player buffer.</b> Most player apps have a buffer size setting. Set it to large for live sport.
+<b>Augmentez le buffer du lecteur.</b> La plupart des applications ont un réglage de taille du buffer. Mettez-le sur grand pour le sport en direct.
+<b>ارفع حجم ذاكرة المشغل.</b> معظم تطبيقات المشغل فيها إعداد لحجم الذاكرة المؤقتة. اختر الحجم الكبير للرياضة المباشرة.
+<b>Aumenta el buffer del reproductor.</b> La mayoría de las apps tienen un ajuste de tamaño del buffer. Ponlo en grande para el deporte en directo.
+<b>Player-Puffer erhöhen.</b> Die meisten Player-Apps haben eine Einstellung für die Puffergröße. Stell sie für Live-Sport auf groß.
+
+With less than 2 GB of RAM, a box can stutter on 4K whatever you do. Switch to Full HD on that box.
+Avec moins de 2 Go de RAM, une box peut saccader en 4K quoi que vous fassiez. Passez en Full HD sur cette box.
+مع أقل من 2 جيجابايت من الذاكرة قد يتقطع الجهاز في 4K مهما فعلت. انتقل إلى Full HD على هذا الجهاز.
+Con menos de 2 GB de RAM, un box puede dar tirones en 4K hagas lo que hagas. Cambia a Full HD en ese box.
+Mit weniger als 2 GB RAM kann eine Box bei 4K ruckeln, egal was du tust. Stell sie auf Full HD um.

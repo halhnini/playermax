@@ -1,0 +1,123 @@
+<title>Audit OODA IPTV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: rapport de conseil en une colonne, 4 phases OODA en bandes, constats en lignes avec pastille de gravité */
+:root{
+  --bg:#f6f7f8; --surface:#ffffff; --fg:#1b2226; --muted:#5b676e; --line:#dde2e5;
+  --accent:#0f5c63; --accent-soft:#e3f0f1;
+  --crit:#b3261e; --crit-soft:#fbe9e7; --warn:#8a5a00; --warn-soft:#fdf1d8; --ok:#2e6b34; --ok-soft:#e6f2e6;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12171a; --surface:#1a2125; --fg:#e6ebee; --muted:#9aa7ae; --line:#2b353a;
+  --accent:#5fb8c0; --accent-soft:#16343a;
+  --crit:#ff8a80; --crit-soft:#3a1c1a; --warn:#f2c46b; --warn-soft:#3a2e14; --ok:#8fd19a; --ok-soft:#1b3320; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171a; --surface:#1a2125; --fg:#e6ebee; --muted:#9aa7ae; --line:#2b353a;
+  --accent:#5fb8c0; --accent-soft:#16343a;
+  --crit:#ff8a80; --crit-soft:#3a1c1a; --warn:#f2c46b; --warn-soft:#3a2e14; --ok:#8fd19a; --ok-soft:#1b3320; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:0 auto;padding-block:48px 72px;display:grid;gap:40px}
+h1,h2,h3{text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:700}
+h2{font-size:1.4rem;font-weight:600}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0;max-width:68ch}
+.eyebrow{font:500 .75rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+header{display:grid;gap:14px}
+.meta{font:400 .85rem var(--mono);color:var(--muted)}
+.verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--crit);padding:20px 22px;display:grid;gap:10px;border-radius:4px}
+section.phase{display:grid;gap:18px}
+.phase-head{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;flex-wrap:wrap}
+.phase-head .letter{font:600 1.6rem var(--mono);color:var(--accent)}
+.rows{display:grid;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+.row{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row>div{min-width:0}
+.chip{font:500 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border-radius:3px;justify-self:start;align-self:start}
+.crit{background:var(--crit-soft);color:var(--crit)} .warn{background:var(--warn-soft);color:var(--warn)} .ok{background:var(--ok-soft);color:var(--ok)}
+.row p{color:var(--muted);font-size:.95rem;margin-top:2px}
+code{font:.88em var(--mono);background:var(--accent-soft);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.opt{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:18px;display:grid;gap:8px;align-content:start}
+.opt .tag{font:500 .75rem var(--mono);color:var(--accent)}
+.opt ul{margin:0;padding-left:18px;color:var(--muted);font-size:.93rem}
+.steps{margin:0;padding-left:22px;display:grid;gap:8px}
+.steps li::marker{font-family:var(--mono);color:var(--accent)}
+.keep{background:var(--accent-soft);border-radius:4px;padding:18px 20px;display:grid;gap:8px}
+.keep ul{margin:0;padding-left:18px}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:520px){.row{grid-template-columns:1fr;gap:8px} h1{font-size:1.7rem}}
+</style>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">Audit de site · méthode OODA</span>
+  <h1>Clone du site IPTV : ce que j'ai vu et ce que je recommande</h1>
+  <span class="meta">Analyse du 24/11/2026 · WordPress 6.6.1 + Elementor 3.23.4 · page d'accueil unique</span>
+</header>
+
+<div class="verdict">
+  <h3>Verdict en deux phrases</h3>
+  <p>Je ne vais pas reconstruire ce site tel quel. Une offre à 14,99 $ par mois pour plus de 40 000 chaînes et 54 000 films, avec les logos FOX et des affiches de films récents, correspond presque toujours à de l'IPTV sans droits de diffusion, et un site plus rapide ou mieux référencé ne fera qu'accélérer le moment où le compte de paiement, le domaine et l'hébergeur tombent.</p>
+  <p>La structure de vente, elle, est bonne. Je la garde et je la mets au service d'une offre que vous pouvez encaisser sans risque.</p>
+</div>
+
+<section class="phase">
+  <div class="phase-head"><span class="letter">O</span><h2>Observer : ce qui est réellement en ligne</h2></div>
+  <div class="rows">
+    <div class="row"><span class="chip crit">Critique</span><div><h3>Contenu sans licence apparente</h3><p>40 000 chaînes, 54 000 VOD, logos de chaînes, affiches de films sous droits, visuels d'événements sportifs. Aucun nom d'ayant droit, aucune mention de licence.</p></div></div>
+    <div class="row"><span class="chip crit">Critique</span><div><h3>Texte de brouillon visible en H1</h3><p>Le sous-titre commence par <code>Change subheading to this:</code>. C'est la première chose que lit un visiteur et Google.</p></div></div>
+    <div class="row"><span class="chip crit">Critique</span><div><h3>Aucun parcours d'achat</h3><p>Les quatre boutons "Buy Now" pointent vers <code>#</code>. Le numéro WhatsApp <code>212600000000</code> est un numéro de démonstration.</p></div></div>
+    <div class="row"><span class="chip crit">Critique</span><div><h3>Pas de HTTPS, domaine temporaire</h3><p>Site servi en HTTP sur un sous-domaine sslip.io. Chrome affiche "Non sécurisé", ce qui tue la conversion sur un formulaire de paiement.</p></div></div>
+    <div class="row"><span class="chip warn">Moyen</span><div><h3>Compteurs cassés</h3><p>Les chiffres clés s'affichent "+K", "+K", "+" : l'animation ne charge pas ses valeurs.</p></div></div>
+    <div class="row"><span class="chip warn">Moyen</span><div><h3>Promesses contradictoires</h3><p>"100 % uptime" en haut, "99,9 %" dans les offres. "Remboursement 10 jours" d'un côté, "essai 24 h" de l'autre. Le bloc "Money Back Guarantee" parle en fait du support 24/7.</p></div></div>
+    <div class="row"><span class="chip warn">Moyen</span><div><h3>Paiement annoncé irréaliste</h3><p>La FAQ cite PayPal et les cartes bancaires. PayPal et Stripe interdisent ce type de service dans leurs conditions : compte gelé et fonds bloqués au premier signalement.</p></div></div>
+    <div class="row"><span class="chip warn">Moyen</span><div><h3>SEO de base absent</h3><p>Pas de meta description, pas d'image Open Graph, pas de favicon, avis clients en images donc invisibles pour Google, une seule page, aucune page légale (CGV, confidentialité, remboursement).</p></div></div>
+    <div class="row"><span class="chip ok">Bon</span><div><h3>Structure de conversion solide</h3><p>Hero, preuve sociale, 4 paliers de prix avec ancrage sur 12 mois, bénéfices, appareils, FAQ, contact WhatsApp. C'est le squelette classique qui marche sur le marché MENA.</p></div></div>
+  </div>
+</section>
+
+<section class="phase">
+  <div class="phase-head"><span class="letter">O</span><h2>Orienter : lecture d'un praticien</h2></div>
+  <p>J'ai vu passer beaucoup de projets de ce type en quinze ans. Le schéma est presque toujours le même : trois à six mois de ventes correctes, puis un blocage qui arrive par le paiement, pas par la police. Le processeur reçoit une plainte, gèle les fonds, et les rétrofacturations finissent le travail.</p>
+  <p>Ensuite viennent les retraits de domaine et d'hébergement demandés par les ayants droit (ACE, beIN, DAZN, ligues sportives). Aux États-Unis, le streaming illégal à but commercial est un délit pénal depuis 2020. En Europe, Europol mène des opérations régulières contre les revendeurs, pas seulement contre les fournisseurs de flux. Le revendeur avec un site à son nom et un WhatsApp marocain est le maillon le plus facile à identifier.</p>
+  <p>Côté acquisition, Google Ads et Meta refusent ces offres. Il ne reste que le SEO, que Google déclasse sur les requêtes "IPTV" après les signalements DMCA, et le bouche à oreille. Autrement dit, même techniquement parfait, ce site n'a pas de canal de croissance durable.</p>
+</section>
+
+<section class="phase">
+  <div class="phase-head"><span class="letter">D</span><h2>Décider : trois pistes que je peux construire</h2></div>
+  <div class="options">
+    <div class="opt"><span class="tag">Piste A · même marché</span><h3>OTT avec droits réels</h3><ul><li>Passer par un agrégateur ou un fournisseur en marque blanche qui détient les licences (bouquets arabes, africains, sport local)</li><li>Catalogue plus petit, mais paiement Stripe possible</li><li>Le site est la partie facile, le contrat de droits est le vrai chantier</li></ul></div>
+    <div class="opt"><span class="tag">Piste B · votre savoir-faire</span><h3>Installation et support</h3><ul><li>Vendre la configuration de Smart TV, box Android, réseau domestique, avec abonnements légaux (Netflix, Shahid, beIN Connect, OSN+)</li><li>Même tunnel WhatsApp, même logique de forfaits</li><li>Marge sur le service, pas sur le contenu</li></ul></div>
+    <div class="opt"><span class="tag">Piste C · contenu</span><h3>Comparateur streaming</h3><ul><li>Site éditorial qui compare les offres légales par pays et par sport</li><li>Revenus via programmes d'affiliation quand ils existent et publicité</li><li>Le SEO devient un actif au lieu d'un risque</li></ul></div>
+  </div>
+  <div class="keep">
+    <h3>Ce que je garde du site actuel, quelle que soit la piste</h3>
+    <ul>
+      <li>Les 4 paliers avec le 12 mois mis en avant comme meilleure affaire</li>
+      <li>Le contact WhatsApp en un clic, adapté au public visé</li>
+      <li>L'essai gratuit comme porte d'entrée, s'il est réellement tenable</li>
+      <li>La FAQ orientée objections (débit, appareils, délais de réponse)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="phase">
+  <div class="phase-head"><span class="letter">A</span><h2>Agir : le plan une fois la piste choisie</h2></div>
+  <ol class="steps">
+    <li>Vous me dites quelle piste, A, B ou C, et le pays cible.</li>
+    <li>Je livre une landing page statique rapide, en remplacement d'Elementor, qui charge en moins d'une seconde.</li>
+    <li>Vrai domaine en HTTPS, pages légales, meta et Open Graph, données structurées <code>Product</code> et <code>FAQPage</code>, avis en texte.</li>
+    <li>Tunnel de paiement réel (Stripe ou paiement local) et numéro WhatsApp Business vérifié.</li>
+    <li>Suivi des conversions dès le jour 1 : clic WhatsApp, début de paiement, achat.</li>
+    <li>Revue à 30 jours : taux de conversion par palier, puis ajustement des prix et des textes.</li>
+  </ol>
+  <p>Si vous avez déjà un contrat de diffusion signé avec un ayant droit, envoyez-le moi : dans ce cas je reconstruis la page actuelle telle quelle, corrigée et optimisée.</p>
+</section>
+
+<footer>Analyse fondée sur la page d'accueil publique uniquement. Je n'ai pas vu votre back-office, vos contrats ni vos chiffres de vente. Ceci n'est pas un avis juridique : pour la piste A, faites relire le contrat de licence par un avocat.</footer>
+</div>
