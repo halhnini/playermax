@@ -2,7 +2,7 @@
 // Edit tools-hub.html or the PAGES table below, then run: node build-tools.mjs
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
-const DOMAIN = "https://www.YOURDOMAIN.com";   // REPLACE with your domain
+const DOMAIN = "https://iptvplayplus.com";   // REPLACE with your domain
 const src = readFileSync("tools-hub.html", "utf8");
 const between = (s, a, b) => s.split(a)[1].split(b)[0];
 

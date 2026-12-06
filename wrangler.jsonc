@@ -1,13 +1,13 @@
 {
   // Static site on Cloudflare Workers: no Worker script needed, assets are served directly.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "lumio-tv",
+  "name": "iptvplayplus",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public",
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
-  }
-  // After the first deploy, add your domain:
-  // "routes": [{ "pattern": "www.YOURDOMAIN.com", "custom_domain": true }]
+  },
+  // Route (not custom_domain) because the zone already has a proxied DNS record for the apex.
+  "routes": [{ "pattern": "iptvplayplus.com/*", "zone_name": "iptvplayplus.com" }]
 }
