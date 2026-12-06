@@ -110,6 +110,12 @@ section.band{padding-block:80px}
 @media (max-width:860px){.benefits{grid-template-columns:1fr}}
 
 /* devices */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tcard{display:grid;gap:8px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:inherit;text-decoration:none}
+.tcard:hover{border-color:currentColor}
+.tcard svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tcard p{margin:0;opacity:.75}
+.tmore{text-align:center;margin-top:24px}
 .devices{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;padding:0;margin:0}
 .devices li{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:500;background:var(--surface)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:48px 0 0;counter-reset:s}
@@ -162,7 +168,7 @@ footer ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
 <header class="band">
   <nav class="in nav" aria-label="Hauptmenü">
     <a class="logo" href="#top"><i aria-hidden="true"></i><span data-brand>iptvplayplus</span></a>
-    <ul><li><a href="#plans">Tarife</a></li><li><a href="#why">Warum wir</a></li><li><a href="#devices">Geräte</a></li><li><a href="#faq">FAQ</a></li></ul>
+    <ul><li><a href="#plans">Tarife</a></li><li><a href="#why">Warum wir</a></li><li><a href="#devices">Geräte</a></li><li><a href="#tools">Kostenlose Tools</a></li><li><a href="#faq">FAQ</a></li></ul>
     <a class="btn btn-solid" href="https://iptvplayermax.com/">Gratis testen</a>
   </nav>
 </header>
@@ -225,6 +231,21 @@ footer ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
       <li><h3>Zugangsdaten erhalten</h3><p>Wir schicken sie in 5 bis 7 Minuten per WhatsApp.</p></li>
       <li><h3>Loslegen</h3><p>Folge unserer kurzen Anleitung für dein Gerät oder frag uns um Hilfe.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="band alt" id="tools" aria-labelledby="tools-h">
+  <div class="in">
+    <div class="head"><span class="eyebrow">Kostenlose Tools</span><h2 id="tools-h">Bring deinen Stream in Ordnung, bevor er das Spiel ruiniert</h2></div>
+    <nav class="tgrid" aria-label="Kostenlose Tools">
+      <a class="tcard" href="/de/tools/iptv-buffering-fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg><h3>Ruckel-Diagnose</h3><p>6 Fragen beantworten, wahrscheinliche Ursache und Lösung erhalten.</p></a>
+      <a class="tcard" href="/de/tools/iptv-internet-speed-calculator"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M2 9a14 14 0 0 1 20 0"/></svg><h3>Speed- &amp; Datenrechner</h3><p>Wie viele Mbit/s und GB pro Monat deine Bildschirme brauchen.</p></a>
+      <a class="tcard" href="/de/tools/m3u-playlist-checker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><h3>M3U-Playlist-Checker</h3><p>Finde defekte Zeilen, Duplikate und fehlende EPG-IDs.</p></a>
+      <a class="tcard" href="/de/tools/mac-address-formatter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><h3>MAC-Adresse formatieren</h3><p>MAC formatieren, prüfen und auf deinem Gerät finden.</p></a>
+      <a class="tcard" href="/de/tools/football-match-time-converter"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Anstoßzeit-Rechner</h3><p>Anstoßzeit in deiner Zeitzone, für jede Liga.</p></a>
+      <a class="tcard" href="/de/tools/best-streaming-device"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Welches Gerät?</h3><p>Das beste Streaming-Setup für deinen TV und dein Budget.</p></a>
+    </nav>
+    <p class="tmore"><a href="/de/tools">Kostenlose Tools</a> · <a href="/de/guides">Geräte-Anleitungen</a></p>
   </div>
 </section>
 
