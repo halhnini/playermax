@@ -41,7 +41,8 @@ const strip = s => s.replace(/<!--i18n-->[\s\S]*?<!--\/i18n-->\n?/g, "");
 function inject(html, lang, rel) {
   const p = urlPath(rel), indexable = !rel.endsWith("404.html");
   const alt = indexable ? ["en", ...LANGS].map(l => `<link rel="alternate" hreflang="${l}" href="${DOMAIN}${langUrl(l, p)}">`).join("\n")
-    + `\n<link rel="alternate" hreflang="x-default" href="${DOMAIN}${p}">` : "";
+    + `\n<link rel="alternate" hreflang="x-default" href="${DOMAIN}${p}">`
+    + (html.includes('rel="canonical"') ? "" : `\n<link rel="canonical" href="${DOMAIN}${langUrl(lang, p)}">`) : "";
   const arabic = lang === "ar" ? `\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
 <style>body,h1,h2,h3,.logo,.big,.btn,input,select,textarea{font-family:"Cairo",system-ui,sans-serif!important}</style>` : "";
   const head = `<!--i18n-->\n${alt}${arabic}\n<style>.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
@@ -90,3 +91,28 @@ ${enUrls.flatMap(p => ["en", ...LANGS].map(l => `  <url><loc>${DOMAIN}${langUrl(
 const unused = [...hits].filter(([, n]) => !n).map(([k]) => k);
 console.log(`${files.length} files x ${LANGS.length} languages, ${rows.length} strings, ${enUrls.length * 5} URLs in sitemap`);
 if (unused.length) console.log("Strings never found (check spelling against the page):\n  " + unused.join("\n  "));
+
+// ---- llms.txt: a plain index of the English pages for AI search engines
+{
+  const meta = p => { const s = readFileSync(join(PUB, p === "/" ? "index.html" : p.slice(1) + ".html"), "utf8");
+    return [s.match(/<title>(.*?)<\/title>/)[1], (s.match(/name="description" content="(.*?)"/) || [])[1]]; };
+  const list = f => enUrls.filter(f).sort().map(p => { const [t, d] = meta(p); return `- [${t}](${DOMAIN}${p})${d ? ": " + d : ""}`; }).join("\n");
+  writeFileSync(join(PUB, "llms.txt"), `# iptvplayplus
+
+> Free streaming tools and device guides: internet speed calculator, IPTV buffering diagnostic, M3U playlist checker, MAC address formatter, football match time converter and streaming device picker. In English, French, Arabic, Spanish and German (/fr, /ar, /es, /de).
+
+Support: WhatsApp +1 701 885 0996.
+
+## Free tools
+
+${list(p => p.startsWith("/tools"))}
+
+## Device guides
+
+${list(p => p.startsWith("/guides"))}
+
+## Site
+
+${list(p => ["/", "/terms", "/privacy", "/refund"].includes(p))}
+`);
+}

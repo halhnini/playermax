@@ -501,3 +501,22 @@ Avec moins de 2 Go de RAM, une box peut saccader en 4K quoi que vous fassiez. Pa
 مع أقل من 2 جيجابايت من الذاكرة قد يتقطع الجهاز في 4K مهما فعلت. انتقل إلى Full HD على هذا الجهاز.
 Con menos de 2 GB de RAM, un box puede dar tirones en 4K hagas lo que hagas. Cambia a Full HD en ese box.
 Mit weniger als 2 GB RAM kann eine Box bei 4K ruckeln, egal was du tust. Stell sie auf Full HD um.
+
+
+Short, device-by-device guides for two common problems: finding the MAC address an IPTV app asks for, and stopping a stream that keeps buffering. Each guide gives the exact menu path, then what to check if it does not work.
+Des guides courts, appareil par appareil, pour deux problèmes fréquents : trouver l’adresse MAC qu’une application IPTV demande, et arrêter un flux qui coupe sans cesse. Chaque guide donne le chemin exact dans les menus, puis quoi vérifier si cela ne marche pas.
+أدلة قصيرة لكل جهاز على حدة لمشكلتين شائعتين: العثور على عنوان MAC الذي يطلبه تطبيق IPTV، وإيقاف البث الذي يتقطع باستمرار. يعطيك كل دليل المسار الدقيق في القوائم، ثم ما يجب التحقق منه إذا لم ينجح ذلك.
+Guías cortas, dispositivo por dispositivo, para dos problemas frecuentes: encontrar la dirección MAC que pide una app de IPTV y detener una emisión que se corta sin parar. Cada guía da la ruta exacta en los menús y luego qué revisar si no funciona.
+Kurze Anleitungen für jedes Gerät zu zwei häufigen Problemen: die MAC-Adresse finden, nach der eine IPTV-App fragt, und einen Stream stoppen, der ständig ruckelt. Jede Anleitung nennt den genauen Menüpfad und danach, was du prüfen solltest, wenn es nicht klappt.
+
+Most IPTV apps link your account to the MAC address of your TV or box. Pick your device to see where it is shown and which address to use, Wi-Fi or Ethernet.
+La plupart des applications IPTV associent votre compte à l’adresse MAC de votre TV ou de votre box. Choisissez votre appareil pour voir où elle s’affiche et quelle adresse utiliser, Wi-Fi ou Ethernet.
+تربط معظم تطبيقات IPTV حسابك بعنوان MAC الخاص بتلفازك أو جهاز الاستقبال. اختر جهازك لترى أين يظهر وأي عنوان تستخدم، Wi-Fi أو Ethernet.
+La mayoría de las apps de IPTV vinculan tu cuenta a la dirección MAC de tu TV o tu box. Elige tu dispositivo para ver dónde aparece y qué dirección usar, Wi-Fi o Ethernet.
+Die meisten IPTV-Apps verknüpfen dein Konto mit der MAC-Adresse deines Fernsehers oder deiner Box. Wähle dein Gerät, um zu sehen, wo sie angezeigt wird und welche Adresse du nutzt, WLAN oder Ethernet.
+
+Buffering usually comes from slow or unstable Wi-Fi, busy peak hours or a device that is too weak. Each guide lists the settings to change on that device, starting with the one that fixes the most cases.
+Les coupures viennent le plus souvent d’un Wi-Fi lent ou instable, des heures de pointe ou d’un appareil trop faible. Chaque guide liste les réglages à changer sur cet appareil, en commençant par celui qui règle le plus de cas.
+يأتي التقطيع غالبًا من شبكة Wi-Fi بطيئة أو غير مستقرة، أو من ساعات الذروة، أو من جهاز ضعيف. يسرد كل دليل الإعدادات التي يجب تغييرها على هذا الجهاز، بدءًا بالإعداد الذي يحل أكبر عدد من الحالات.
+Los cortes suelen venir de un Wi-Fi lento o inestable, de las horas punta o de un dispositivo demasiado débil. Cada guía enumera los ajustes que cambiar en ese dispositivo, empezando por el que resuelve más casos.
+Ruckeln kommt meist von langsamem oder instabilem WLAN, von Stoßzeiten oder von einem zu schwachen Gerät. Jede Anleitung listet die Einstellungen, die du an diesem Gerät ändern solltest, angefangen mit der, die die meisten Fälle löst.

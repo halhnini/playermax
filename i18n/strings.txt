@@ -3,17 +3,11 @@
 
 == HOME PAGE
 
-iptvplayplus Plans
-Forfaits iptvplayplus
-باقات iptvplayplus
-Planes de iptvplayplus
-iptvplayplus Tarife
-
-4K streaming on every device. Plans from $5/month on the yearly plan, 24-hour free trial, 10-day money back guarantee and 24/7 WhatsApp support.
-Streaming 4K sur tous vos appareils. Dès 5 $/mois avec le forfait annuel, essai gratuit de 24 h, satisfait ou remboursé 10 jours et support WhatsApp 24h/24.
-بث بجودة 4K على جميع أجهزتك. باقات تبدأ من 5$ شهريًا مع الاشتراك السنوي، تجربة مجانية 24 ساعة، ضمان استرداد خلال 10 أيام ودعم واتساب على مدار الساعة.
-Streaming en 4K en todos tus dispositivos. Planes desde 5 $/mes con el plan anual, prueba gratis de 24 h, garantía de devolución de 10 días y soporte por WhatsApp 24/7.
-4K-Streaming auf jedem Gerät. Tarife ab 5 $/Monat im Jahresabo, 24 Stunden kostenlos testen, 10 Tage Geld-zurück-Garantie und WhatsApp-Support rund um die Uhr.
+4K streaming on every device. Plans from $5/month on the yearly plan, 10-day money back guarantee and 24/7 WhatsApp support.
+Streaming 4K sur tous vos appareils. Dès 5 $/mois avec le forfait annuel, satisfait ou remboursé 10 jours et support WhatsApp 24h/24.
+بث بجودة 4K على جميع أجهزتك. باقات تبدأ من 5$ شهريًا مع الاشتراك السنوي، ضمان استرداد خلال 10 أيام ودعم واتساب على مدار الساعة.
+Streaming en 4K en todos tus dispositivos. Planes desde 5 $/mes con el plan anual, garantía de devolución de 10 días y soporte por WhatsApp 24/7.
+4K-Streaming auf jedem Gerät. Tarife ab 5 $/Monat im Jahresabo, 10 Tage Geld-zurück-Garantie und WhatsApp-Support rund um die Uhr.
 
 iptvplayplus: 4K streaming on every device
 iptvplayplus : le streaming 4K sur tous vos appareils
@@ -21,11 +15,11 @@ iptvplayplus: بث 4K على كل أجهزتك
 iptvplayplus: streaming 4K en todos tus dispositivos
 iptvplayplus: 4K-Streaming auf jedem Gerät
 
-Plans from $5/month. 24-hour free trial, 10-day money back guarantee.
-Dès 5 $/mois. Essai gratuit 24 h, satisfait ou remboursé 10 jours.
-باقات من 5$ شهريًا. تجربة مجانية 24 ساعة وضمان استرداد 10 أيام.
-Desde 5 $/mes. Prueba gratis de 24 h y devolución en 10 días.
-Ab 5 $/Monat. 24 Stunden gratis testen, 10 Tage Geld-zurück-Garantie.
+Plans from $5/month. 10-day money back guarantee.
+Dès 5 $/mois. Satisfait ou remboursé 10 jours.
+باقات من 5$ شهريًا. ضمان استرداد 10 أيام.
+Desde 5 $/mes. Devolución en 10 días.
+Ab 5 $/Monat. 10 Tage Geld-zurück-Garantie.
 
 Skip to content
 Aller au contenu
@@ -57,12 +51,6 @@ Warum wir
 >Preguntas frecuentes<
 >FAQ<
 
->Free trial<
->Essai gratuit<
->تجربة مجانية<
->Prueba gratis<
->Gratis testen<
-
 4K streaming · every device
 Streaming 4K · tous les appareils
 بث 4K · على كل الأجهزة
@@ -87,11 +75,11 @@ Regardez sur votre Smart TV, téléphone, tablette ou ordinateur, où que vous s
 Mira en tu Smart TV, móvil, tablet u ordenador, estés donde estés. Servidores estables, tecnología antibloqueo y una persona real en WhatsApp siempre que necesites ayuda.
 Schau auf deinem Smart-TV, Handy, Tablet oder Computer, wo immer du bist. Stabile Server, Anti-Freeze-Technologie und ein echter Mensch auf WhatsApp, wann immer du Hilfe brauchst.
 
-Start my 24h free trial
-Démarrer mon essai gratuit de 24 h
-ابدأ تجربتي المجانية 24 ساعة
-Empezar mi prueba gratis de 24 h
-Jetzt 24 h gratis testen
+Choose my plan
+Choisir mon forfait
+اختر باقتي
+Elegir mi plan
+Meinen Tarif wählen
 
 See plans
 Voir les forfaits
@@ -219,11 +207,11 @@ La qualité d’image s’adapte à votre connexion, du SD jusqu’à la 4K sur 
 La calidad de imagen se adapta a tu conexión, desde SD hasta 4K en pantallas compatibles.
 Die Bildqualität passt sich deiner Verbindung an, von SD bis 4K auf kompatiblen Bildschirmen.
 
-Not happy within 10 days? Message us and we refund you. Try it free for 24 hours first.
-Pas satisfait sous 10 jours ? Écrivez-nous et nous vous remboursons. Testez d’abord gratuitement pendant 24 h.
-غير راضٍ خلال 10 أيام؟ راسلنا ونعيد لك أموالك. جرّب مجانًا لمدة 24 ساعة أولًا.
-¿No estás contento en 10 días? Escríbenos y te devolvemos el dinero. Pruébalo gratis 24 horas antes.
-Nicht zufrieden innerhalb von 10 Tagen? Schreib uns und du bekommst dein Geld zurück. Teste vorher 24 Stunden gratis.
+Not happy within 10 days? Message us and we refund you.
+Pas satisfait sous 10 jours ? Écrivez-nous et nous vous remboursons.
+غير راضٍ خلال 10 أيام؟ راسلنا ونعيد لك أموالك.
+¿No estás contento en 10 días? Escríbenos y te devolvemos el dinero.
+Nicht zufrieden innerhalb von 10 Tagen? Schreib uns und du bekommst dein Geld zurück.
 
 Compatibility
 Compatibilité
@@ -273,11 +261,11 @@ Choisissez un forfait
 Elige un plan
 Tarif wählen
 
-Or start with the free 24-hour trial.
-Ou commencez par l’essai gratuit de 24 h.
-أو ابدأ بالتجربة المجانية لمدة 24 ساعة.
-O empieza con la prueba gratis de 24 horas.
-Oder starte mit dem kostenlosen 24-Stunden-Test.
+Every plan includes full access.
+Chaque forfait inclut l’accès complet.
+كل باقة تشمل الوصول الكامل.
+Todos los planes incluyen acceso completo.
+Jeder Tarif enthält vollen Zugang.
 
 Get your login
 Recevez vos identifiants
@@ -429,18 +417,6 @@ Entre 5 et 7 minutes après le paiement, par WhatsApp.
 Entre 5 y 7 minutos después del pago, por WhatsApp.
 5 bis 7 Minuten nach der Zahlung, per WhatsApp.
 
-Is there a free trial?
-Y a-t-il un essai gratuit ?
-هل توجد تجربة مجانية؟
-¿Hay prueba gratis?
-Gibt es einen kostenlosen Test?
-
-Yes. You get 24 hours of full access before you pay anything.
-Oui. Vous avez 24 h d’accès complet avant de payer quoi que ce soit.
-نعم. تحصل على 24 ساعة من الوصول الكامل قبل أن تدفع أي شيء.
-Sí. Tienes 24 horas de acceso completo antes de pagar nada.
-Ja. Du bekommst 24 Stunden vollen Zugang, bevor du etwas bezahlst.
-
 Can I get a refund?
 Puis-je être remboursé ?
 هل يمكنني استرداد أموالي؟
@@ -507,12 +483,6 @@ Bonjour ${CONFIG.brand},
 Hola ${CONFIG.brand},
 Hallo ${CONFIG.brand},
 
-I'd like to start the 24h free trial.
-je voudrais démarrer l’essai gratuit de 24 h.
-أود بدء التجربة المجانية لمدة 24 ساعة.
-quiero empezar la prueba gratis de 24 h.
-ich möchte den kostenlosen 24-Stunden-Test starten.
-
 I have a question before I subscribe.
 j’ai une question avant de m’abonner.
 لدي سؤال قبل الاشتراك.
@@ -575,11 +545,11 @@ Les règles qui s’appliquent quand vous vous abonnez à iptvplayplus : forfait
 Las normas que se aplican al suscribirte a iptvplayplus: planes, pago, uso del servicio, reembolsos y soporte.
 Die Regeln für dein iptvplayplus-Abo: Tarife, Zahlung, Nutzung des Dienstes, Rückerstattung und Support.
 
-These terms apply between you and iptvplayermax ("we", "us"). By starting a trial or buying a plan, you accept them.
-Ces conditions s’appliquent entre vous et iptvplayermax ("nous"), ("notre"). En démarrant un essai ou en achetant un forfait, vous les acceptez.
-تسري هذه الشروط بينك وبين iptvplayermax ("نحن")، ("لنا"). ببدء تجربة أو شراء باقة، فإنك توافق عليها.
-Estas condiciones se aplican entre tú y iptvplayermax ("nosotros"), ("nos"). Al iniciar una prueba o comprar un plan, las aceptas.
-Diese Bedingungen gelten zwischen dir und iptvplayermax ("wir"), ("uns"). Mit dem Start eines Tests oder dem Kauf eines Tarifs akzeptierst du sie.
+These terms apply between you and iptvplayermax ("we", "us"). By buying a plan, you accept them.
+Ces conditions s’appliquent entre vous et iptvplayermax ("nous"), ("notre"). En achetant un forfait, vous les acceptez.
+تسري هذه الشروط بينك وبين iptvplayermax ("نحن")، ("لنا"). بشراء باقة، فإنك توافق عليها.
+Estas condiciones se aplican entre tú y iptvplayermax ("nosotros"), ("nos"). Al comprar un plan, las aceptas.
+Diese Bedingungen gelten zwischen dir und iptvplayermax ("wir"), ("uns"). Mit dem Kauf eines Tarifs akzeptierst du sie.
 
 1. The service
 1. Le service
@@ -593,23 +563,11 @@ Nous vous donnons accès à des chaînes de télévision en direct et à des con
 Te damos acceso a canales de TV en directo y contenidos a la carta, tal como se describen en nuestra web y en nuestra lista de canales. El catálogo se ofrece mediante acuerdos de distribución con los titulares de derechos. Se pueden añadir o retirar canales o títulos cuando esos acuerdos cambian. Te avisaremos de cualquier cambio importante.
 Wir geben dir Zugang zu Live-TV-Sendern und Inhalten auf Abruf, wie auf unserer Website und in unserer Senderliste beschrieben. Der Katalog wird im Rahmen von Vertriebsvereinbarungen mit den Rechteinhabern bereitgestellt. Sender oder Titel können hinzukommen oder wegfallen, wenn sich diese Vereinbarungen ändern. Über wichtige Änderungen informieren wir dich.
 
-2. Free trial
-2. Essai gratuit
-2. التجربة المجانية
-2. Prueba gratis
-2. Kostenloser Test
-
-You can request one 24-hour free trial per person and per device. We may refuse a trial if we see repeated requests from the same person.
-Vous pouvez demander un essai gratuit de 24 h par personne et par appareil. Nous pouvons refuser un essai en cas de demandes répétées de la même personne.
-يمكنك طلب تجربة مجانية واحدة لمدة 24 ساعة لكل شخص ولكل جهاز. قد نرفض التجربة إذا لاحظنا طلبات متكررة من الشخص نفسه.
-Puedes pedir una prueba gratis de 24 horas por persona y por dispositivo. Podemos rechazar una prueba si vemos solicitudes repetidas de la misma persona.
-Du kannst einen kostenlosen 24-Stunden-Test pro Person und Gerät anfordern. Bei wiederholten Anfragen derselben Person können wir einen Test ablehnen.
-
-3. Plans and payment
-3. Forfaits et paiement
-3. الباقات والدفع
-3. Planes y pago
-3. Tarife und Zahlung
+2. Plans and payment
+2. Forfaits et paiement
+2. الباقات والدفع
+2. Planes y pago
+2. Tarife und Zahlung
 
 Plans last 1, 3, 6 or 12 months. Prices are shown in US dollars and include all fees unless stated otherwise.
 Les forfaits durent 1, 3, 6 ou 12 mois. Les prix sont affichés en dollars américains et incluent tous les frais, sauf mention contraire.
@@ -629,11 +587,11 @@ Vos identifiants sont envoyés sur WhatsApp, en général 5 à 7 minutes après 
 Tus datos de acceso se envían por WhatsApp, normalmente de 5 a 7 minutos después del pago.
 Deine Zugangsdaten werden per WhatsApp verschickt, meist 5 bis 7 Minuten nach der Zahlung.
 
-4. Using your account
-4. Utilisation de votre compte
-4. استخدام حسابك
-4. Uso de tu cuenta
-4. Nutzung deines Kontos
+3. Using your account
+3. Utilisation de votre compte
+3. استخدام حسابك
+3. Uso de tu cuenta
+3. Nutzung deines Kontos
 
 Your subscription is for personal, private use in your household.
 Votre abonnement est réservé à un usage personnel et privé dans votre foyer.
@@ -659,11 +617,11 @@ Gardez vos identifiants pour vous. Vous êtes responsable de ce qui se passe sur
 Mantén tus datos de acceso en privado. Eres responsable de lo que ocurra en tu cuenta.
 Halte deine Zugangsdaten geheim. Du bist für alles verantwortlich, was auf deinem Konto passiert.
 
-5. Quality and availability
-5. Qualité et disponibilité
-5. الجودة والتوفر
-5. Calidad y disponibilidad
-5. Qualität und Verfügbarkeit
+4. Quality and availability
+4. Qualité et disponibilité
+4. الجودة والتوفر
+4. Calidad y disponibilidad
+4. Qualität und Verfügbarkeit
 
 We target 99.9% server uptime. Picture quality depends on your device and your internet connection. We recommend 30 to 50 Mbps for a smooth stream. Short interruptions for maintenance can happen, and we try to schedule them outside peak hours.
 Nous visons 99,9 % de disponibilité des serveurs. La qualité d’image dépend de votre appareil et de votre connexion internet. Nous recommandons 30 à 50 Mbit/s pour une image fluide. De courtes interruptions pour maintenance peuvent avoir lieu, et nous essayons de les prévoir hors des heures de pointe.
@@ -671,11 +629,11 @@ Nous visons 99,9 % de disponibilité des serveurs. La qualité d’image dépend
 Buscamos un 99,9 % de disponibilidad del servidor. La calidad de imagen depende de tu dispositivo y de tu conexión a internet. Recomendamos de 30 a 50 Mbps para una imagen fluida. Puede haber cortes breves por mantenimiento, y tratamos de programarlos fuera de las horas punta.
 Wir streben 99,9 % Server-Verfügbarkeit an. Die Bildqualität hängt von deinem Gerät und deiner Internetverbindung ab. Wir empfehlen 30 bis 50 Mbit/s für einen flüssigen Stream. Kurze Wartungsunterbrechungen können vorkommen, wir legen sie möglichst außerhalb der Stoßzeiten.
 
-6. Refunds
-6. Remboursements
-6. الاسترداد
-6. Reembolsos
-6. Rückerstattungen
+5. Refunds
+5. Remboursements
+5. الاسترداد
+5. Reembolsos
+5. Rückerstattungen
 
 You can ask for a full refund within 10 days of purchase. See our <a href="/refund">refund policy</a> for details.
 Vous pouvez demander un remboursement intégral dans les 10 jours suivant l’achat. Voir notre <a href="/refund">politique de remboursement</a> pour les détails.
@@ -683,11 +641,11 @@ Vous pouvez demander un remboursement intégral dans les 10 jours suivant l’ac
 Puedes pedir un reembolso completo en los 10 días siguientes a la compra. Consulta nuestra <a href="/refund">política de reembolso</a> para más detalles.
 Du kannst innerhalb von 10 Tagen nach dem Kauf eine volle Rückerstattung verlangen. Details in unserer <a href="/refund">Rückerstattungsrichtlinie</a>.
 
-7. Support
-7. Support
-7. الدعم
-7. Soporte
-7. Support
+6. Support
+6. Support
+6. الدعم
+6. Soporte
+6. Support
 
 Our team answers on WhatsApp at +1 701 885 0996, 24 hours a day. We usually reply within 1 to 2 hours, and up to 3 hours at peak times.
 Notre équipe répond sur WhatsApp au +1 701 885 0996, 24 h sur 24. Nous répondons en général sous 1 à 2 heures, et jusqu’à 3 heures aux heures de pointe.
@@ -695,11 +653,11 @@ Notre équipe répond sur WhatsApp au +1 701 885 0996, 24 h sur 24. Nous répond
 Nuestro equipo responde por WhatsApp en el +1 701 885 0996, las 24 horas. Solemos responder en 1 a 2 horas, y hasta 3 horas en horas punta.
 Unser Team antwortet auf WhatsApp unter +1 701 885 0996, rund um die Uhr. Meist antworten wir innerhalb von 1 bis 2 Stunden, zu Stoßzeiten bis zu 3 Stunden.
 
-8. Liability
-8. Responsabilité
-8. المسؤولية
-8. Responsabilidad
-8. Haftung
+7. Liability
+7. Responsabilité
+7. المسؤولية
+7. Responsabilidad
+7. Haftung
 
 We are responsible for providing the service as described. We are not responsible for problems caused by your internet provider, your device or events outside our control. Nothing in these terms removes rights you have under the consumer law of your country.
 Nous sommes responsables de la fourniture du service tel que décrit. Nous ne sommes pas responsables des problèmes causés par votre fournisseur d’accès, votre appareil ou des événements hors de notre contrôle. Rien dans ces conditions ne supprime les droits que vous donne le droit de la consommation de votre pays.
@@ -707,11 +665,11 @@ Nous sommes responsables de la fourniture du service tel que décrit. Nous ne so
 Somos responsables de prestar el servicio tal como se describe. No somos responsables de problemas causados por tu proveedor de internet, tu dispositivo o hechos fuera de nuestro control. Nada en estas condiciones elimina los derechos que te da la ley de consumo de tu país.
 Wir sind dafür verantwortlich, den Dienst wie beschrieben bereitzustellen. Für Probleme durch deinen Internetanbieter, dein Gerät oder Ereignisse außerhalb unserer Kontrolle haften wir nicht. Nichts in diesen Bedingungen schränkt deine Rechte aus dem Verbraucherrecht deines Landes ein.
 
-9. Changes to these terms
-9. Modifications de ces conditions
-9. تعديل هذه الشروط
-9. Cambios en estas condiciones
-9. Änderungen dieser Bedingungen
+8. Changes to these terms
+8. Modifications de ces conditions
+8. تعديل هذه الشروط
+8. Cambios en estas condiciones
+8. Änderungen dieser Bedingungen
 
 We may update these terms. The new version applies to plans bought after the update date shown at the top of this page.
 Nous pouvons mettre à jour ces conditions. La nouvelle version s’applique aux forfaits achetés après la date de mise à jour indiquée en haut de cette page.
@@ -719,11 +677,11 @@ Nous pouvons mettre à jour ces conditions. La nouvelle version s’applique aux
 Podemos actualizar estas condiciones. La nueva versión se aplica a los planes comprados después de la fecha de actualización indicada al principio de esta página.
 Wir können diese Bedingungen aktualisieren. Die neue Fassung gilt für Tarife, die nach dem oben auf dieser Seite angegebenen Datum gekauft werden.
 
-10. Applicable law
-10. Droit applicable
-10. القانون المطبق
-10. Ley aplicable
-10. Anwendbares Recht
+9. Applicable law
+9. Droit applicable
+9. القانون المطبق
+9. Ley aplicable
+9. Anwendbares Recht
 
 Before going to court, contact us on WhatsApp so we can try to solve the problem together.
 Avant toute action en justice, contactez-nous sur WhatsApp pour que nous tentions de régler le problème ensemble.
@@ -808,18 +766,6 @@ Nous confirmons sous 24 heures et remboursons sur le moyen de paiement utilisé.
 نؤكد خلال 24 ساعة ونعيد المبلغ إلى وسيلة الدفع التي استخدمتها. حسب بنكك، يظهر المبلغ خلال 3 إلى 10 أيام عمل. يتوقف وصولك عند إصدار الاسترداد.
 Confirmamos en 24 horas y devolvemos el dinero al método de pago que usaste. Según tu banco, el dinero aparece en 3 a 10 días hábiles. Tu acceso se detiene cuando se emite el reembolso.
 Wir bestätigen innerhalb von 24 Stunden und erstatten auf die verwendete Zahlungsart. Je nach Bank ist das Geld in 3 bis 10 Werktagen da. Dein Zugang endet mit der Rückerstattung.
-
-Try first, for free
-Testez d’abord, gratuitement
-جرّب أولًا مجانًا
-Pruébalo primero, gratis
-Erst gratis testen
-
-Not sure the service works well on your TV or your connection? Start with the 24-hour free trial before you pay.
-Pas sûr que le service fonctionne bien sur votre TV ou votre connexion ? Commencez par l’essai gratuit de 24 h avant de payer.
-لست متأكدًا من أن الخدمة تعمل جيدًا على تلفازك أو اتصالك؟ ابدأ بالتجربة المجانية لمدة 24 ساعة قبل الدفع.
-¿No sabes si el servicio funciona bien en tu TV o tu conexión? Empieza con la prueba gratis de 24 horas antes de pagar.
-Unsicher, ob der Dienst auf deinem TV oder mit deiner Verbindung gut läuft? Starte mit dem kostenlosen 24-Stunden-Test, bevor du zahlst.
 
 What personal data iptvplayplus collects, why, how long we keep it and how to delete it.
 Quelles données personnelles iptvplayplus collecte, pourquoi, combien de temps nous les gardons et comment les supprimer.
@@ -2524,3 +2470,10 @@ Bien aussi
 خيار جيد أيضًا
 También buena opción
 Auch gut
+
+
+Start with the buffering diagnostic if your picture freezes, or the speed calculator if you are choosing an internet plan. The MAC address formatter and the device guides help when an app asks for your device ID, and the match time converter shows kick-off in your own time zone.
+Commencez par le diagnostic de coupures si votre image se fige, ou par le calculateur de débit si vous choisissez une offre internet. Le formateur d’adresse MAC et les guides par appareil vous aident quand une application demande l’identifiant de votre appareil, et le convertisseur d’horaires affiche le coup d’envoi dans votre fuseau horaire.
+ابدأ بتشخيص التقطيع إذا تجمدت الصورة، أو بحاسبة السرعة إذا كنت تختار باقة إنترنت. يساعدك منسق عنوان MAC وأدلة الأجهزة عندما يطلب تطبيق معرّف جهازك، ويعرض محوّل مواعيد المباريات وقت الانطلاق بتوقيتك المحلي.
+Empieza por el diagnóstico de cortes si la imagen se congela, o por la calculadora de velocidad si estás eligiendo una tarifa de internet. El formateador de dirección MAC y las guías por dispositivo te ayudan cuando una app pide el identificador de tu dispositivo, y el conversor de horarios muestra el inicio del partido en tu zona horaria.
+Starte mit der Ruckel-Diagnose, wenn dein Bild einfriert, oder mit dem Geschwindigkeitsrechner, wenn du einen Internettarif auswählst. Der MAC-Adressen-Formatierer und die Geräte-Anleitungen helfen, wenn eine App nach der Geräte-ID fragt, und der Anstoßzeit-Umrechner zeigt den Anpfiff in deiner Zeitzone.

@@ -86,7 +86,7 @@ function page(base, title, desc, path, ld, body) {
   const main = base.match(/<main class="band"><div class="in">[\s\S]*<\/div><\/main>/)[0];
   const tool = (main.match(/<section class="tool"[\s\S]*?<\/section>/) || [""])[0].replace(/<h1 (id="t\d")>([\s\S]*?)<\/h1>/, "<h2 $1>$2</h2>");
   return base
-    .replace(/<title>[\s\S]*?<\/title>/, `<title>${title} | iptvplayermax</title>`)
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${title} | iptvplayplus</title>`)
     .replace(/(<meta name="description" content=")[^"]*/, `$1${desc}`)
     .replace(/(<link rel="canonical" href=")[^"]*/, `$1${DOMAIN}${path}`)
     .replace(/(<meta property="og:title" content=")[^"]*/, `$1${title}`)
@@ -162,9 +162,12 @@ const hubT = "Device Guides: MAC Address and Buffering Fixes";
 const hubD = "Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.";
 writeFileSync("public/guides.html", page(macBase, hubT, hubD, "/guides", [], () => `<article class="guide">
 <h1>${hubT}</h1>
+<p>Short, device-by-device guides for two common problems: finding the MAC address an IPTV app asks for, and stopping a stream that keeps buffering. Each guide gives the exact menu path, then what to check if it does not work.</p>
 <h2>Find the MAC address</h2>
+<p>Most IPTV apps link your account to the MAC address of your TV or box. Pick your device to see where it is shown and which address to use, Wi-Fi or Ethernet.</p>
 ${links("mac-address", MAC)}
 <h2>Fix buffering</h2>
+<p>Buffering usually comes from slow or unstable Wi-Fi, busy peak hours or a device that is too weak. Each guide lists the settings to change on that device, starting with the one that fixes the most cases.</p>
 ${links("buffering", BUF)}
 </article>`).replace('<script src="/tools/tools.js"></script>\n', ""));
 

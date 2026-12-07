@@ -45,7 +45,7 @@ const css = between(src, "<style>", "</style>") + `
 .page-top{padding-block:28px 8px}
 .crumbs{font-size:.86rem;color:var(--muted)} .crumbs a{color:var(--muted)}
 .about{display:grid;gap:14px;margin-bottom:40px;max-width:760px}
-.about h3{font-size:1rem} .about p{color:var(--muted)}
+.about h2{font-size:1rem} .card h2{font-size:1.1rem} .about p{color:var(--muted)}
 .more{display:grid;gap:14px;margin-bottom:48px}
 .tool{margin-top:16px}`;
 const header = src.match(/<header[\s\S]*?<\/header>/)[0];
@@ -69,7 +69,7 @@ const head = (title, desc, path, ld) => `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${title} | iptvplayermax</title>
+<title>${title} | iptvplayplus</title>
 <meta name="description" content="${desc}">
 <link rel="canonical" href="${DOMAIN}${path}">
 <meta property="og:title" content="${title}">
@@ -106,7 +106,7 @@ for (const id of IDS) {
 <nav class="page-top crumbs" aria-label="Breadcrumb"><a href="/tools">Free tools</a> › ${p.title.split(":")[0]}</nav>
 ${sections[id]}
 <section class="about" aria-label="Questions">
-${p.faq.map(([q, a]) => `<div><h3>${q}</h3><p>${a}</p></div>`).join("\n")}
+${p.faq.map(([q, a]) => `<div><h2>${q}</h2><p>${a}</p></div>`).join("\n")}
 </section>
 <section class="more" aria-labelledby="more-h"><h2 id="more-h">More free tools</h2>
 <nav class="grid" aria-label="Other tools">${IDS.filter(x => x !== id).map(x => cardLink(x)).join("")}</nav></section>
@@ -130,3 +130,18 @@ ${urls.map(u => `  <url><loc>${DOMAIN}${u}</loc></url>`).join("\n")}
 </urlset>
 `);
 console.log("built", IDS.length, "tool pages + hub + sitemap");
+
+// ---- homepage JSON-LD, regenerated from the FAQ in public/index.html so they never drift
+{
+  const f = "public/index.html"; let s = readFileSync(f, "utf8");
+  const faq = eval(s.match(/faq: (\[[\s\S]*?\n  \])/)[1]);
+  const ld = [
+    { "@context": "https://schema.org", "@type": "Organization", name: "iptvplayplus", legalName: "iptvplayermax", url: DOMAIN + "/",
+      contactPoint: { "@type": "ContactPoint", telephone: "+1-701-885-0996", contactType: "customer support", availableLanguage: ["English", "French", "Arabic", "Spanish", "German"] } },
+    { "@context": "https://schema.org", "@type": "WebSite", name: "iptvplayplus", url: DOMAIN + "/" },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }
+  ];
+  s = s.replace(/<!--ld-->[\s\S]*?<!--\/ld-->\n/, "")
+    .replace("</head>", `<!--ld-->\n${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n")}\n<!--/ld-->\n</head>`);
+  writeFileSync(f, s);
+}
