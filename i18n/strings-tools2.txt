@@ -1,0 +1,705 @@
+== Tools 7 to 11: ping, screen, aspect ratio, Mbps, TV size. Same format as strings.txt.
+
+== CARDS
+
+Ping and jitter test
+Test de ping et de gigue
+اختبار البينغ والتذبذب
+Test de ping y jitter
+Ping- und Jitter-Test
+
+Check latency, jitter and failed requests for live TV and gaming.
+Vérifiez la latence, la gigue et les requêtes perdues pour la TV en direct et le jeu.
+تحقق من زمن الاستجابة والتذبذب والطلبات الفاشلة للبث المباشر والألعاب.
+Comprueba la latencia, el jitter y las peticiones fallidas para la TV en directo y los juegos.
+Prüfe Latenz, Jitter und fehlgeschlagene Anfragen für Live-TV und Gaming.
+
+>Screen test<
+>Test d’écran<
+>اختبار الشاشة<
+>Test de pantalla<
+>Bildschirmtest<
+
+Dead pixels, test patterns, refresh rate, resolution and HDR.
+Pixels morts, mires de test, fréquence, résolution et HDR.
+البكسلات الميتة وأنماط الاختبار ومعدل التحديث والدقة وHDR.
+Píxeles muertos, cartas de ajuste, frecuencia, resolución y HDR.
+Pixelfehler, Testbilder, Bildwiederholrate, Auflösung und HDR.
+
+>Aspect ratio calculator<
+>Calculateur de ratio d’image<
+>حاسبة نسبة العرض إلى الارتفاع<
+>Calculadora de relación de aspecto<
+>Seitenverhältnis-Rechner<
+
+Simplify any width and height, and resize without stretching.
+Simplifiez une largeur et une hauteur, et redimensionnez sans déformer.
+بسّط أي عرض وارتفاع، وغيّر الحجم دون تمطيط الصورة.
+Simplifica cualquier ancho y alto, y cambia el tamaño sin estirar.
+Vereinfache jede Breite und Höhe und skaliere ohne Verzerrung.
+
+>Mbps to MB/s converter<
+>Convertisseur Mbps en Mo/s<
+>محوّل Mbps إلى MB/s<
+>Conversor de Mbps a MB/s<
+>Mbit/s-in-MB/s-Umrechner<
+
+Convert speeds and see how long a download takes.
+Convertissez les débits et voyez combien de temps prend un téléchargement.
+حوّل السرعات واعرف كم يستغرق التنزيل.
+Convierte velocidades y mira cuánto tarda una descarga.
+Rechne Geschwindigkeiten um und sieh, wie lange ein Download dauert.
+
+>TV size and distance<
+>Taille de TV et distance<
+>حجم التلفاز والمسافة<
+>Tamaño de TV y distancia<
+>TV-Größe und Abstand<
+
+Best TV size for your room, seating distance and wall height.
+La bonne taille de TV pour votre pièce, la distance de vision et la hauteur au mur.
+أفضل حجم تلفاز لغرفتك ومسافة الجلوس وارتفاع التثبيت على الحائط.
+El tamaño de TV ideal para tu salón, la distancia y la altura en la pared.
+Die richtige TV-Größe für deinen Raum, Sitzabstand und Wandhöhe.
+
+== PING
+
+Measures how fast and how steady your connection answers. Close other downloads for a fair result.
+Mesure la rapidité et la régularité de votre connexion. Fermez les autres téléchargements pour un résultat juste.
+يقيس سرعة استجابة اتصالك ومدى ثباته. أغلق التنزيلات الأخرى للحصول على نتيجة دقيقة.
+Mide lo rápido y lo estable que responde tu conexión. Cierra otras descargas para un resultado justo.
+Misst, wie schnell und gleichmäßig deine Verbindung antwortet. Schließe andere Downloads für ein faires Ergebnis.
+
+>Start the test<
+>Lancer le test<
+>ابدأ الاختبار<
+>Empezar el test<
+>Test starten<
+
+The test sends 40 small requests to our nearest server and times each round trip. It is close to a ping, but it is not an ICMP ping, and failed requests stand in for packet loss.
+Le test envoie 40 petites requêtes à notre serveur le plus proche et chronomètre chaque aller-retour. C’est proche d’un ping, mais ce n’est pas un ping ICMP, et les requêtes perdues tiennent lieu de perte de paquets.
+يرسل الاختبار 40 طلبًا صغيرًا إلى أقرب خادم لدينا ويقيس زمن كل رحلة ذهابًا وإيابًا. النتيجة قريبة من البينغ لكنها ليست بينغ ICMP، والطلبات الفاشلة تقوم مقام فقدان الحزم.
+El test envía 40 peticiones pequeñas a nuestro servidor más cercano y mide cada ida y vuelta. Se parece a un ping, pero no es un ping ICMP, y las peticiones fallidas sustituyen a la pérdida de paquetes.
+Der Test schickt 40 kleine Anfragen an unseren nächsten Server und misst jede Hin- und Rücklaufzeit. Das kommt einem Ping nahe, ist aber kein ICMP-Ping, und fehlgeschlagene Anfragen stehen für Paketverlust.
+
+>Average ping<
+>Ping moyen<
+>متوسط البينغ<
+>Ping medio<
+>Durchschnittlicher Ping<
+
+>No answer<
+>Pas de réponse<
+>لا يوجد رد<
+>Sin respuesta<
+>Keine Antwort<
+
+Every request failed. Check that you are online and try again.
+Toutes les requêtes ont échoué. Vérifiez que vous êtes connecté et réessayez.
+فشلت كل الطلبات. تأكد من اتصالك بالإنترنت ثم أعد المحاولة.
+Todas las peticiones han fallado. Comprueba que tienes conexión y vuelve a intentarlo.
+Alle Anfragen sind fehlgeschlagen. Prüfe, ob du online bist, und versuche es erneut.
+
+"Best ping"
+"Meilleur ping"
+"أفضل بينغ"
+"Mejor ping"
+"Bester Ping"
+
+"Jitter"
+"Gigue"
+"التذبذب"
+"Jitter"
+"Jitter"
+
+"Failed requests"
+"Requêtes perdues"
+"الطلبات الفاشلة"
+"Peticiones fallidas"
+"Fehlgeschlagene Anfragen"
+
+"Great"
+"Excellent"
+"ممتاز"
+"Excelente"
+"Sehr gut"
+
+"Unstable"
+"Instable"
+"غير مستقر"
+"Inestable"
+"Instabil"
+
+Fast and steady. Live TV, video calls and online games should run smoothly.
+Rapide et stable. La TV en direct, les appels vidéo et les jeux en ligne devraient être fluides.
+سريع وثابت. يجب أن يعمل البث المباشر ومكالمات الفيديو والألعاب عبر الإنترنت بسلاسة.
+Rápido y estable. La TV en directo, las videollamadas y los juegos en línea deberían ir fluidos.
+Schnell und stabil. Live-TV, Videoanrufe und Onlinespiele sollten flüssig laufen.
+
+Fine for streaming. Fast online games may feel a little late. Ethernet or 5 GHz Wi-Fi usually helps.
+Correct pour le streaming. Les jeux en ligne rapides peuvent sembler un peu en retard. L’Ethernet ou le Wi-Fi 5 GHz aide souvent.
+مناسب للبث. قد تبدو الألعاب السريعة متأخرة قليلًا. غالبًا ما يساعد كابل Ethernet أو شبكة Wi-Fi بتردد 5 GHz.
+Bien para streaming. Los juegos en línea rápidos pueden ir con algo de retraso. Ethernet o el Wi-Fi de 5 GHz suelen ayudar.
+Gut fürs Streaming. Schnelle Onlinespiele können leicht verzögert wirken. Ethernet oder 5-GHz-WLAN hilft meistens.
+
+High or uneven delay, or lost requests. Expect buffering on live TV. Restart the router, move closer to it or use a cable, then test again.
+Délai élevé ou irrégulier, ou requêtes perdues. Attendez-vous à des coupures en direct. Redémarrez le routeur, rapprochez-vous-en ou utilisez un câble, puis refaites le test.
+تأخير مرتفع أو غير منتظم، أو طلبات مفقودة. توقّع تقطيعًا في البث المباشر. أعد تشغيل الراوتر أو اقترب منه أو استخدم كابلًا، ثم أعد الاختبار.
+Retraso alto o irregular, o peticiones perdidas. Espera cortes en directo. Reinicia el router, acércate a él o usa un cable, y vuelve a probar.
+Hohe oder schwankende Verzögerung oder verlorene Anfragen. Rechne mit Ruckeln bei Live-TV. Starte den Router neu, geh näher heran oder nutze ein Kabel und teste erneut.
+
+== SCREEN
+
+Find dead or stuck pixels, check your resolution, refresh rate and HDR support.
+Repérez les pixels morts ou bloqués, vérifiez votre résolution, votre fréquence et la prise en charge du HDR.
+اكتشف البكسلات الميتة أو العالقة، وتحقق من الدقة ومعدل التحديث ودعم HDR.
+Encuentra píxeles muertos o atascados y comprueba tu resolución, frecuencia y compatibilidad HDR.
+Finde tote oder hängende Pixel und prüfe Auflösung, Bildwiederholrate und HDR-Unterstützung.
+
+>Start full-screen test<
+>Lancer le test plein écran<
+>ابدأ اختبار ملء الشاشة<
+>Empezar el test a pantalla completa<
+>Vollbildtest starten<
+
+Shows black, white, red, green, blue, grey, a gradient and a fine line pattern. Click, tap or press any key for the next screen. The last screen closes the test.
+Affiche du noir, du blanc, du rouge, du vert, du bleu, du gris, un dégradé et un motif de lignes fines. Cliquez, touchez ou appuyez sur une touche pour l’écran suivant. Le dernier écran ferme le test.
+يعرض الأسود والأبيض والأحمر والأخضر والأزرق والرمادي وتدرجًا ونمط خطوط دقيقة. انقر أو المس الشاشة أو اضغط أي زر للانتقال إلى الشاشة التالية. الشاشة الأخيرة تغلق الاختبار.
+Muestra negro, blanco, rojo, verde, azul, gris, un degradado y un patrón de líneas finas. Haz clic, toca o pulsa cualquier tecla para la siguiente pantalla. La última pantalla cierra el test.
+Zeigt Schwarz, Weiß, Rot, Grün, Blau, Grau, einen Verlauf und ein feines Linienmuster. Klicke, tippe oder drücke eine Taste für das nächste Bild. Das letzte Bild beendet den Test.
+
+A dot that stays black on every colour is a dead pixel. A dot that stays the same colour is a stuck pixel.
+Un point qui reste noir sur toutes les couleurs est un pixel mort. Un point qui garde toujours la même couleur est un pixel bloqué.
+النقطة التي تبقى سوداء على كل الألوان بكسل ميت. والنقطة التي تبقى بلون واحد بكسل عالق.
+Un punto que sigue negro en todos los colores es un píxel muerto. Un punto que siempre tiene el mismo color es un píxel atascado.
+Ein Punkt, der bei jeder Farbe schwarz bleibt, ist ein toter Pixel. Ein Punkt, der immer dieselbe Farbe zeigt, ist ein hängender Pixel.
+
+>Screen resolution<
+>Résolution de l’écran<
+>دقة الشاشة<
+>Resolución de pantalla<
+>Bildschirmauflösung<
+
+>Refresh rate<
+>Fréquence de rafraîchissement<
+>معدل التحديث<
+>Frecuencia de refresco<
+>Bildwiederholrate<
+
+>measuring<
+>mesure en cours<
+>جارٍ القياس<
+>midiendo<
+>wird gemessen<
+
+Test screen. Press any key for the next colour.
+Écran de test. Appuyez sur une touche pour la couleur suivante.
+شاشة الاختبار. اضغط أي زر للانتقال إلى اللون التالي.
+Pantalla de prueba. Pulsa cualquier tecla para el siguiente color.
+Testbild. Drücke eine Taste für die nächste Farbe.
+
+"Screen size in CSS pixels"
+"Taille d’écran en pixels CSS"
+"حجم الشاشة بوحدات بكسل CSS"
+"Tamaño de pantalla en píxeles CSS"
+"Bildschirmgröße in CSS-Pixeln"
+
+"Pixel ratio"
+"Ratio de pixels"
+"نسبة البكسل"
+"Relación de píxeles"
+"Pixelverhältnis"
+
+"Browser window"
+"Fenêtre du navigateur"
+"نافذة المتصفح"
+"Ventana del navegador"
+"Browserfenster"
+
+"Supported"
+"Pris en charge"
+"مدعوم"
+"Compatible"
+"Unterstützt"
+
+"Not detected"
+"Non détecté"
+"غير مكتشف"
+"No detectado"
+"Nicht erkannt"
+
+"Wide colour (P3)"
+"Couleurs étendues (P3)"
+"ألوان واسعة (P3)"
+"Color amplio (P3)"
+"Erweiterter Farbraum (P3)"
+
+== ASPECT RATIO
+
+Enter a width and a height. We simplify the ratio and work out new sizes that keep it.
+Saisissez une largeur et une hauteur. Nous simplifions le ratio et calculons les nouvelles tailles qui le conservent.
+أدخل عرضًا وارتفاعًا. نبسّط النسبة ونحسب المقاسات الجديدة التي تحافظ عليها.
+Introduce un ancho y un alto. Simplificamos la relación y calculamos nuevos tamaños que la mantienen.
+Gib Breite und Höhe ein. Wir kürzen das Verhältnis und berechnen neue Größen, die es beibehalten.
+
+Width (pixels)
+Largeur (pixels)
+العرض (بكسل)
+Ancho (píxeles)
+Breite (Pixel)
+
+Height (pixels)
+Hauteur (pixels)
+الارتفاع (بكسل)
+Alto (píxeles)
+Höhe (Pixel)
+
+New width, to find the matching height
+Nouvelle largeur, pour trouver la hauteur correspondante
+العرض الجديد، لمعرفة الارتفاع المناسب
+Nuevo ancho, para hallar el alto correspondiente
+Neue Breite, um die passende Höhe zu finden
+
+>Aspect ratio<
+>Ratio d’image<
+>نسبة العرض إلى الارتفاع<
+>Relación de aspecto<
+>Seitenverhältnis<
+
+"Widescreen (HD, 4K, most TVs)"
+"Écran large (HD, 4K, la plupart des TV)"
+"شاشة عريضة (HD و4K ومعظم أجهزة التلفاز)"
+"Panorámico (HD, 4K, casi todas las TV)"
+"Breitbild (HD, 4K, die meisten TVs)"
+
+"Classic TV"
+"TV classique"
+"تلفاز كلاسيكي"
+"TV clásica"
+"Klassisches TV"
+
+"16:10 monitor"
+"Écran 16:10"
+"شاشة 16:10"
+"Monitor 16:10"
+"16:10-Monitor"
+
+"Ultrawide (sold as 21:9)"
+"Ultra-large (vendu comme 21:9)"
+"فائقة العرض (تُباع كـ 21:9)"
+"Ultrapanorámico (vendido como 21:9)"
+"Ultrawide (als 21:9 verkauft)"
+
+"Vertical video"
+"Vidéo verticale"
+"فيديو عمودي"
+"Vídeo vertical"
+"Hochformat-Video"
+
+"Square"
+"Carré"
+"مربع"
+"Cuadrado"
+"Quadratisch"
+
+"Photo, laptop"
+"Photo, ordinateur portable"
+"صور، حاسوب محمول"
+"Foto, portátil"
+"Foto, Laptop"
+
+"Decimal"
+"Décimal"
+"عشري"
+"Decimal"
+"Dezimal"
+
+"Common name"
+"Nom courant"
+"الاسم الشائع"
+"Nombre habitual"
+"Übliche Bezeichnung"
+
+"Custom ratio"
+"Ratio personnalisé"
+"نسبة مخصصة"
+"Relación personalizada"
+"Eigenes Verhältnis"
+
+"Height for the new width"
+"Hauteur pour la nouvelle largeur"
+"الارتفاع للعرض الجديد"
+"Alto para el nuevo ancho"
+"Höhe für die neue Breite"
+
+== MBPS
+
+Internet plans are sold in megabits (Mbps). Downloads show megabytes (MB/s). One byte is 8 bits.
+Les offres internet sont vendues en mégabits (Mbps). Les téléchargements affichent des mégaoctets (Mo/s). Un octet vaut 8 bits.
+تُباع باقات الإنترنت بالميغابت (Mbps). وتعرض التنزيلات الميغابايت (MB/s). البايت الواحد يساوي 8 بت.
+Las tarifas de internet se venden en megabits (Mbps). Las descargas muestran megabytes (MB/s). Un byte son 8 bits.
+Internettarife werden in Megabit (Mbit/s) verkauft. Downloads zeigen Megabyte (MB/s). Ein Byte sind 8 Bit.
+
+for="mb-v">Speed
+for="mb-v">Débit
+for="mb-v">السرعة
+for="mb-v">Velocidad
+for="mb-v">Geschwindigkeit
+
+for="mb-u">Unit
+for="mb-u">Unité
+for="mb-u">الوحدة
+for="mb-u">Unidad
+for="mb-u">Einheit
+
+for="mb-size">File size
+for="mb-size">Taille du fichier
+for="mb-size">حجم الملف
+for="mb-size">Tamaño del archivo
+for="mb-size">Dateigröße
+
+for="mb-su">Size unit
+for="mb-su">Unité de taille
+for="mb-su">وحدة الحجم
+for="mb-su">Unidad de tamaño
+for="mb-su">Größeneinheit
+
+>Download speed<
+>Vitesse de téléchargement<
+>سرعة التنزيل<
+>Velocidad de descarga<
+>Download-Geschwindigkeit<
+
+>Time to download the file<
+>Temps pour télécharger le fichier<
+>الوقت اللازم لتنزيل الملف<
+>Tiempo para descargar el archivo<
+>Zeit für den Download der Datei<
+
+Real downloads are usually a little slower because of network overhead and Wi-Fi.
+Les vrais téléchargements sont en général un peu plus lents, à cause du réseau et du Wi-Fi.
+تكون التنزيلات الفعلية عادةً أبطأ قليلًا بسبب حمل الشبكة وشبكة Wi-Fi.
+Las descargas reales suelen ser algo más lentas por la sobrecarga de la red y el Wi-Fi.
+Echte Downloads sind meist etwas langsamer, wegen Netzwerk-Overhead und WLAN.
+
+== TV SIZE
+
+TV size, viewing distance and wall height
+Taille de TV, distance de vision et hauteur au mur
+حجم التلفاز ومسافة المشاهدة وارتفاع التثبيت
+Tamaño de TV, distancia de visión y altura en la pared
+TV-Größe, Sitzabstand und Wandhöhe
+
+Based on the SMPTE (30°) and THX (40°) viewing angle guidelines for 16:9 screens.
+Basé sur les recommandations d’angle de vision SMPTE (30°) et THX (40°) pour les écrans 16:9.
+مبني على إرشادات زاوية المشاهدة من SMPTE (30°) وTHX (40°) للشاشات بنسبة 16:9.
+Basado en las recomendaciones de ángulo de visión SMPTE (30°) y THX (40°) para pantallas 16:9.
+Basiert auf den Blickwinkel-Empfehlungen von SMPTE (30°) und THX (40°) für 16:9-Bildschirme.
+
+for="tv-unit">Units
+for="tv-unit">Unités
+for="tv-unit">الوحدات
+for="tv-unit">Unidades
+for="tv-unit">Einheiten
+
+>Centimetres<
+>Centimètres<
+>سنتيمتر<
+>Centímetros<
+>Zentimeter<
+
+>Inches<
+>Pouces<
+>بوصة<
+>Pulgadas<
+>Zoll<
+
+TV size (inches, diagonal)
+Taille de la TV (pouces, diagonale)
+حجم التلفاز (بالبوصة، القطر)
+Tamaño de la TV (pulgadas, diagonal)
+TV-Größe (Zoll, Diagonale)
+
+Distance from your seat to the screen
+Distance entre votre siège et l’écran
+المسافة بين مقعدك والشاشة
+Distancia de tu asiento a la pantalla
+Abstand vom Sitzplatz zum Bildschirm
+
+Eye height when seated
+Hauteur des yeux en position assise
+ارتفاع العينين أثناء الجلوس
+Altura de los ojos sentado
+Augenhöhe im Sitzen
+
+>Best TV size for your seat<
+>Taille de TV idéale pour votre place<
+>أفضل حجم تلفاز لمكان جلوسك<
+>Tamaño de TV ideal para tu asiento<
+>Beste TV-Größe für deinen Platz<
+
+"Best distance for this TV"
+"Distance idéale pour cette TV"
+"أفضل مسافة لهذا التلفاز"
+"Distancia ideal para esta TV"
+"Bester Abstand für diesen TV"
+
+"Screen width × height"
+"Largeur × hauteur de l’écran"
+"عرض الشاشة × ارتفاعها"
+"Ancho × alto de la pantalla"
+"Bildbreite × Bildhöhe"
+
+"Centre of the screen at"
+"Centre de l’écran à"
+"مركز الشاشة على ارتفاع"
+"Centro de la pantalla a"
+"Bildschirmmitte auf"
+
+"Bottom edge at"
+"Bord inférieur à"
+"الحافة السفلية على ارتفاع"
+"Borde inferior a"
+"Unterkante auf"
+
+"Top edge at"
+"Bord supérieur à"
+"الحافة العلوية على ارتفاع"
+"Borde superior a"
+"Oberkante auf"
+
+} to ${
+} à ${
+} إلى ${
+} a ${
+} bis ${
+
+== TOOL PAGES (titles, descriptions, FAQ)
+
+Ping Test: Check Latency, Jitter and Packet Loss
+Test de ping : latence, gigue et perte de paquets
+اختبار البينغ: زمن الاستجابة والتذبذب وفقدان الحزم
+Test de ping: latencia, jitter y pérdida de paquetes
+Ping-Test: Latenz, Jitter und Paketverlust prüfen
+
+Ping Test
+Test de ping
+اختبار البينغ
+Test de ping
+Ping-Test
+
+Free online ping and jitter test. Measure latency, jitter and failed requests in your browser and see if your connection is ready for live TV and gaming.
+Test de ping et de gigue gratuit en ligne. Mesurez la latence, la gigue et les requêtes perdues dans votre navigateur et voyez si votre connexion tient la TV en direct et le jeu.
+اختبار بينغ وتذبذب مجاني عبر الإنترنت. قِس زمن الاستجابة والتذبذب والطلبات الفاشلة في متصفحك واعرف إن كان اتصالك جاهزًا للبث المباشر والألعاب.
+Test de ping y jitter gratis en línea. Mide la latencia, el jitter y las peticiones fallidas en tu navegador y comprueba si tu conexión aguanta la TV en directo y los juegos.
+Kostenloser Online-Ping- und Jitter-Test. Miss Latenz, Jitter und fehlgeschlagene Anfragen im Browser und sieh, ob deine Verbindung für Live-TV und Gaming reicht.
+
+What is a good ping for streaming and gaming?
+Quel est un bon ping pour le streaming et le jeu ?
+ما هو البينغ الجيد للبث والألعاب؟
+¿Cuál es un buen ping para streaming y juegos?
+Welcher Ping ist gut fürs Streaming und Gaming?
+
+Under 60 ms with jitter under 15 ms is great. Live TV copes with more, but fast online games feel late above about 100 ms.
+Moins de 60 ms avec une gigue sous 15 ms, c’est excellent. La TV en direct supporte plus, mais les jeux en ligne rapides semblent en retard au-delà d’environ 100 ms.
+أقل من 60 ms مع تذبذب أقل من 15 ms نتيجة ممتازة. يتحمل البث المباشر أكثر من ذلك، لكن الألعاب السريعة تبدو متأخرة فوق 100 ms تقريبًا.
+Menos de 60 ms con un jitter por debajo de 15 ms es excelente. La TV en directo aguanta más, pero los juegos rápidos van con retraso por encima de unos 100 ms.
+Unter 60 ms mit Jitter unter 15 ms ist sehr gut. Live-TV verkraftet mehr, aber schnelle Onlinespiele wirken ab etwa 100 ms verzögert.
+
+What is jitter?
+Qu’est-ce que la gigue ?
+ما هو التذبذب؟
+¿Qué es el jitter?
+Was ist Jitter?
+
+Jitter is how much the delay changes from one request to the next. High jitter causes stutter and buffering even when the average ping looks fine.
+La gigue mesure combien le délai varie d’une requête à l’autre. Une forte gigue provoque des saccades et des coupures, même quand le ping moyen semble bon.
+التذبذب هو مقدار تغيّر التأخير من طلب إلى آخر. التذبذب المرتفع يسبب التقطيع والتوقف حتى لو بدا متوسط البينغ جيدًا.
+El jitter es cuánto cambia el retraso de una petición a la siguiente. Un jitter alto provoca tirones y cortes aunque el ping medio parezca bueno.
+Jitter ist, wie stark sich die Verzögerung von Anfrage zu Anfrage ändert. Hoher Jitter sorgt für Ruckeln, selbst wenn der durchschnittliche Ping gut aussieht.
+
+Is this a real packet loss test?
+Est-ce un vrai test de perte de paquets ?
+هل هذا اختبار حقيقي لفقدان الحزم؟
+¿Es una prueba real de pérdida de paquetes?
+Ist das ein echter Paketverlust-Test?
+
+It counts requests that fail or take more than 2 seconds. That tracks packet loss well for everyday use, but a true packet loss test needs a special server.
+Il compte les requêtes qui échouent ou prennent plus de 2 secondes. Cela reflète bien la perte de paquets au quotidien, mais un vrai test de perte de paquets demande un serveur spécial.
+يحسب الطلبات التي تفشل أو تستغرق أكثر من ثانيتين. هذا يعكس فقدان الحزم جيدًا في الاستخدام اليومي، لكن الاختبار الحقيقي لفقدان الحزم يحتاج إلى خادم خاص.
+Cuenta las peticiones que fallan o tardan más de 2 segundos. Refleja bien la pérdida de paquetes en el día a día, pero una prueba real necesita un servidor especial.
+Er zählt Anfragen, die fehlschlagen oder länger als 2 Sekunden dauern. Das bildet Paketverlust im Alltag gut ab, ein echter Paketverlust-Test braucht aber einen speziellen Server.
+
+Screen Test: Dead Pixels, Refresh Rate and HDR
+Test d’écran : pixels morts, fréquence et HDR
+اختبار الشاشة: البكسلات الميتة ومعدل التحديث وHDR
+Test de pantalla: píxeles muertos, frecuencia y HDR
+Bildschirmtest: Pixelfehler, Bildwiederholrate und HDR
+
+Screen Test
+Test d’écran
+اختبار الشاشة
+Test de pantalla
+Bildschirmtest
+
+Free full-screen test for TVs and monitors: find dead or stuck pixels, show test patterns, and check your resolution, refresh rate and HDR support.
+Test plein écran gratuit pour TV et moniteurs : repérez les pixels morts ou bloqués, affichez des mires et vérifiez résolution, fréquence et HDR.
+اختبار مجاني بملء الشاشة للتلفاز والشاشات: اكتشف البكسلات الميتة أو العالقة واعرض أنماط الاختبار وتحقق من الدقة ومعدل التحديث ودعم HDR.
+Test gratis a pantalla completa para TV y monitores: encuentra píxeles muertos o atascados, muestra cartas de ajuste y comprueba resolución, frecuencia y HDR.
+Kostenloser Vollbildtest für TVs und Monitore: Finde tote oder hängende Pixel, zeige Testbilder und prüfe Auflösung, Bildwiederholrate und HDR.
+
+How do I check a TV for dead pixels?
+Comment vérifier les pixels morts d’une TV ?
+كيف أتحقق من البكسلات الميتة في التلفاز؟
+¿Cómo compruebo si mi TV tiene píxeles muertos?
+Wie prüfe ich einen Fernseher auf Pixelfehler?
+
+Open this page in the TV browser, start the full-screen test and look closely at each colour. A dot that never changes is a dead or stuck pixel.
+Ouvrez cette page dans le navigateur de la TV, lancez le test plein écran et regardez bien chaque couleur. Un point qui ne change jamais est un pixel mort ou bloqué.
+افتح هذه الصفحة في متصفح التلفاز وابدأ اختبار ملء الشاشة وانظر جيدًا إلى كل لون. النقطة التي لا تتغير أبدًا بكسل ميت أو عالق.
+Abre esta página en el navegador de la TV, empieza el test a pantalla completa y mira bien cada color. Un punto que nunca cambia es un píxel muerto o atascado.
+Öffne diese Seite im TV-Browser, starte den Vollbildtest und schau dir jede Farbe genau an. Ein Punkt, der sich nie ändert, ist ein toter oder hängender Pixel.
+
+Why does the refresh rate show 60 Hz on a 120 Hz screen?
+Pourquoi la fréquence affiche 60 Hz sur un écran 120 Hz ?
+لماذا يظهر معدل التحديث 60 Hz على شاشة 120 Hz؟
+¿Por qué la frecuencia muestra 60 Hz en una pantalla de 120 Hz?
+Warum zeigt ein 120-Hz-Bildschirm nur 60 Hz an?
+
+Browsers often run at 60 Hz unless the screen is set to a higher rate in the system settings, and battery saving can lower it too.
+Les navigateurs tournent souvent à 60 Hz si l’écran n’est pas réglé plus haut dans les paramètres du système, et l’économie de batterie peut aussi la baisser.
+تعمل المتصفحات غالبًا بتردد 60 Hz ما لم تُضبط الشاشة على معدل أعلى في إعدادات النظام، وقد يخفضه وضع توفير البطارية أيضًا.
+Los navegadores suelen ir a 60 Hz si la pantalla no está ajustada a más en la configuración del sistema, y el ahorro de batería también puede bajarla.
+Browser laufen oft mit 60 Hz, wenn der Bildschirm in den Systemeinstellungen nicht höher eingestellt ist, und der Energiesparmodus kann sie zusätzlich senken.
+
+Can a stuck pixel be fixed?
+Peut-on réparer un pixel bloqué ?
+هل يمكن إصلاح البكسل العالق؟
+¿Se puede arreglar un píxel atascado?
+Kann man einen hängenden Pixel reparieren?
+
+Sometimes. Leaving fast changing colours on screen for a while can wake a stuck pixel. A dead pixel that stays black usually cannot be fixed.
+Parfois. Laisser défiler des couleurs rapides un moment peut réveiller un pixel bloqué. Un pixel mort qui reste noir ne se répare généralement pas.
+أحيانًا. ترك ألوان سريعة التغير على الشاشة لفترة قد يعيد البكسل العالق للعمل. أما البكسل الميت الذي يبقى أسود فلا يُصلح عادةً.
+A veces. Dejar colores que cambian rápido en pantalla un rato puede despertar un píxel atascado. Un píxel muerto que sigue negro no suele tener arreglo.
+Manchmal. Schnell wechselnde Farben eine Weile laufen zu lassen, kann einen hängenden Pixel wecken. Ein toter Pixel, der schwarz bleibt, lässt sich meist nicht reparieren.
+
+Aspect Ratio Calculator: Simplify and Resize
+Calculateur de ratio d’image : simplifier et redimensionner
+حاسبة نسبة العرض إلى الارتفاع: التبسيط وتغيير الحجم
+Calculadora de relación de aspecto: simplificar y redimensionar
+Seitenverhältnis-Rechner: kürzen und skalieren
+
+Aspect Ratio Calculator
+Calculateur de ratio d’image
+حاسبة نسبة العرض إلى الارتفاع
+Calculadora de relación de aspecto
+Seitenverhältnis-Rechner
+
+Free aspect ratio calculator. Turn any width and height into a ratio like 16:9 and find the new height for any width without stretching the picture.
+Calculateur de ratio d’image gratuit. Transformez une largeur et une hauteur en ratio comme 16:9 et trouvez la nouvelle hauteur pour toute largeur sans déformer l’image.
+حاسبة مجانية لنسبة العرض إلى الارتفاع. حوّل أي عرض وارتفاع إلى نسبة مثل 16:9 واعرف الارتفاع الجديد لأي عرض دون تمطيط الصورة.
+Calculadora de relación de aspecto gratis. Convierte cualquier ancho y alto en una relación como 16:9 y halla el nuevo alto para cualquier ancho sin estirar la imagen.
+Kostenloser Seitenverhältnis-Rechner. Mach aus Breite und Höhe ein Verhältnis wie 16:9 und finde die neue Höhe für jede Breite, ohne das Bild zu verzerren.
+
+What aspect ratio is 1920 × 1080?
+Quel est le ratio de 1920 × 1080 ?
+ما نسبة العرض إلى الارتفاع للدقة 1920 × 1080؟
+¿Qué relación de aspecto tiene 1920 × 1080?
+Welches Seitenverhältnis hat 1920 × 1080?
+
+16:9, the standard for HD, Full HD and 4K TVs. 3840 × 2160 and 1280 × 720 are 16:9 too.
+16:9, la norme des TV HD, Full HD et 4K. 3840 × 2160 et 1280 × 720 sont aussi en 16:9.
+16:9، وهي المعيار لأجهزة تلفاز HD وFull HD و4K. الدقتان 3840 × 2160 و1280 × 720 بنسبة 16:9 أيضًا.
+16:9, el estándar de las TV HD, Full HD y 4K. 3840 × 2160 y 1280 × 720 también son 16:9.
+16:9, der Standard für HD-, Full-HD- und 4K-Fernseher. 3840 × 2160 und 1280 × 720 sind ebenfalls 16:9.
+
+Is 21:9 really 21:9?
+Le 21:9 est-il vraiment du 21:9 ?
+هل نسبة 21:9 هي فعلًا 21:9؟
+¿El 21:9 es realmente 21:9?
+Ist 21:9 wirklich 21:9?
+
+Not exactly. Most ultrawide screens are 2560 × 1080 (64:27) or 3440 × 1440 (43:18). Both are sold as 21:9.
+Pas exactement. La plupart des écrans ultra-larges font 2560 × 1080 (64:27) ou 3440 × 1440 (43:18). Les deux sont vendus comme du 21:9.
+ليس تمامًا. معظم الشاشات فائقة العرض بدقة 2560 × 1080 (64:27) أو 3440 × 1440 (43:18)، وكلتاهما تُباع على أنها 21:9.
+No exactamente. La mayoría de pantallas ultrapanorámicas son 2560 × 1080 (64:27) o 3440 × 1440 (43:18). Ambas se venden como 21:9.
+Nicht ganz. Die meisten Ultrawide-Bildschirme haben 2560 × 1080 (64:27) oder 3440 × 1440 (43:18). Beide werden als 21:9 verkauft.
+
+Mbps to MB/s Converter and Download Time Calculator
+Convertisseur Mbps en Mo/s et calcul du temps de téléchargement
+محوّل Mbps إلى MB/s وحاسبة وقت التنزيل
+Conversor de Mbps a MB/s y calculadora de tiempo de descarga
+Mbit/s-in-MB/s-Umrechner und Downloadzeit-Rechner
+
+Convert Mbps to MB/s, Gbps and kbps, and find out how long a file takes to download at your internet speed. Free and instant.
+Convertissez des Mbps en Mo/s, Gbps et kbps, et découvrez combien de temps prend un fichier à télécharger avec votre débit. Gratuit et instantané.
+حوّل Mbps إلى MB/s وGbps وkbps، واعرف كم يستغرق تنزيل ملف بسرعة الإنترنت لديك. مجاني وفوري.
+Convierte Mbps a MB/s, Gbps y kbps, y descubre cuánto tarda en descargarse un archivo con tu velocidad. Gratis e inmediato.
+Rechne Mbit/s in MB/s, Gbit/s und kbit/s um und finde heraus, wie lange eine Datei bei deiner Geschwindigkeit lädt. Kostenlos und sofort.
+
+Why is my download slower than my internet plan?
+Pourquoi mon téléchargement est plus lent que mon offre internet ?
+لماذا التنزيل أبطأ من باقة الإنترنت لدي؟
+¿Por qué mi descarga es más lenta que mi tarifa de internet?
+Warum ist mein Download langsamer als mein Internettarif?
+
+Plans are sold in megabits per second and downloads show megabytes per second. Divide by 8: a 100 Mbps plan downloads at about 12.5 MB/s at best.
+Les offres sont vendues en mégabits par seconde et les téléchargements affichent des mégaoctets par seconde. Divisez par 8 : une offre à 100 Mbps télécharge au mieux à environ 12,5 Mo/s.
+تُباع الباقات بالميغابت في الثانية وتعرض التنزيلات الميغابايت في الثانية. اقسم على 8: باقة 100 Mbps تنزّل في أفضل الأحوال بنحو 12.5 MB/s.
+Las tarifas se venden en megabits por segundo y las descargas muestran megabytes por segundo. Divide entre 8: una tarifa de 100 Mbps descarga como mucho a unos 12,5 MB/s.
+Tarife werden in Megabit pro Sekunde verkauft, Downloads zeigen Megabyte pro Sekunde. Teile durch 8: Ein 100-Mbit/s-Tarif lädt bestenfalls mit etwa 12,5 MB/s.
+
+How long does a 4 GB file take at 100 Mbps?
+Combien de temps pour un fichier de 4 Go à 100 Mbps ?
+كم يستغرق ملف بحجم 4 GB بسرعة 100 Mbps؟
+¿Cuánto tarda un archivo de 4 GB a 100 Mbps?
+Wie lange dauert eine 4-GB-Datei bei 100 Mbit/s?
+
+About 5 minutes 20 seconds in theory, a little more in real life.
+Environ 5 minutes 20 secondes en théorie, un peu plus en pratique.
+نحو 5 دقائق و20 ثانية نظريًا، وأكثر قليلًا في الواقع.
+Unos 5 minutos y 20 segundos en teoría, algo más en la práctica.
+Theoretisch etwa 5 Minuten 20 Sekunden, in der Praxis etwas länger.
+
+TV Size Calculator: Viewing Distance and Wall Height
+Calculateur de taille de TV : distance de vision et hauteur au mur
+حاسبة حجم التلفاز: مسافة المشاهدة وارتفاع التثبيت
+Calculadora de tamaño de TV: distancia de visión y altura en la pared
+TV-Größenrechner: Sitzabstand und Wandhöhe
+
+TV Size Calculator
+Calculateur de taille de TV
+حاسبة حجم التلفاز
+Calculadora de tamaño de TV
+TV-Größenrechner
+
+Find the best TV size for your room, the ideal viewing distance for your screen and how high to mount it on the wall. Free, in cm or inches.
+Trouvez la bonne taille de TV pour votre pièce, la distance de vision idéale pour votre écran et à quelle hauteur le fixer au mur. Gratuit, en cm ou en pouces.
+اعرف أفضل حجم تلفاز لغرفتك ومسافة المشاهدة المثالية لشاشتك والارتفاع المناسب لتثبيتها على الحائط. مجاني، بالسنتيمتر أو البوصة.
+Encuentra el tamaño de TV ideal para tu salón, la distancia de visión perfecta y a qué altura colgarla en la pared. Gratis, en cm o pulgadas.
+Finde die beste TV-Größe für deinen Raum, den idealen Sitzabstand und die richtige Höhe für die Wandmontage. Kostenlos, in cm oder Zoll.
+
+What size TV for a 2.5 m (8 ft) viewing distance?
+Quelle taille de TV pour 2,5 m de recul ?
+ما حجم التلفاز المناسب لمسافة مشاهدة 2.5 م؟
+¿Qué tamaño de TV para una distancia de 2,5 m?
+Welche TV-Größe bei 2,5 m Sitzabstand?
+
+About 60 to 80 inches. 60 inches follows the SMPTE 30° guideline and 80 inches the more immersive THX 40° guideline.
+Environ 60 à 80 pouces. 60 pouces suit la recommandation SMPTE de 30° et 80 pouces la recommandation THX de 40°, plus immersive.
+نحو 60 إلى 80 بوصة. حجم 60 بوصة يتبع إرشاد SMPTE بزاوية 30°، وحجم 80 بوصة يتبع إرشاد THX الأكثر انغماسًا بزاوية 40°.
+Entre 60 y 80 pulgadas aproximadamente. 60 pulgadas sigue la recomendación SMPTE de 30° y 80 pulgadas la de THX de 40°, más inmersiva.
+Etwa 60 bis 80 Zoll. 60 Zoll folgt der SMPTE-Empfehlung von 30°, 80 Zoll der intensiveren THX-Empfehlung von 40°.
+
+How high should I mount my TV?
+À quelle hauteur fixer ma TV ?
+على أي ارتفاع أثبّت التلفاز؟
+¿A qué altura debo colgar la TV?
+Wie hoch sollte ich meinen Fernseher aufhängen?
+
+Put the centre of the screen at your eye height when seated, often around 100 to 110 cm (40 to 43 in) from the floor.
+Placez le centre de l’écran à hauteur de vos yeux en position assise, souvent entre 100 et 110 cm du sol.
+اجعل مركز الشاشة بمستوى عينيك وأنت جالس، وغالبًا ما يكون ذلك بين 100 و110 سم من الأرض.
+Pon el centro de la pantalla a la altura de tus ojos sentado, normalmente entre 100 y 110 cm del suelo.
+Setze die Bildschirmmitte auf deine Augenhöhe im Sitzen, meist etwa 100 bis 110 cm über dem Boden.

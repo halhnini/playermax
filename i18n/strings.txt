@@ -955,11 +955,11 @@ Outils de streaming gratuits
 Herramientas de streaming gratis
 Kostenlose Streaming-Tools
 
-Six free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.
-Six outils gratuits pour régler les coupures, dimensionner votre connexion, vérifier une playlist M3U, formater une adresse MAC, convertir les horaires de matchs et choisir un appareil de streaming.
-ست أدوات مجانية لحل مشكلة التقطيع، وتقدير سرعة الإنترنت اللازمة، وفحص قائمة M3U، وتنسيق عنوان MAC، وتحويل مواعيد المباريات، واختيار جهاز البث.
-Seis herramientas gratis para evitar cortes, calcular tu conexión, revisar una lista M3U, formatear una dirección MAC, convertir horarios de partidos y elegir dispositivo.
-Sechs kostenlose Tools gegen Ruckeln, für die richtige Internetgeschwindigkeit, zum Prüfen von M3U-Playlists, Formatieren von MAC-Adressen, Umrechnen von Anstoßzeiten und zur Gerätewahl.
+Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.
+Quinze outils gratuits pour régler les coupures, dimensionner votre connexion, vérifier une playlist M3U, formater une adresse MAC, convertir les horaires de matchs et choisir un appareil de streaming.
+خمس عشرة أداة مجانية لحل مشكلة التقطيع، وتقدير سرعة الإنترنت اللازمة، وفحص قائمة M3U، وتنسيق عنوان MAC، وتحويل مواعيد المباريات، واختيار جهاز البث.
+Quince herramientas gratis para evitar cortes, calcular tu conexión, revisar una lista M3U, formatear una dirección MAC, convertir horarios de partidos y elegir dispositivo.
+Fünfzehn kostenlose Tools gegen Ruckeln, für die richtige Internetgeschwindigkeit, zum Prüfen von M3U-Playlists, Formatieren von MAC-Adressen, Umrechnen von Anstoßzeiten und zur Gerätewahl.
 
 IPTV Buffering Fix: Free 1-Minute Diagnostic
 Coupures IPTV : diagnostic gratuit en 1 minute
@@ -1271,11 +1271,11 @@ Réglez votre flux avant qu’il ne gâche le match
 Arregla tu emisión antes de que arruine el partido
 Bring deinen Stream in Ordnung, bevor er das Spiel ruiniert
 
-Six free tools to diagnose buffering, size your connection, check your playlist and set up your device. Everything runs in your browser. Nothing you type is sent anywhere.
-Six outils gratuits pour diagnostiquer les coupures, dimensionner votre connexion, vérifier votre playlist et configurer votre appareil. Tout fonctionne dans votre navigateur. Rien de ce que vous tapez n’est envoyé.
-ست أدوات مجانية لتشخيص التقطيع، وتقدير سرعة اتصالك، وفحص قائمتك، وإعداد جهازك. كل شيء يعمل داخل متصفحك، ولا يُرسل أي شيء تكتبه إلى أي مكان.
-Seis herramientas gratis para diagnosticar cortes, calcular tu conexión, revisar tu lista y configurar tu dispositivo. Todo funciona en tu navegador. Nada de lo que escribes se envía.
-Sechs kostenlose Tools, um Ruckeln zu diagnostizieren, deine Leitung zu planen, deine Playlist zu prüfen und dein Gerät einzurichten. Alles läuft im Browser. Nichts, was du eingibst, wird verschickt.
+Fifteen free tools to diagnose buffering, size your connection, check your playlist and set up your device. Everything runs in your browser. Nothing you type is sent anywhere.
+Quinze outils gratuits pour diagnostiquer les coupures, dimensionner votre connexion, vérifier votre playlist et configurer votre appareil. Tout fonctionne dans votre navigateur. Rien de ce que vous tapez n’est envoyé.
+خمس عشرة أداة مجانية لتشخيص التقطيع، وتقدير سرعة اتصالك، وفحص قائمتك، وإعداد جهازك. كل شيء يعمل داخل متصفحك، ولا يُرسل أي شيء تكتبه إلى أي مكان.
+Quince herramientas gratis para diagnosticar cortes, calcular tu conexión, revisar tu lista y configurar tu dispositivo. Todo funciona en tu navegador. Nada de lo que escribes se envía.
+Fünfzehn kostenlose Tools, um Ruckeln zu diagnostizieren, deine Leitung zu planen, deine Playlist zu prüfen und dein Gerät einzurichten. Alles läuft im Browser. Nichts, was du eingibst, wird verschickt.
 
 Buffering diagnostic
 Diagnostic des coupures

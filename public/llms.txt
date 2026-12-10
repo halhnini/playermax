@@ -6,13 +6,22 @@ Support: WhatsApp +1 701 885 0996.
 
 ## Free tools
 
-- [Free Streaming Tools | iptvplayplus](https://iptvplayplus.com/tools): Six free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.
+- [Free Streaming Tools | iptvplayplus](https://iptvplayplus.com/tools): Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.
+- [4K vs 1080p: Bitrate and Data Calculator | iptvplayplus](https://iptvplayplus.com/tools/4k-vs-1080p-bitrate-calculator): Compare 4K and 1080p streaming: typical bitrate, GB per hour, data for a film or match, and the internet speed you need. Free calculator.
+- [Aspect Ratio Calculator: Simplify and Resize | iptvplayplus](https://iptvplayplus.com/tools/aspect-ratio-calculator): Free aspect ratio calculator. Turn any width and height into a ratio like 16:9 and find the new height for any width without stretching the picture.
+- [Audio Delay Test: Check Lip Sync on Your TV | iptvplayplus](https://iptvplayplus.com/tools/audio-video-sync-test): Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.
 - [Best Streaming Device for Live TV: Free Picker | iptvplayplus](https://iptvplayplus.com/tools/best-streaming-device): Smart TV app, streaming stick or Android TV box? Answer 3 questions and get the best setup for your TV, priorities and budget.
 - [Football Match Time Converter: Kick-off in Your Time Zone | iptvplayplus](https://iptvplayplus.com/tools/football-match-time-converter): Convert kick-off times for Botola, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 and the Champions League into your local time.
 - [IPTV Buffering Fix: Free 1-Minute Diagnostic | iptvplayplus](https://iptvplayplus.com/tools/iptv-buffering-fix): Answer 6 quick questions and find out why your IPTV stream buffers: slow speed, Wi-Fi, peak hours, overloaded source or device. Free, no sign-up.
 - [IPTV Internet Speed Calculator: Mbps and Data per Month | iptvplayplus](https://iptvplayplus.com/tools/iptv-internet-speed-calculator): Find the internet speed you need for SD, HD, Full HD and 4K streaming on several screens, and how many GB you use per month.
+- [M3U Editor: Rename, Regroup and Clean a Playlist Online | iptvplayplus](https://iptvplayplus.com/tools/m3u-editor): Free online M3U playlist editor. Rename channels, change groups, remove duplicates, sort A to Z and download the new M3U file. Nothing is uploaded.
 - [M3U Playlist Checker: Find Broken Lines and Duplicates | iptvplayplus](https://iptvplayplus.com/tools/m3u-playlist-checker): Check an M3U or M3U8 playlist in your browser: channel count, groups, duplicates, invalid URLs and missing EPG ids. Nothing is uploaded.
 - [MAC Address Formatter and Checker for Smart TVs | iptvplayplus](https://iptvplayplus.com/tools/mac-address-formatter): Format a MAC address with colons or dashes, check it is valid, and find the MAC on Samsung, LG, Fire TV, Android TV and MAG.
+- [Mbps to MB/s Converter and Download Time Calculator | iptvplayplus](https://iptvplayplus.com/tools/mbps-to-mbs-converter): Convert Mbps to MB/s, Gbps and kbps, and find out how long a file takes to download at your internet speed. Free and instant.
+- [Ping Test: Check Latency, Jitter and Packet Loss | iptvplayplus](https://iptvplayplus.com/tools/ping-test): Free online ping and jitter test. Measure latency, jitter and failed requests in your browser and see if your connection is ready for live TV and gaming.
+- [Screen Test: Dead Pixels, Refresh Rate and HDR | iptvplayplus](https://iptvplayplus.com/tools/screen-test): Free full-screen test for TVs and monitors: find dead or stuck pixels, show test patterns, and check your resolution, refresh rate and HDR support.
+- [TV Size Calculator: Viewing Distance and Wall Height | iptvplayplus](https://iptvplayplus.com/tools/tv-size-calculator): Find the best TV size for your room, the ideal viewing distance for your screen and how high to mount it on the wall. Free, in cm or inches.
+- [What Is My Screen Resolution? Instant Check | iptvplayplus](https://iptvplayplus.com/tools/what-is-my-screen-resolution): See your screen resolution, browser window size, pixel ratio and colour depth instantly. Works on TVs, phones, tablets and computers.
 
 ## Device guides
 

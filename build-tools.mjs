@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const DOMAIN = "https://iptvplayplus.com";   // REPLACE with your domain
+const PLAYER_URL = "https://iptvplayermax.com/";   // where every "Get the player" button on tool pages goes
 const src = readFileSync("tools-hub.html", "utf8");
 const between = (s, a, b) => s.split(a)[1].split(b)[0];
 
@@ -36,7 +37,54 @@ const PAGES = {
     title: "Best Streaming Device for Live TV: Free Picker",
     desc: "Smart TV app, streaming stick or Android TV box? Answer 3 questions and get the best setup for your TV, priorities and budget.",
     faq: [["Is a streaming stick good enough for live sport?", "Yes for most homes, especially with an Ethernet adapter. For daily 4K sport, a box with a wired port is more stable."],
-          ["Do I need a new device if I have a smart TV?", "Often not. Start with the app on your TV and only buy hardware if you see buffering or the app is not available."]] }
+          ["Do I need a new device if I have a smart TV?", "Often not. Start with the app on your TV and only buy hardware if you see buffering or the app is not available."]] },
+  "ping": { slug: "ping-test", init: "",
+    title: "Ping Test: Check Latency, Jitter and Packet Loss",
+    desc: "Free online ping and jitter test. Measure latency, jitter and failed requests in your browser and see if your connection is ready for live TV and gaming.",
+    faq: [["What is a good ping for streaming and gaming?", "Under 60 ms with jitter under 15 ms is great. Live TV copes with more, but fast online games feel late above about 100 ms."],
+          ["What is jitter?", "Jitter is how much the delay changes from one request to the next. High jitter causes stutter and buffering even when the average ping looks fine."],
+          ["Is this a real packet loss test?", "It counts requests that fail or take more than 2 seconds. That tracks packet loss well for everyday use, but a true packet loss test needs a special server."]] },
+  "screen": { slug: "screen-test", init: "runScr();",
+    title: "Screen Test: Dead Pixels, Refresh Rate and HDR",
+    desc: "Free full-screen test for TVs and monitors: find dead or stuck pixels, show test patterns, and check your resolution, refresh rate and HDR support.",
+    faq: [["How do I check a TV for dead pixels?", "Open this page in the TV browser, start the full-screen test and look closely at each colour. A dot that never changes is a dead or stuck pixel."],
+          ["Why does the refresh rate show 60 Hz on a 120 Hz screen?", "Browsers often run at 60 Hz unless the screen is set to a higher rate in the system settings, and battery saving can lower it too."],
+          ["Can a stuck pixel be fixed?", "Sometimes. Leaving fast changing colours on screen for a while can wake a stuck pixel. A dead pixel that stays black usually cannot be fixed."]] },
+  "aspect": { slug: "aspect-ratio-calculator", init: "runAr();",
+    title: "Aspect Ratio Calculator: Simplify and Resize",
+    desc: "Free aspect ratio calculator. Turn any width and height into a ratio like 16:9 and find the new height for any width without stretching the picture.",
+    faq: [["What aspect ratio is 1920 × 1080?", "16:9, the standard for HD, Full HD and 4K TVs. 3840 × 2160 and 1280 × 720 are 16:9 too."],
+          ["Is 21:9 really 21:9?", "Not exactly. Most ultrawide screens are 2560 × 1080 (64:27) or 3440 × 1440 (43:18). Both are sold as 21:9."]] },
+  "mbps": { slug: "mbps-to-mbs-converter", init: "runMb();",
+    title: "Mbps to MB/s Converter and Download Time Calculator",
+    desc: "Convert Mbps to MB/s, Gbps and kbps, and find out how long a file takes to download at your internet speed. Free and instant.",
+    faq: [["Why is my download slower than my internet plan?", "Plans are sold in megabits per second and downloads show megabytes per second. Divide by 8: a 100 Mbps plan downloads at about 12.5 MB/s at best."],
+          ["How long does a 4 GB file take at 100 Mbps?", "About 5 minutes 20 seconds in theory, a little more in real life."]] },
+  "tv": { slug: "tv-size-calculator", init: "runTv();",
+    title: "TV Size Calculator: Viewing Distance and Wall Height",
+    desc: "Find the best TV size for your room, the ideal viewing distance for your screen and how high to mount it on the wall. Free, in cm or inches.",
+    faq: [["What size TV for a 2.5 m (8 ft) viewing distance?", "About 60 to 80 inches. 60 inches follows the SMPTE 30° guideline and 80 inches the more immersive THX 40° guideline."],
+          ["How high should I mount my TV?", "Put the centre of the screen at your eye height when seated, often around 100 to 110 cm (40 to 43 in) from the floor."]] },
+  "resolution": { slug: "what-is-my-screen-resolution", init: "runRes();",
+    title: "What Is My Screen Resolution? Instant Check",
+    desc: "See your screen resolution, browser window size, pixel ratio and colour depth instantly. Works on TVs, phones, tablets and computers.",
+    faq: [["Why does my 4K screen show a lower resolution?", "Your system scales the picture to keep text readable. The browser reports CSS pixels; multiply by the pixel ratio to get the real panel resolution, which is shown at the top."],
+          ["What is the difference between 1080p and 4K?", "1080p is 1920 × 1080 pixels and 4K UHD is 3840 × 2160, four times as many pixels."]] },
+  "bitrate": { slug: "4k-vs-1080p-bitrate-calculator", init: "runBr();",
+    title: "4K vs 1080p: Bitrate and Data Calculator",
+    desc: "Compare 4K and 1080p streaming: typical bitrate, GB per hour, data for a film or match, and the internet speed you need. Free calculator.",
+    faq: [["Is 4K worth it over 1080p?", "On a large TV watched from a normal distance, yes, the picture is visibly sharper. On a small screen or from far away the difference is hard to see, while 4K uses about 2.5 times more data."],
+          ["How much data does a 90-minute match use in 4K?", "About 13.5 GB at 20 Mbps. Sport at 60 frames per second can use about 1.5 times more."]] },
+  "m3u-editor": { slug: "m3u-editor", init: "",
+    title: "M3U Editor: Rename, Regroup and Clean a Playlist Online",
+    desc: "Free online M3U playlist editor. Rename channels, change groups, remove duplicates, sort A to Z and download the new M3U file. Nothing is uploaded.",
+    faq: [["Is my playlist uploaded anywhere?", "No. The file is read and edited by your browser and never leaves your device."],
+          ["Does the editor keep the TV guide (EPG) links?", "Yes. The header line and every channel attribute, such as tvg-id and logos, are kept. Only the name and group you change are rewritten."]] },
+  "avsync": { slug: "audio-video-sync-test", init: "",
+    title: "Audio Delay Test: Check Lip Sync on Your TV",
+    desc: "Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.",
+    faq: [["Why is the sound out of sync on my TV?", "The TV needs time to process the picture, and soundbars or receivers add their own delay. When the two delays differ, voices no longer match lips."],
+          ["Where is the audio delay setting?", "Usually called AV sync, lip sync or audio delay, in the sound settings of the TV, soundbar or receiver. Many TVs also offer automatic lip sync over HDMI eARC."]] }
 };
 const IDS = Object.keys(PAGES);
 
@@ -53,14 +101,14 @@ const footer = src.match(/<footer[\s\S]*?<\/footer>/)[0];
 const fonts = src.match(/<link rel="stylesheet" href="https:\/\/fonts[^>]+>/)[0];
 const cards = Object.fromEntries([...src.matchAll(/<a class="card" href="#([\w-]+)">([\s\S]*?)<\/a>/g)].map(m => [m[1], m[2]]));
 const sections = Object.fromEntries([...src.matchAll(/<section class="tool" id="([\w-]+)"([^>]*?) hidden>([\s\S]*?)<\/section>/g)]
-  .map(m => [m[1], `<section class="tool" id="${m[1]}"${m[2]}>${(m[3].includes('class="cta"') ? m[3] : m[3].replace(/\s*$/, `\n    <div class="cta"><a class="btn btn-solid btn-sm" href="https://iptvplayermax.com/">Get the player</a></div>\n  `)).replace(/<span class="eyebrow">Tool \d<\/span><h2 (id="t\d")>([\s\S]*?)<\/h2>/, '<span class="eyebrow">Free tool</span><h1 $1>$2</h1>')}</section>`]));
+  .map(m => [m[1], `<section class="tool" id="${m[1]}"${m[2]}>${(m[3].includes('class="cta"') ? m[3] : m[3].replace(/\s*$/, `\n    <div class="cta"><a class="btn btn-solid btn-sm" href="${PLAYER_URL}">Get the player</a></div>\n  `)).replace(/<span class="eyebrow">Tool \d+<\/span><h2 (id="t\d+")>([\s\S]*?)<\/h2>/, '<span class="eyebrow">Free tool</span><h1 $1>$2</h1>')}</section>`]));
 
 // ---- JS: shared helpers + one guarded block per tool, routing dropped
 const js = between(src, "<script>", "</script>");
-const parts = js.split(/(?=\/\* ---------- (?:\d\.|routing))/);
+const parts = js.split(/(?=\/\* ---------- (?:\d+\.|routing))/);
 const shared = parts[0];
 const toolJs = Object.fromEntries(IDS.map((id, i) => [id, parts[i + 1]]));
-console.assert(parts.length === 8 && parts[7].includes("routing"), "script split");
+console.assert(parts.length === IDS.length + 2 && parts[IDS.length + 1].includes("routing"), "script split");
 const bundle = shared + IDS.map(id => `if (document.getElementById("${id}")) {\n${toolJs[id]}\n${PAGES[id].init}\n}\n`).join("");
 
 const cardLink = (id, cur) => `<a class="card" href="/tools/${PAGES[id].slug}"${cur ? ' aria-current="page"' : ""}>${cards[id]}</a>`;
@@ -116,7 +164,7 @@ ${p.faq.map(([q, a]) => `<div><h2>${q}</h2><p>${a}</p></div>`).join("\n")}
 // hub; old /tools#hash links are sent to the matching page
 const hero = src.match(/<section class="hero">[\s\S]*?<\/section>/)[0];
 const redirect = `<script>{const m=${JSON.stringify(Object.fromEntries(IDS.map(id => [id, PAGES[id].slug])))}[location.hash.slice(1)];if(m)location.replace("/tools/"+m);}</script>`;
-writeFileSync("public/tools.html", head("Free Streaming Tools", "Six free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.", "/tools", [])
+writeFileSync("public/tools.html", head("Free Streaming Tools", "Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.", "/tools", [])
   .replace("</head>", redirect + "\n</head>") + `
 ${hero}
 <nav class="grid" aria-label="Tools">${IDS.map(id => cardLink(id)).join("")}</nav>

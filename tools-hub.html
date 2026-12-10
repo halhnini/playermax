@@ -91,6 +91,12 @@ th{color:var(--muted);font-weight:500}
 .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:linear-gradient(160deg,#141b0d,#0a0d08);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
 footer.band{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.86rem}
 footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.scr-full{position:fixed;inset:0;z-index:1000;cursor:pointer}
+.scr-full:focus{outline:none}
+.av-flash{min-height:220px;border-radius:14px;background:#000;border:1px solid var(--line)}
+.av-flash.on{background:#fff}
+.me-list{max-height:520px;overflow:auto}
+.me-list input:not([type=checkbox]){width:100%;padding:6px 8px}
 </style>
 
 <header class="band">
@@ -105,7 +111,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <section class="hero">
     <span class="eyebrow">Free tools</span>
     <h1>Fix your stream before it ruins the match</h1>
-    <p>Six free tools to diagnose buffering, size your connection, check your playlist and set up your device. Everything runs in your browser. Nothing you type is sent anywhere.</p>
+    <p>Fifteen free tools to diagnose buffering, size your connection, check your playlist and set up your device. Everything runs in your browser. Nothing you type is sent anywhere.</p>
     <p>Start with the buffering diagnostic if your picture freezes, or the speed calculator if you are choosing an internet plan. The MAC address formatter and the device guides help when an app asks for your device ID, and the match time converter shows kick-off in your own time zone.</p>
   </section>
 
@@ -116,6 +122,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <a class="card" href="#mac"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><h2>MAC address formatter</h2><p>Format and check a MAC, and find it on your device.</p></a>
     <a class="card" href="#match-times"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2>Match time converter</h2><p>Kick-off time in your time zone, for any league.</p></a>
     <a class="card" href="#device"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h2>Which device?</h2><p>The best streaming setup for your TV and budget.</p></a>
+    <a class="card" href="#ping"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h2>Ping and jitter test</h2><p>Check latency, jitter and failed requests for live TV and gaming.</p></a>
+    <a class="card" href="#screen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M7 8h2v2H7zM15 12h2v2h-2z"/></svg><h2>Screen test</h2><p>Dead pixels, test patterns, refresh rate, resolution and HDR.</p></a>
+    <a class="card" href="#aspect"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="1"/><path d="M3 10h4M17 14h4"/></svg><h2>Aspect ratio calculator</h2><p>Simplify any width and height, and resize without stretching.</p></a>
+    <a class="card" href="#mbps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg><h2>Mbps to MB/s converter</h2><p>Convert speeds and see how long a download takes.</p></a>
+    <a class="card" href="#tv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="11" rx="1"/><path d="M12 15v5M8 20h8"/></svg><h2>TV size and distance</h2><p>Best TV size for your room, seating distance and wall height.</p></a>
+    <a class="card" href="#resolution"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M6 8V7h2M18 8V7h-2M6 13v1h2M18 13v1h-2"/></svg><h2>What is my screen resolution?</h2><p>Your screen and window size in pixels, instantly.</p></a>
+    <a class="card" href="#bitrate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h2>4K vs 1080p bitrate</h2><p>Bitrate, data per hour and file size for each resolution.</p></a>
+    <a class="card" href="#m3u-editor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6"/><path d="m15 19 6-6-2-2-6 6v2z"/></svg><h2>M3U playlist editor</h2><p>Rename, regroup, delete and sort channels, then download.</p></a>
+    <a class="card" href="#avsync"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><h2>Audio delay (lip sync) test</h2><p>Find how far your sound is ahead of or behind the picture.</p></a>
   </nav>
 
   <!-- 1. Buffering -->
@@ -260,6 +275,198 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         </div></fieldset>
       </form>
       <div class="out" aria-live="polite" id="dv-out"></div>
+    </div>
+  </section>
+
+  <!-- 7. Ping -->
+  <section class="tool" id="ping" aria-labelledby="t7" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 7</span><h2 id="t7">Ping and jitter test</h2><p class="muted">Measures how fast and how steady your connection answers. Close other downloads for a fair result.</p></div>
+    <div class="cols">
+      <div class="form">
+        <button class="btn btn-solid" type="button" id="png-go">Start the test</button>
+        <p class="muted">The test sends 40 small requests to our nearest server and times each round trip. It is close to a ping, but it is not an ICMP ping, and failed requests stand in for packet loss.</p>
+      </div>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Average ping</p><p class="big" id="png-big">-</p></div>
+        <div class="kv" id="png-kv"></div>
+        <div id="png-out"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Screen -->
+  <section class="tool" id="screen" aria-labelledby="t8" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 8</span><h2 id="t8">Screen test</h2><p class="muted">Find dead or stuck pixels, check your resolution, refresh rate and HDR support.</p></div>
+    <div class="cols">
+      <div class="form">
+        <button class="btn btn-solid" type="button" id="scr-go">Start full-screen test</button>
+        <p class="muted">Shows black, white, red, green, blue, grey, a gradient and a fine line pattern. Click, tap or press any key for the next screen. The last screen closes the test.</p>
+        <p class="muted">A dot that stays black on every colour is a dead pixel. A dot that stays the same colour is a stuck pixel.</p>
+      </div>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Screen resolution</p><p class="big" id="scr-res">-</p></div>
+        <div class="kv"><span>Refresh rate</span><b id="scr-hz">measuring</b></div>
+        <div class="kv" id="scr-kv"></div>
+      </div>
+    </div>
+    <div id="scr-full" class="scr-full" tabindex="0" role="button" aria-label="Test screen. Press any key for the next colour." hidden></div>
+  </section>
+
+  <!-- 9. Aspect ratio -->
+  <section class="tool" id="aspect" aria-labelledby="t9" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 9</span><h2 id="t9">Aspect ratio calculator</h2><p class="muted">Enter a width and a height. We simplify the ratio and work out new sizes that keep it.</p></div>
+    <div class="cols">
+      <form id="ar-form">
+        <div class="chips" id="ar-presets">
+          <button class="btn btn-sm" type="button" data-wh="1920x1080">1920 × 1080</button>
+          <button class="btn btn-sm" type="button" data-wh="3840x2160">3840 × 2160</button>
+          <button class="btn btn-sm" type="button" data-wh="1280x720">1280 × 720</button>
+          <button class="btn btn-sm" type="button" data-wh="2560x1080">2560 × 1080</button>
+          <button class="btn btn-sm" type="button" data-wh="1080x1920">1080 × 1920</button>
+          <button class="btn btn-sm" type="button" data-wh="1024x768">1024 × 768</button>
+        </div>
+        <label for="ar-w">Width (pixels)<input id="ar-w" type="number" min="1" value="1920" inputmode="numeric"></label>
+        <label for="ar-h">Height (pixels)<input id="ar-h" type="number" min="1" value="1080" inputmode="numeric"></label>
+        <label for="ar-nw">New width, to find the matching height<input id="ar-nw" type="number" min="1" value="1280" inputmode="numeric"></label>
+      </form>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Aspect ratio</p><p class="big" id="ar-big">-</p></div>
+        <div class="kv" id="ar-kv"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Mbps -->
+  <section class="tool" id="mbps" aria-labelledby="t10" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 10</span><h2 id="t10">Mbps to MB/s converter</h2><p class="muted">Internet plans are sold in megabits (Mbps). Downloads show megabytes (MB/s). One byte is 8 bits.</p></div>
+    <div class="cols">
+      <form id="mb-form">
+        <label for="mb-v">Speed<input id="mb-v" type="number" min="0" step="any" value="100" inputmode="decimal"></label>
+        <label for="mb-u">Unit<select id="mb-u"><option>kbps</option><option selected>Mbps</option><option>Gbps</option><option>MB/s</option><option>GB/s</option></select></label>
+        <label for="mb-size">File size<input id="mb-size" type="number" min="0" step="any" value="4" inputmode="decimal"></label>
+        <label for="mb-su">Size unit<select id="mb-su"><option>MB</option><option selected>GB</option><option>TB</option></select></label>
+      </form>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Download speed</p><p class="big" id="mb-big">-</p></div>
+        <div class="kv" id="mb-kv"></div>
+        <div class="kv"><span>Time to download the file</span><b id="mb-time">-</b></div>
+        <p class="muted">Real downloads are usually a little slower because of network overhead and Wi-Fi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. TV size -->
+  <section class="tool" id="tv" aria-labelledby="t11" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 11</span><h2 id="t11">TV size, viewing distance and wall height</h2><p class="muted">Based on the SMPTE (30°) and THX (40°) viewing angle guidelines for 16:9 screens.</p></div>
+    <div class="cols">
+      <form id="tv-form">
+        <label for="tv-unit">Units<select id="tv-unit"><option value="cm" selected>Centimetres</option><option value="in">Inches</option></select></label>
+        <label for="tv-size">TV size (inches, diagonal)<input id="tv-size" type="number" min="10" max="150" value="55" inputmode="numeric"></label>
+        <label for="tv-dist">Distance from your seat to the screen<input id="tv-dist" type="number" min="1" step="any" value="250" inputmode="decimal"></label>
+        <label for="tv-eye">Eye height when seated<input id="tv-eye" type="number" min="1" step="any" value="107" inputmode="decimal"></label>
+      </form>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Best TV size for your seat</p><p class="big" id="tv-big">-</p></div>
+        <div class="kv" id="tv-kv"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Resolution -->
+  <section class="tool" id="resolution" aria-labelledby="t12" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 12</span><h2 id="t12">What is my screen resolution?</h2><p class="muted">Read straight from your browser. Resize the window and the numbers update.</p></div>
+    <div class="cols">
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Your screen resolution</p><p class="big" id="res-big">-</p><p class="muted" id="res-name"></p></div>
+        <div class="kv" id="res-kv"></div>
+      </div>
+      <div class="out">
+        <h3>Common resolutions</h3>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Name</th><th>Pixels</th></tr></thead>
+          <tbody>
+            <tr><td>HD (720p)</td><td>1280 × 720</td></tr>
+            <tr><td>Full HD (1080p)</td><td>1920 × 1080</td></tr>
+            <tr><td>QHD (1440p)</td><td>2560 × 1440</td></tr>
+            <tr><td>4K UHD (2160p)</td><td>3840 × 2160</td></tr>
+            <tr><td>8K UHD (4320p)</td><td>7680 × 4320</td></tr>
+          </tbody>
+        </table></div>
+        <p class="muted">Phones and laptops scale the picture, so the browser reports a smaller size in CSS pixels. Multiply by the pixel ratio to get the real panel resolution.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Bitrate -->
+  <section class="tool" id="bitrate" aria-labelledby="t13" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 13</span><h2 id="t13">4K vs 1080p: bitrate and data calculator</h2><p class="muted">Typical streaming bitrates, the data they use and the internet speed you need.</p></div>
+    <div class="cols">
+      <form id="br-form">
+        <fieldset><legend>Resolution</legend><div class="chips">
+          <label><input type="radio" name="br-res" value="720"><span>720p</span></label>
+          <label><input type="radio" name="br-res" value="1080" checked><span>1080p</span></label>
+          <label><input type="radio" name="br-res" value="1440"><span>1440p</span></label>
+          <label><input type="radio" name="br-res" value="2160"><span>4K</span></label>
+        </div></fieldset>
+        <fieldset><legend>Frame rate</legend><div class="chips">
+          <label><input type="radio" name="br-fps" value="30" checked><span>30 fps (films, series)</span></label>
+          <label><input type="radio" name="br-fps" value="60"><span>60 fps (sport)</span></label>
+        </div></fieldset>
+        <label for="br-min">How long you watch (minutes)<input id="br-min" type="number" min="1" value="90" inputmode="numeric"></label>
+      </form>
+      <div class="out" aria-live="polite">
+        <div><p class="muted">Typical bitrate</p><p class="big" id="br-big">-</p></div>
+        <div class="kv" id="br-kv"></div>
+      </div>
+    </div>
+    <div class="tablewrap"><table>
+      <thead><tr><th></th><th>1080p</th><th>4K</th></tr></thead>
+      <tbody>
+        <tr><td>Pixels per frame</td><td>2.1 million</td><td>8.3 million (4×)</td></tr>
+        <tr><td>Typical bitrate, 30 fps</td><td>8 Mbps</td><td>20 Mbps</td></tr>
+        <tr><td>Data per hour</td><td>3.6 GB</td><td>9 GB</td></tr>
+        <tr><td>Internet speed to aim for</td><td>12 Mbps</td><td>30 Mbps</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">4K has four times the pixels of 1080p but only needs about 2.5 times the bitrate, thanks to better compression. On a small screen or from far away, the difference is hard to see. Check your seating distance with the <a href="/tools/tv-size-calculator">TV size calculator</a>.</p>
+  </section>
+
+  <!-- 14. M3U editor -->
+  <section class="tool" id="m3u-editor" aria-labelledby="t14" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 14</span><h2 id="t14">M3U playlist editor</h2><p class="muted">Paste a playlist or open the file. Rename channels, change groups, untick what you do not want, then download the new file. Everything stays in your browser.</p></div>
+    <div class="form">
+      <label for="me-in">Playlist<textarea id="me-in" spellcheck="false" placeholder="#EXTM3U"></textarea></label>
+      <div class="chips">
+        <label class="btn btn-sm" for="me-file">Open a file<input id="me-file" type="file" accept=".m3u,.m3u8,.txt" hidden></label>
+        <button class="btn btn-sm" type="button" id="me-load">Load the playlist</button>
+        <button class="btn btn-sm" type="button" id="me-sort">Sort A to Z</button>
+        <button class="btn btn-sm" type="button" id="me-dupes">Remove duplicates</button>
+        <button class="btn btn-solid btn-sm" type="button" id="me-save">Download the new playlist</button>
+      </div>
+      <label for="me-q">Filter channels<input id="me-q" type="search" autocomplete="off"></label>
+      <p class="muted" id="me-count" aria-live="polite"></p>
+      <div class="tablewrap me-list"><table>
+        <thead><tr><th>Keep</th><th>Channel name</th><th>Group</th></tr></thead>
+        <tbody id="me-rows"></tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- 15. AV sync -->
+  <section class="tool" id="avsync" aria-labelledby="t15" hidden>
+    <div class="tool-head"><span class="eyebrow">Tool 15</span><h2 id="t15">Audio delay (lip sync) test</h2><p class="muted">A white flash and a beep play together once a second. Move the slider until they feel exactly in time.</p></div>
+    <div class="cols">
+      <div class="form">
+        <div class="chips">
+          <button class="btn btn-solid btn-sm" type="button" id="av-go">Start the test</button>
+          <button class="btn btn-sm" type="button" id="av-stop">Stop</button>
+        </div>
+        <label for="av-off">Sound offset<input id="av-off" type="range" min="-300" max="300" step="10" value="0"></label>
+        <p class="big" id="av-val">0 ms</p>
+        <div id="av-out"></div>
+        <p class="muted">Turn the sound up. For a TV with a soundbar or receiver, open this page in the TV browser so the test runs through the same speakers.</p>
+      </div>
+      <div class="av-flash" id="av-flash" aria-hidden="true"></div>
     </div>
   </section>
 </div>
@@ -503,8 +710,233 @@ function runDv() {
 }
 $("dv-form").addEventListener("input", runDv);
 
+/* ---------- 7. ping ---------- */
+function pingStats(t, lost, n) {
+  const avg = t.reduce((a, b) => a + b, 0) / t.length;
+  const jit = t.slice(1).reduce((a, x, i) => a + Math.abs(x - t[i]), 0) / Math.max(1, t.length - 1);
+  return { avg, min: Math.min(...t), jit, loss: lost / n * 100 };
+}
+console.assert(pingStats([10, 20, 10], 1, 4).jit === 10 && pingStats([10, 20, 10], 1, 4).loss === 25, "ping");
+async function probe(i) {
+  const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 2000), t0 = performance.now();
+  try { await fetch(`/robots.txt?p=${Date.now()}-${i}`, { cache: "no-store", signal: ctl.signal }); return performance.now() - t0; }
+  catch { return null; } finally { clearTimeout(to); }
+}
+$("png-go").addEventListener("click", async () => {
+  const btn = $("png-go"), N = 40, times = [];
+  let lost = 0;
+  btn.disabled = true; $("png-kv").innerHTML = ""; $("png-out").innerHTML = "";
+  await probe(-1);   // warm up the connection, not counted
+  for (let i = 0; i < N; i++) {
+    const t = await probe(i);
+    t === null ? lost++ : times.push(t);
+    $("png-big").textContent = `${i + 1} / ${N}`;
+  }
+  btn.disabled = false;
+  if (!times.length) { $("png-big").textContent = "-"; $("png-out").innerHTML = `<div class="result high"><span class="pill">No answer</span><p>Every request failed. Check that you are online and try again.</p></div>`; return; }
+  const r = pingStats(times, lost, N);
+  $("png-big").textContent = `${fmt(r.avg, 0)} ms`;
+  $("png-kv").innerHTML = [["Best ping", `${fmt(r.min, 0)} ms`], ["Jitter", `${fmt(r.jit, 0)} ms`], ["Failed requests", `${fmt(r.loss, 1)} %`]].map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+  const v = r.avg < 60 && r.jit < 15 && r.loss === 0 ? ["low", "Great", "Fast and steady. Live TV, video calls and online games should run smoothly."]
+    : r.avg < 120 && r.jit < 30 && r.loss < 2 ? ["med", "OK", "Fine for streaming. Fast online games may feel a little late. Ethernet or 5 GHz Wi-Fi usually helps."]
+    : ["high", "Unstable", "High or uneven delay, or lost requests. Expect buffering on live TV. Restart the router, move closer to it or use a cable, then test again."];
+  $("png-out").innerHTML = `<div class="result ${v[0]}"><span class="pill">${v[1]}</span><p>${v[2]}</p></div>`;
+});
+
+/* ---------- 8. screen ---------- */
+const SCR_BG = ["#000", "#fff", "#f00", "#0f0", "#00f", "#808080", "linear-gradient(90deg,#000,#fff)", "repeating-linear-gradient(0deg,#fff 0 1px,#000 1px 2px)"];
+let scrI = 0;
+function scrExit() { $("scr-full").hidden = true; if (document.fullscreenElement) document.exitFullscreen(); }
+function scrShow(i) { if (i >= SCR_BG.length) return scrExit(); scrI = Math.max(0, i); $("scr-full").style.background = SCR_BG[scrI]; }
+function measureHz() {
+  let n = 0, t0 = null;
+  const tick = t => { if (t0 === null) t0 = t; else n++; if (t - t0 < 1000) requestAnimationFrame(tick); else $("scr-hz").textContent = `${Math.round(n * 1000 / (t - t0))} Hz`; };
+  requestAnimationFrame(tick);
+}
+function runScr() {
+  const dpr = window.devicePixelRatio || 1;
+  $("scr-res").textContent = `${Math.round(screen.width * dpr)} × ${Math.round(screen.height * dpr)}`;
+  $("scr-kv").innerHTML = [["Screen size in CSS pixels", `${screen.width} × ${screen.height}`], ["Pixel ratio", fmt(dpr, 2)], ["Browser window", `${innerWidth} × ${innerHeight}`],
+    ["HDR", matchMedia("(dynamic-range: high)").matches ? "Supported" : "Not detected"], ["Wide colour (P3)", matchMedia("(color-gamut: p3)").matches ? "Supported" : "Not detected"]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+  measureHz();
+}
+$("scr-go").addEventListener("click", () => { const el = $("scr-full"); scrShow(0); el.hidden = false; el.focus(); if (el.requestFullscreen) el.requestFullscreen().catch(() => {}); });
+$("scr-full").addEventListener("click", () => scrShow(scrI + 1));
+$("scr-full").addEventListener("keydown", e => { e.preventDefault(); if (e.key === "Escape") scrExit(); else scrShow(e.key === "ArrowLeft" ? scrI - 1 : scrI + 1); });
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) $("scr-full").hidden = true; });
+
+/* ---------- 9. aspect ratio ---------- */
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const ratio = (w, h) => { const g = gcd(w, h); return [w / g, h / g]; };
+console.assert(ratio(1920, 1080).join(":") === "16:9" && ratio(2560, 1080).join(":") === "64:27", "ratio");
+const AR_NAMES = { "16:9": "Widescreen (HD, 4K, most TVs)", "4:3": "Classic TV", "8:5": "16:10 monitor", "64:27": "Ultrawide (sold as 21:9)", "43:18": "Ultrawide (sold as 21:9)", "9:16": "Vertical video", "1:1": "Square", "3:2": "Photo, laptop" };
+function runAr() {
+  const w = Math.round(+$("ar-w").value), h = Math.round(+$("ar-h").value), nw = +$("ar-nw").value;
+  if (!(w > 0 && h > 0)) { $("ar-big").textContent = "-"; $("ar-kv").innerHTML = ""; return; }
+  const [a, b] = ratio(w, h);
+  $("ar-big").textContent = `${a}:${b}`;
+  $("ar-kv").innerHTML = [["Decimal", `${fmt(w / h, 3)}:1`], ["Common name", AR_NAMES[`${a}:${b}`] || "Custom ratio"], ["Height for the new width", nw > 0 ? `${fmt(nw * h / w, 0)} px` : "-"]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+$("ar-form").addEventListener("input", runAr);
+$("ar-presets").addEventListener("click", e => { const wh = e.target.dataset.wh; if (!wh) return; [$("ar-w").value, $("ar-h").value] = wh.split("x"); runAr(); });
+
+/* ---------- 10. Mbps ---------- */
+const UNIT_MBPS = { kbps: 0.001, Mbps: 1, Gbps: 1000, "MB/s": 8, "GB/s": 8000 };
+const SIZE_MB = { MB: 1, GB: 1000, TB: 1e6 };
+const dlSeconds = (sizeMB, mbps) => sizeMB * 8 / mbps;
+console.assert(dlSeconds(1000, 100) === 80, "download time");
+const dur = sec => { const s = Math.round(sec); return s < 60 ? `${s} s` : s < 3600 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min`; };
+console.assert(dur(59.6) === "1 min 0 s" && dur(3720) === "1 h 2 min", "duration");
+function runMb() {
+  const mbps = +$("mb-v").value * UNIT_MBPS[$("mb-u").value];
+  if (!(mbps > 0)) { $("mb-big").textContent = "-"; $("mb-kv").innerHTML = ""; $("mb-time").textContent = "-"; return; }
+  $("mb-big").textContent = `${fmt(mbps / 8, 2)} MB/s`;
+  $("mb-kv").innerHTML = Object.keys(UNIT_MBPS).map(u => `<span>${u}</span><b>${fmt(mbps / UNIT_MBPS[u], 3)}</b>`).join("");
+  const size = +$("mb-size").value * SIZE_MB[$("mb-su").value];
+  $("mb-time").textContent = size > 0 ? dur(dlSeconds(size, mbps)) : "-";
+}
+$("mb-form").addEventListener("input", runMb);
+
+/* ---------- 11. TV size ---------- */
+const TV_W = 16 / Math.hypot(16, 9), TV_H = 9 / Math.hypot(16, 9);
+const K40 = 2 * Math.tan(20 * Math.PI / 180), K30 = 2 * Math.tan(15 * Math.PI / 180);   // THX 40°, SMPTE 30°
+const distRange = inch => [inch * TV_W / K40, inch * TV_W / K30];                  // inches
+const sizeRange = dist => [dist * K30 / TV_W, dist * K40 / TV_W];                  // inches
+console.assert(Math.abs(distRange(55)[1] - 89.4) < 0.5 && Math.abs(sizeRange(distRange(55)[0])[1] - 55) < 0.01, "tv");
+let tvUnit = "cm";
+function runTv() {
+  const k = tvUnit === "cm" ? 2.54 : 1, u = tvUnit === "cm" ? "cm" : "in";
+  const size = +$("tv-size").value, dist = +$("tv-dist").value / k, eye = +$("tv-eye").value / k;
+  const L = n => `${fmt(n * k, 0)} ${u}`;
+  if (dist > 0) { const [a, b] = sizeRange(dist); $("tv-big").textContent = `${Math.round(a)} to ${Math.round(b)} in`; } else $("tv-big").textContent = "-";
+  const rows = [];
+  if (size > 0) { const [d1, d2] = distRange(size); rows.push(["Best distance for this TV", `${L(d1)} to ${L(d2)}`], ["Screen width × height", `${L(size * TV_W)} × ${L(size * TV_H)}`]); }
+  if (size > 0 && eye > 0) rows.push(["Centre of the screen at", L(eye)], ["Bottom edge at", L(eye - size * TV_H / 2)], ["Top edge at", L(eye + size * TV_H / 2)]);
+  $("tv-kv").innerHTML = rows.map(([k2, v]) => `<span>${k2}</span><b>${v}</b>`).join("");
+}
+$("tv-form").addEventListener("input", e => {
+  if (e.target.id === "tv-unit") {
+    const r = e.target.value === "cm" ? 2.54 : 1 / 2.54;
+    for (const id of ["tv-dist", "tv-eye"]) $(id).value = Math.round(+$(id).value * r);
+    tvUnit = e.target.value;
+  }
+  runTv();
+});
+
+/* ---------- 12. resolution ---------- */
+const RES_NAMES = [[7680, "8K UHD"], [3840, "4K UHD"], [2560, "QHD (1440p)"], [1920, "Full HD (1080p)"], [1280, "HD (720p)"]];
+const resName = w => (RES_NAMES.find(([min]) => w >= min) || [0, "Below HD"])[1];
+console.assert(resName(3840) === "4K UHD" && resName(1366) === "HD (720p)" && resName(800) === "Below HD", "res name");
+function runRes() {
+  const dpr = window.devicePixelRatio || 1, w = Math.round(screen.width * dpr), h = Math.round(screen.height * dpr);
+  $("res-big").textContent = `${Math.max(w, h)} × ${Math.min(w, h)}`;
+  $("res-name").textContent = resName(Math.max(w, h));
+  $("res-kv").innerHTML = [["Screen size in CSS pixels", `${screen.width} × ${screen.height}`], ["Pixel ratio", fmt(dpr, 2)], ["Browser window", `${innerWidth} × ${innerHeight}`], ["Colour depth", `${screen.colorDepth} bit`]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+addEventListener("resize", runRes);
+
+/* ---------- 13. bitrate ---------- */
+const BR_BASE = { 720: 5, 1080: 8, 1440: 12, 2160: 20 };   // Mbps at 30 fps, typical streaming
+const brMbps = (res, fps) => BR_BASE[res] * (fps == 60 ? 1.5 : 1);
+console.assert(brMbps(2160, 30) === 20 && brMbps(1080, 60) === 12, "bitrate");
+function runBr() {
+  const f = $("br-form"), mbps = brMbps(radio(f, "br-res"), radio(f, "br-fps")), min = +$("br-min").value;
+  $("br-big").textContent = `${fmt(mbps, 1)} Mbps`;
+  $("br-kv").innerHTML = [["Data per hour", `${fmt(gbPerHour(mbps), 1)} GB`], ["Data for your viewing time", min > 0 ? `${fmt(gbPerHour(mbps) * min / 60, 1)} GB` : "-"], ["Internet speed to aim for", `${fmt(mbps * HEADROOM, 0)} Mbps`]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+$("br-form").addEventListener("input", runBr);
+
+/* ---------- 14. M3U editor ---------- */
+let meHead = "#EXTM3U", meList = [];
+function meSplit(extinf) {
+  const i = extinf.indexOf(",", extinf.lastIndexOf('"') + 1);
+  const attrs = i < 0 ? extinf : extinf.slice(0, i), name = i < 0 ? "" : extinf.slice(i + 1).trim();
+  return { attrs, name, group: (attrs.match(/group-title="([^"]*)"/) || [])[1] || "" };
+}
+function meParse(text) {
+  const lines = text.replace(/\r/g, "").split("\n").map(l => l.trim()).filter(Boolean), out = [];
+  let head = "#EXTM3U", cur = null;
+  for (const l of lines) {
+    if (/^#EXTM3U/i.test(l)) head = l;
+    else if (/^#EXTINF/i.test(l)) cur = { ...meSplit(l), keep: true };
+    else if (!l.startsWith("#")) { out.push({ ...(cur || { attrs: "#EXTINF:-1", name: l, group: "" }), keep: true, url: l }); cur = null; }
+  }
+  return { head, list: out };
+}
+function meLine(c) {
+  const g = c.group.replace(/"/g, ""), attrs = /group-title="/.test(c.attrs) ? c.attrs.replace(/group-title="[^"]*"/, `group-title="${g}"`) : g ? `${c.attrs} group-title="${g}"` : c.attrs;
+  return `${attrs},${c.name}\n${c.url}`;
+}
+const meExport = (head, list) => [head, ...list.filter(c => c.keep).map(meLine)].join("\n") + "\n";
+{ const t = meParse('#EXTM3U x-tvg-url="e"\n#EXTINF:-1 tvg-id="a" group-title="News",BBC, One\nhttp://x/1\n#EXTINF:-1,Two\nhttp://x/2');
+  t.list[1].group = "Kids";
+  console.assert(t.list[0].name === "BBC, One" && t.list[0].group === "News" && meExport(t.head, t.list).includes('#EXTINF:-1 group-title="Kids",Two'), "m3u editor");
+}
+function meRender() {
+  const q = $("me-q").value.toLowerCase(), shown = meList.map((c, i) => [c, i]).filter(([c]) => !q || (c.name + " " + c.group).toLowerCase().includes(q));
+  $("me-rows").innerHTML = shown.slice(0, 500).map(([c, i]) => `<tr><td><input type="checkbox" data-i="${i}" data-k="keep"${c.keep ? " checked" : ""} aria-label="Keep ${esc(c.name)}"></td><td><input data-i="${i}" data-k="name" value="${esc(c.name)}" aria-label="Channel name"></td><td><input data-i="${i}" data-k="group" value="${esc(c.group)}" aria-label="Group"></td></tr>`).join("");
+  const kept = meList.filter(c => c.keep).length;
+  $("me-count").textContent = meList.length ? `${meList.length} channels, ${kept} kept${shown.length > 500 ? ", first 500 shown, use the filter" : ""}.` : "";
+}
+function meLoad() { const p = meParse($("me-in").value); meHead = p.head; meList = p.list; meRender(); }
+$("me-load").addEventListener("click", meLoad);
+$("me-file").addEventListener("change", async e => { const file = e.target.files[0]; if (!file) return; $("me-in").value = await file.text(); meLoad(); });
+$("me-q").addEventListener("input", meRender);
+$("me-rows").addEventListener("input", e => { const { i, k } = e.target.dataset; if (i === undefined) return; meList[i][k] = k === "keep" ? e.target.checked : e.target.value; if (k === "keep") meRender(); });
+$("me-sort").addEventListener("click", () => { meList.sort((a, b) => a.name.localeCompare(b.name)); meRender(); });
+$("me-dupes").addEventListener("click", () => { const seen = new Set(); meList = meList.filter(c => !seen.has(c.url) && seen.add(c.url)); meRender(); });
+$("me-save").addEventListener("click", () => {
+  if (!meList.length) meLoad();
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([meExport(meHead, meList)], { type: "audio/x-mpegurl" }));
+  a.download = "playlist-edited.m3u"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+
+/* ---------- 15. AV sync ---------- */
+let avCtx = null, avBase = 0, avNext = 0, avTimer = 0, avRaf = 0;
+function avSchedule() {
+  const off = +$("av-off").value / 1000;
+  while (avNext < avCtx.currentTime + 1) {
+    const t = avNext + off;
+    if (t > avCtx.currentTime) {
+      const o = avCtx.createOscillator(), g = avCtx.createGain();
+      o.frequency.value = 1000; g.gain.value = 0.3; o.connect(g).connect(avCtx.destination); o.start(t); o.stop(t + 0.05);
+    }
+    avNext += 1;
+  }
+}
+function avDraw() {
+  const ts = avCtx.getOutputTimestamp ? avCtx.getOutputTimestamp().contextTime : avCtx.currentTime;   // time now reaching the speakers
+  const ph = ts - avBase;
+  $("av-flash").classList.toggle("on", ph >= 0 && ph % 1 < 0.08);
+  avRaf = requestAnimationFrame(avDraw);
+}
+function avStop() { clearInterval(avTimer); cancelAnimationFrame(avRaf); $("av-flash").classList.remove("on"); if (avCtx) avCtx.suspend(); }
+$("av-go").addEventListener("click", async () => {
+  avStop();
+  avCtx = avCtx || new AudioContext(); await avCtx.resume();
+  avBase = avNext = avCtx.currentTime + 0.5;
+  avSchedule(); avTimer = setInterval(avSchedule, 200); avRaf = requestAnimationFrame(avDraw);
+});
+$("av-stop").addEventListener("click", avStop);
+function avAdvice(ms) {
+  if (Math.abs(ms) <= 20) return ["low", "In sync", "Sound and picture match. No change needed."];
+  return ms > 0 ? ["med", `Picture is ${ms} ms late`, `Add about ${ms} ms of audio delay (AV sync or lip sync setting) on your soundbar, receiver or TV.`]
+    : ["med", `Sound is ${-ms} ms late`, `Lower the audio delay by about ${-ms} ms, or turn on automatic lip sync (often in the TV sound settings or HDMI eARC options).`];
+}
+console.assert(avAdvice(10)[0] === "low" && avAdvice(-80)[2].includes("80 ms"), "av advice");
+$("av-off").addEventListener("input", () => {
+  const ms = +$("av-off").value, a = avAdvice(ms);
+  $("av-val").textContent = `${ms > 0 ? "+" : ""}${ms} ms`;
+  $("av-out").innerHTML = `<div class="result ${a[0]}"><span class="pill">${a[1]}</span><p>${a[2]}</p></div>`;
+});
+
 /* ---------- routing ---------- */
-const TOOLS = ["buffering", "bandwidth", "m3u", "mac", "match-times", "device"];
+const TOOLS = ["buffering", "bandwidth", "m3u", "mac", "match-times", "device", "ping", "screen", "aspect", "mbps", "tv", "resolution", "bitrate", "m3u-editor", "avsync"];
 function route() {
   const id = TOOLS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "buffering";
   TOOLS.forEach(t => { $(t).hidden = t !== id; });
@@ -513,5 +945,5 @@ function route() {
 }
 window.addEventListener("hashchange", route);
 
-runBuf(); renderScreens(); runMac(); runMt(); runDv(); route();
+runBuf(); renderScreens(); runMac(); runMt(); runDv(); runScr(); runAr(); runMb(); runTv(); runRes(); runBr(); route();
 </script>

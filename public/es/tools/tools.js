@@ -250,3 +250,255 @@ $("dv-form").addEventListener("input", runDv);
 
 runDv();
 }
+if (document.getElementById("ping")) {
+/* ---------- 7. ping ---------- */
+function pingStats(t, lost, n) {
+  const avg = t.reduce((a, b) => a + b, 0) / t.length;
+  const jit = t.slice(1).reduce((a, x, i) => a + Math.abs(x - t[i]), 0) / Math.max(1, t.length - 1);
+  return { avg, min: Math.min(...t), jit, loss: lost / n * 100 };
+}
+async function probe(i) {
+  const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 2000), t0 = performance.now();
+  try { await fetch(`/robots.txt?p=${Date.now()}-${i}`, { cache: "no-store", signal: ctl.signal }); return performance.now() - t0; }
+  catch { return null; } finally { clearTimeout(to); }
+}
+$("png-go").addEventListener("click", async () => {
+  const btn = $("png-go"), N = 40, times = [];
+  let lost = 0;
+  btn.disabled = true; $("png-kv").innerHTML = ""; $("png-out").innerHTML = "";
+  await probe(-1);   // warm up the connection, not counted
+  for (let i = 0; i < N; i++) {
+    const t = await probe(i);
+    t === null ? lost++ : times.push(t);
+    $("png-big").textContent = `${i + 1} / ${N}`;
+  }
+  btn.disabled = false;
+  if (!times.length) { $("png-big").textContent = "-"; $("png-out").innerHTML = `<div class="result high"><span class="pill">Sin respuesta</span><p>Todas las peticiones han fallado. Comprueba que tienes conexión y vuelve a intentarlo.</p></div>`; return; }
+  const r = pingStats(times, lost, N);
+  $("png-big").textContent = `${fmt(r.avg, 0)} ms`;
+  $("png-kv").innerHTML = [["Mejor ping", `${fmt(r.min, 0)} ms`], ["Jitter", `${fmt(r.jit, 0)} ms`], ["Peticiones fallidas", `${fmt(r.loss, 1)} %`]].map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+  const v = r.avg < 60 && r.jit < 15 && r.loss === 0 ? ["low", "Excelente", "Rápido y estable. La TV en directo, las videollamadas y los juegos en línea deberían ir fluidos."]
+    : r.avg < 120 && r.jit < 30 && r.loss < 2 ? ["med", "OK", "Bien para streaming. Los juegos en línea rápidos pueden ir con algo de retraso. Ethernet o el Wi-Fi de 5 GHz suelen ayudar."]
+    : ["high", "Inestable", "Retraso alto o irregular, o peticiones perdidas. Espera cortes en directo. Reinicia el router, acércate a él o usa un cable, y vuelve a probar."];
+  $("png-out").innerHTML = `<div class="result ${v[0]}"><span class="pill">${v[1]}</span><p>${v[2]}</p></div>`;
+});
+
+
+
+}
+if (document.getElementById("screen")) {
+/* ---------- 8. screen ---------- */
+const SCR_BG = ["#000", "#fff", "#f00", "#0f0", "#00f", "#808080", "linear-gradient(90deg,#000,#fff)", "repeating-linear-gradient(0deg,#fff 0 1px,#000 1px 2px)"];
+let scrI = 0;
+function scrExit() { $("scr-full").hidden = true; if (document.fullscreenElement) document.exitFullscreen(); }
+function scrShow(i) { if (i >= SCR_BG.length) return scrExit(); scrI = Math.max(0, i); $("scr-full").style.background = SCR_BG[scrI]; }
+function measureHz() {
+  let n = 0, t0 = null;
+  const tick = t => { if (t0 === null) t0 = t; else n++; if (t - t0 < 1000) requestAnimationFrame(tick); else $("scr-hz").textContent = `${Math.round(n * 1000 / (t - t0))} Hz`; };
+  requestAnimationFrame(tick);
+}
+function runScr() {
+  const dpr = window.devicePixelRatio || 1;
+  $("scr-res").textContent = `${Math.round(screen.width * dpr)} × ${Math.round(screen.height * dpr)}`;
+  $("scr-kv").innerHTML = [["Tamaño de pantalla en píxeles CSS", `${screen.width} × ${screen.height}`], ["Relación de píxeles", fmt(dpr, 2)], ["Ventana del navegador", `${innerWidth} × ${innerHeight}`],
+    ["HDR", matchMedia("(dynamic-range: high)").matches ? "Compatible" : "No detectado"], ["Color amplio (P3)", matchMedia("(color-gamut: p3)").matches ? "Compatible" : "No detectado"]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+  measureHz();
+}
+$("scr-go").addEventListener("click", () => { const el = $("scr-full"); scrShow(0); el.hidden = false; el.focus(); if (el.requestFullscreen) el.requestFullscreen().catch(() => {}); });
+$("scr-full").addEventListener("click", () => scrShow(scrI + 1));
+$("scr-full").addEventListener("keydown", e => { e.preventDefault(); if (e.key === "Escape") scrExit(); else scrShow(e.key === "ArrowLeft" ? scrI - 1 : scrI + 1); });
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) $("scr-full").hidden = true; });
+
+
+runScr();
+}
+if (document.getElementById("aspect")) {
+/* ---------- 9. aspect ratio ---------- */
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const ratio = (w, h) => { const g = gcd(w, h); return [w / g, h / g]; };
+const AR_NAMES = { "16:9": "Panorámico (HD, 4K, casi todas las TV)", "4:3": "TV clásica", "8:5": "Monitor 16:10", "64:27": "Ultrapanorámico (vendido como 21:9)", "43:18": "Ultrapanorámico (vendido como 21:9)", "9:16": "Vídeo vertical", "1:1": "Cuadrado", "3:2": "Foto, portátil" };
+function runAr() {
+  const w = Math.round(+$("ar-w").value), h = Math.round(+$("ar-h").value), nw = +$("ar-nw").value;
+  if (!(w > 0 && h > 0)) { $("ar-big").textContent = "-"; $("ar-kv").innerHTML = ""; return; }
+  const [a, b] = ratio(w, h);
+  $("ar-big").textContent = `${a}:${b}`;
+  $("ar-kv").innerHTML = [["Decimal", `${fmt(w / h, 3)}:1`], ["Nombre habitual", AR_NAMES[`${a}:${b}`] || "Relación personalizada"], ["Alto para el nuevo ancho", nw > 0 ? `${fmt(nw * h / w, 0)} px` : "-"]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+$("ar-form").addEventListener("input", runAr);
+$("ar-presets").addEventListener("click", e => { const wh = e.target.dataset.wh; if (!wh) return; [$("ar-w").value, $("ar-h").value] = wh.split("x"); runAr(); });
+
+
+runAr();
+}
+if (document.getElementById("mbps")) {
+/* ---------- 10. Mbps ---------- */
+const UNIT_MBPS = { kbps: 0.001, Mbps: 1, Gbps: 1000, "MB/s": 8, "GB/s": 8000 };
+const SIZE_MB = { MB: 1, GB: 1000, TB: 1e6 };
+const dlSeconds = (sizeMB, mbps) => sizeMB * 8 / mbps;
+const dur = sec => { const s = Math.round(sec); return s < 60 ? `${s} s` : s < 3600 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min`; };
+function runMb() {
+  const mbps = +$("mb-v").value * UNIT_MBPS[$("mb-u").value];
+  if (!(mbps > 0)) { $("mb-big").textContent = "-"; $("mb-kv").innerHTML = ""; $("mb-time").textContent = "-"; return; }
+  $("mb-big").textContent = `${fmt(mbps / 8, 2)} MB/s`;
+  $("mb-kv").innerHTML = Object.keys(UNIT_MBPS).map(u => `<span>${u}</span><b>${fmt(mbps / UNIT_MBPS[u], 3)}</b>`).join("");
+  const size = +$("mb-size").value * SIZE_MB[$("mb-su").value];
+  $("mb-time").textContent = size > 0 ? dur(dlSeconds(size, mbps)) : "-";
+}
+$("mb-form").addEventListener("input", runMb);
+
+
+runMb();
+}
+if (document.getElementById("tv")) {
+/* ---------- 11. TV size ---------- */
+const TV_W = 16 / Math.hypot(16, 9), TV_H = 9 / Math.hypot(16, 9);
+const K40 = 2 * Math.tan(20 * Math.PI / 180), K30 = 2 * Math.tan(15 * Math.PI / 180);   // THX 40°, SMPTE 30°
+const distRange = inch => [inch * TV_W / K40, inch * TV_W / K30];                  // inches
+const sizeRange = dist => [dist * K30 / TV_W, dist * K40 / TV_W];                  // inches
+let tvUnit = "cm";
+function runTv() {
+  const k = tvUnit === "cm" ? 2.54 : 1, u = tvUnit === "cm" ? "cm" : "in";
+  const size = +$("tv-size").value, dist = +$("tv-dist").value / k, eye = +$("tv-eye").value / k;
+  const L = n => `${fmt(n * k, 0)} ${u}`;
+  if (dist > 0) { const [a, b] = sizeRange(dist); $("tv-big").textContent = `${Math.round(a)} a ${Math.round(b)} in`; } else $("tv-big").textContent = "-";
+  const rows = [];
+  if (size > 0) { const [d1, d2] = distRange(size); rows.push(["Distancia ideal para esta TV", `${L(d1)} a ${L(d2)}`], ["Ancho × alto de la pantalla", `${L(size * TV_W)} × ${L(size * TV_H)}`]); }
+  if (size > 0 && eye > 0) rows.push(["Centro de la pantalla a", L(eye)], ["Borde inferior a", L(eye - size * TV_H / 2)], ["Borde superior a", L(eye + size * TV_H / 2)]);
+  $("tv-kv").innerHTML = rows.map(([k2, v]) => `<span>${k2}</span><b>${v}</b>`).join("");
+}
+$("tv-form").addEventListener("input", e => {
+  if (e.target.id === "tv-unit") {
+    const r = e.target.value === "cm" ? 2.54 : 1 / 2.54;
+    for (const id of ["tv-dist", "tv-eye"]) $(id).value = Math.round(+$(id).value * r);
+    tvUnit = e.target.value;
+  }
+  runTv();
+});
+
+
+runTv();
+}
+if (document.getElementById("resolution")) {
+/* ---------- 12. resolution ---------- */
+const RES_NAMES = [[7680, "8K UHD"], [3840, "4K UHD"], [2560, "QHD (1440p)"], [1920, "Full HD (1080p)"], [1280, "HD (720p)"]];
+const resName = w => (RES_NAMES.find(([min]) => w >= min) || [0, "Por debajo de HD"])[1];
+function runRes() {
+  const dpr = window.devicePixelRatio || 1, w = Math.round(screen.width * dpr), h = Math.round(screen.height * dpr);
+  $("res-big").textContent = `${Math.max(w, h)} × ${Math.min(w, h)}`;
+  $("res-name").textContent = resName(Math.max(w, h));
+  $("res-kv").innerHTML = [["Tamaño de pantalla en píxeles CSS", `${screen.width} × ${screen.height}`], ["Relación de píxeles", fmt(dpr, 2)], ["Ventana del navegador", `${innerWidth} × ${innerHeight}`], ["Profundidad de color", `${screen.colorDepth} bit`]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+addEventListener("resize", runRes);
+
+
+runRes();
+}
+if (document.getElementById("bitrate")) {
+/* ---------- 13. bitrate ---------- */
+const BR_BASE = { 720: 5, 1080: 8, 1440: 12, 2160: 20 };   // Mbps at 30 fps, typical streaming
+const brMbps = (res, fps) => BR_BASE[res] * (fps == 60 ? 1.5 : 1);
+function runBr() {
+  const f = $("br-form"), mbps = brMbps(radio(f, "br-res"), radio(f, "br-fps")), min = +$("br-min").value;
+  $("br-big").textContent = `${fmt(mbps, 1)} Mbps`;
+  $("br-kv").innerHTML = [["Datos por hora", `${fmt(gbPerHour(mbps), 1)} GB`], ["Datos para tu tiempo de visionado", min > 0 ? `${fmt(gbPerHour(mbps) * min / 60, 1)} GB` : "-"], ["Velocidad de internet recomendada", `${fmt(mbps * HEADROOM, 0)} Mbps`]]
+    .map(([k, v]) => `<span>${k}</span><b>${v}</b>`).join("");
+}
+$("br-form").addEventListener("input", runBr);
+
+
+runBr();
+}
+if (document.getElementById("m3u-editor")) {
+/* ---------- 14. M3U editor ---------- */
+let meHead = "#EXTM3U", meList = [];
+function meSplit(extinf) {
+  const i = extinf.indexOf(",", extinf.lastIndexOf('"') + 1);
+  const attrs = i < 0 ? extinf : extinf.slice(0, i), name = i < 0 ? "" : extinf.slice(i + 1).trim();
+  return { attrs, name, group: (attrs.match(/group-title="([^"]*)"/) || [])[1] || "" };
+}
+function meParse(text) {
+  const lines = text.replace(/\r/g, "").split("\n").map(l => l.trim()).filter(Boolean), out = [];
+  let head = "#EXTM3U", cur = null;
+  for (const l of lines) {
+    if (/^#EXTM3U/i.test(l)) head = l;
+    else if (/^#EXTINF/i.test(l)) cur = { ...meSplit(l), keep: true };
+    else if (!l.startsWith("#")) { out.push({ ...(cur || { attrs: "#EXTINF:-1", name: l, group: "" }), keep: true, url: l }); cur = null; }
+  }
+  return { head, list: out };
+}
+function meLine(c) {
+  const g = c.group.replace(/"/g, ""), attrs = /group-title="/.test(c.attrs) ? c.attrs.replace(/group-title="[^"]*"/, `group-title="${g}"`) : g ? `${c.attrs} group-title="${g}"` : c.attrs;
+  return `${attrs},${c.name}\n${c.url}`;
+}
+const meExport = (head, list) => [head, ...list.filter(c => c.keep).map(meLine)].join("\n") + "\n";
+{ const t = meParse('#EXTM3U x-tvg-url="e"\n#EXTINF:-1 tvg-id="a" group-title="News",BBC, One\nhttp://x/1\n#EXTINF:-1,Two\nhttp://x/2');
+  t.list[1].group = "Kids";
+}
+function meRender() {
+  const q = $("me-q").value.toLowerCase(), shown = meList.map((c, i) => [c, i]).filter(([c]) => !q || (c.name + " " + c.group).toLowerCase().includes(q));
+  $("me-rows").innerHTML = shown.slice(0, 500).map(([c, i]) => `<tr><td><input type="checkbox" data-i="${i}" data-k="keep"${c.keep ? " checked" : ""} aria-label="Conservar ${esc(c.name)}"></td><td><input data-i="${i}" data-k="name" value="${esc(c.name)}" aria-label="Nombre del canal"></td><td><input data-i="${i}" data-k="group" value="${esc(c.group)}" aria-label="Grupo"></td></tr>`).join("");
+  const kept = meList.filter(c => c.keep).length;
+  $("me-count").textContent = meList.length ? `${meList.length} canales, ${kept} conservados${shown.length > 500 ? ", se muestran los 500 primeros, usa el filtro" : ""}.` : "";
+}
+function meLoad() { const p = meParse($("me-in").value); meHead = p.head; meList = p.list; meRender(); }
+$("me-load").addEventListener("click", meLoad);
+$("me-file").addEventListener("change", async e => { const file = e.target.files[0]; if (!file) return; $("me-in").value = await file.text(); meLoad(); });
+$("me-q").addEventListener("input", meRender);
+$("me-rows").addEventListener("input", e => { const { i, k } = e.target.dataset; if (i === undefined) return; meList[i][k] = k === "keep" ? e.target.checked : e.target.value; if (k === "keep") meRender(); });
+$("me-sort").addEventListener("click", () => { meList.sort((a, b) => a.name.localeCompare(b.name)); meRender(); });
+$("me-dupes").addEventListener("click", () => { const seen = new Set(); meList = meList.filter(c => !seen.has(c.url) && seen.add(c.url)); meRender(); });
+$("me-save").addEventListener("click", () => {
+  if (!meList.length) meLoad();
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([meExport(meHead, meList)], { type: "audio/x-mpegurl" }));
+  a.download = "playlist-edited.m3u"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+
+
+
+}
+if (document.getElementById("avsync")) {
+/* ---------- 15. AV sync ---------- */
+let avCtx = null, avBase = 0, avNext = 0, avTimer = 0, avRaf = 0;
+function avSchedule() {
+  const off = +$("av-off").value / 1000;
+  while (avNext < avCtx.currentTime + 1) {
+    const t = avNext + off;
+    if (t > avCtx.currentTime) {
+      const o = avCtx.createOscillator(), g = avCtx.createGain();
+      o.frequency.value = 1000; g.gain.value = 0.3; o.connect(g).connect(avCtx.destination); o.start(t); o.stop(t + 0.05);
+    }
+    avNext += 1;
+  }
+}
+function avDraw() {
+  const ts = avCtx.getOutputTimestamp ? avCtx.getOutputTimestamp().contextTime : avCtx.currentTime;   // time now reaching the speakers
+  const ph = ts - avBase;
+  $("av-flash").classList.toggle("on", ph >= 0 && ph % 1 < 0.08);
+  avRaf = requestAnimationFrame(avDraw);
+}
+function avStop() { clearInterval(avTimer); cancelAnimationFrame(avRaf); $("av-flash").classList.remove("on"); if (avCtx) avCtx.suspend(); }
+$("av-go").addEventListener("click", async () => {
+  avStop();
+  avCtx = avCtx || new AudioContext(); await avCtx.resume();
+  avBase = avNext = avCtx.currentTime + 0.5;
+  avSchedule(); avTimer = setInterval(avSchedule, 200); avRaf = requestAnimationFrame(avDraw);
+});
+$("av-stop").addEventListener("click", avStop);
+function avAdvice(ms) {
+  if (Math.abs(ms) <= 20) return ["low", "Sincronizado", "Sonido e imagen coinciden. No hace falta cambiar nada."];
+  return ms > 0 ? ["med", `La imagen va ${ms} ms tarde`, `Añade unos ${ms} ms de retraso de audio (ajuste AV sync o lip sync) en tu barra de sonido, receptor o TV.`]
+    : ["med", `El sonido va ${-ms} ms tarde`, `Reduce el retraso de audio unos ${-ms} ms, o activa la sincronía labial automática (suele estar en los ajustes de sonido de la TV o en las opciones HDMI eARC).`];
+}
+$("av-off").addEventListener("input", () => {
+  const ms = +$("av-off").value, a = avAdvice(ms);
+  $("av-val").textContent = `${ms > 0 ? "+" : ""}${ms} ms`;
+  $("av-out").innerHTML = `<div class="result ${a[0]}"><span class="pill">${a[1]}</span><p>${a[2]}</p></div>`;
+});
+
+
+
+}

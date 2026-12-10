@@ -10,7 +10,7 @@ const DOMAIN = readFileSync("build-tools.mjs", "utf8").match(/const DOMAIN = "([
 const PUB = "public";
 
 // ---- load and check translations
-const rows = ["strings.txt", "strings-pseo.txt"].map(f => readFileSync(`i18n/${f}`, "utf8")).join("\n\n").replace(/\r/g, "").split(/\n\s*\n/)
+const rows = ["strings.txt", "strings-pseo.txt", "strings-tools2.txt", "strings-tools3.txt"].map(f => readFileSync(`i18n/${f}`, "utf8")).join("\n\n").replace(/\r/g, "").split(/\n\s*\n/)
   .map(b => b.split("\n").filter(l => l.length)).filter(b => b.length && !b[0].startsWith("=="));
 const count = (s, c) => s.split(c).length - 1;
 for (const r of rows) {

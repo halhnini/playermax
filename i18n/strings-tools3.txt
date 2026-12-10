@@ -1,0 +1,511 @@
+== Tools 12 to 15: resolution, bitrate, M3U editor, AV sync. Same format as strings.txt.
+
+== CARDS
+
+>What is my screen resolution?<
+>Quelle est ma résolution d’écran ?<
+>ما دقة شاشتي؟<
+>¿Cuál es mi resolución de pantalla?<
+>Welche Bildschirmauflösung habe ich?<
+
+Your screen and window size in pixels, instantly.
+La taille de votre écran et de votre fenêtre en pixels, en un instant.
+حجم شاشتك ونافذتك بالبكسل، فورًا.
+El tamaño de tu pantalla y tu ventana en píxeles, al instante.
+Deine Bildschirm- und Fenstergröße in Pixeln, sofort.
+
+>4K vs 1080p bitrate<
+>Débit 4K contre 1080p<
+>معدل البت 4K مقابل 1080p<
+>Bitrate 4K frente a 1080p<
+>Bitrate 4K gegen 1080p<
+
+Bitrate, data per hour and file size for each resolution.
+Débit, données par heure et taille de fichier pour chaque résolution.
+معدل البت والبيانات في الساعة وحجم الملف لكل دقة.
+Bitrate, datos por hora y tamaño de archivo para cada resolución.
+Bitrate, Daten pro Stunde und Dateigröße für jede Auflösung.
+
+>M3U playlist editor<
+>Éditeur de playlist M3U<
+>محرر قوائم M3U<
+>Editor de listas M3U<
+>M3U-Playlist-Editor<
+
+Rename, regroup, delete and sort channels, then download.
+Renommez, regroupez, supprimez et triez les chaînes, puis téléchargez.
+أعد تسمية القنوات وجمّعها واحذفها ورتّبها، ثم نزّل الملف.
+Renombra, reagrupa, borra y ordena canales, y luego descarga.
+Sender umbenennen, gruppieren, löschen und sortieren, dann herunterladen.
+
+>Audio delay (lip sync) test<
+>Test de décalage son et image<
+>اختبار تأخر الصوت (مزامنة الشفاه)<
+>Test de retraso de audio (sincronía labial)<
+>Audioverzögerung-Test (Lippensynchronität)<
+
+Find how far your sound is ahead of or behind the picture.
+Découvrez de combien le son est en avance ou en retard sur l’image.
+اعرف كم يسبق الصوت الصورة أو يتأخر عنها.
+Descubre cuánto se adelanta o se retrasa el sonido respecto a la imagen.
+Finde heraus, wie weit der Ton dem Bild voraus ist oder hinterherhinkt.
+
+== RESOLUTION
+
+Read straight from your browser. Resize the window and the numbers update.
+Lu directement dans votre navigateur. Redimensionnez la fenêtre et les chiffres se mettent à jour.
+تُقرأ مباشرة من متصفحك. غيّر حجم النافذة وستتحدث الأرقام.
+Leído directamente de tu navegador. Cambia el tamaño de la ventana y los números se actualizan.
+Direkt aus deinem Browser gelesen. Ändere die Fenstergröße und die Zahlen passen sich an.
+
+>Your screen resolution<
+>Votre résolution d’écran<
+>دقة شاشتك<
+>Tu resolución de pantalla<
+>Deine Bildschirmauflösung<
+
+>Common resolutions<
+>Résolutions courantes<
+>الدقات الشائعة<
+>Resoluciones habituales<
+>Gängige Auflösungen<
+
+<th>Name</th><th>Pixels</th>
+<th>Nom</th><th>Pixels</th>
+<th>الاسم</th><th>البكسلات</th>
+<th>Nombre</th><th>Píxeles</th>
+<th>Name</th><th>Pixel</th>
+
+Phones and laptops scale the picture, so the browser reports a smaller size in CSS pixels. Multiply by the pixel ratio to get the real panel resolution.
+Les téléphones et les portables agrandissent l’affichage, donc le navigateur indique une taille plus petite en pixels CSS. Multipliez par le ratio de pixels pour obtenir la vraie résolution de la dalle.
+تكبّر الهواتف والحواسيب المحمولة العرض، لذلك يعرض المتصفح حجمًا أصغر بوحدات بكسل CSS. اضرب في نسبة البكسل لتحصل على الدقة الحقيقية للشاشة.
+Los móviles y portátiles escalan la imagen, así que el navegador indica un tamaño menor en píxeles CSS. Multiplica por la relación de píxeles para obtener la resolución real del panel.
+Handys und Laptops skalieren die Anzeige, daher meldet der Browser eine kleinere Größe in CSS-Pixeln. Multipliziere mit dem Pixelverhältnis, um die echte Panel-Auflösung zu erhalten.
+
+"Below HD"
+"Inférieure à la HD"
+"أقل من HD"
+"Por debajo de HD"
+"Unter HD"
+
+"Colour depth"
+"Profondeur de couleur"
+"عمق الألوان"
+"Profundidad de color"
+"Farbtiefe"
+
+== BITRATE
+
+4K vs 1080p: bitrate and data calculator
+4K contre 1080p : calcul du débit et des données
+4K مقابل 1080p: حاسبة معدل البت والبيانات
+4K frente a 1080p: calculadora de bitrate y datos
+4K gegen 1080p: Bitrate- und Datenrechner
+
+Typical streaming bitrates, the data they use and the internet speed you need.
+Les débits de streaming habituels, les données qu’ils consomment et le débit internet nécessaire.
+معدلات البث المعتادة، والبيانات التي تستهلكها، وسرعة الإنترنت التي تحتاجها.
+Los bitrates habituales de streaming, los datos que consumen y la velocidad de internet que necesitas.
+Übliche Streaming-Bitraten, ihr Datenverbrauch und die nötige Internetgeschwindigkeit.
+
+>Resolution<
+>Résolution<
+>الدقة<
+>Resolución<
+>Auflösung<
+
+>Frame rate<
+>Images par seconde<
+>معدل الإطارات<
+>Fotogramas por segundo<
+>Bildrate<
+
+>30 fps (films, series)<
+>30 i/s (films, séries)<
+>30 إطارًا/ث (أفلام، مسلسلات)<
+>30 fps (películas, series)<
+>30 fps (Filme, Serien)<
+
+>60 fps (sport)<
+>60 i/s (sport)<
+>60 إطارًا/ث (رياضة)<
+>60 fps (deporte)<
+>60 fps (Sport)<
+
+How long you watch (minutes)
+Durée de visionnage (minutes)
+مدة المشاهدة (بالدقائق)
+Cuánto tiempo ves (minutos)
+Wie lange du schaust (Minuten)
+
+>Typical bitrate<
+>Débit habituel<
+>معدل البت المعتاد<
+>Bitrate habitual<
+>Übliche Bitrate<
+
+>Pixels per frame<
+>Pixels par image<
+>البكسلات في كل إطار<
+>Píxeles por fotograma<
+>Pixel pro Bild<
+
+>2.1 million<
+>2,1 millions<
+>2.1 مليون<
+>2,1 millones<
+>2,1 Millionen<
+
+>8.3 million (4×)<
+>8,3 millions (4×)<
+>8.3 مليون (4×)<
+>8,3 millones (4×)<
+>8,3 Millionen (4×)<
+
+>Typical bitrate, 30 fps<
+>Débit habituel, 30 i/s<
+>معدل البت المعتاد، 30 إطارًا/ث<
+>Bitrate habitual, 30 fps<
+>Übliche Bitrate, 30 fps<
+
+>Data per hour<
+>Données par heure<
+>البيانات في الساعة<
+>Datos por hora<
+>Daten pro Stunde<
+
+"Data per hour"
+"Données par heure"
+"البيانات في الساعة"
+"Datos por hora"
+"Daten pro Stunde"
+
+>Internet speed to aim for<
+>Débit internet à viser<
+>سرعة الإنترنت المستهدفة<
+>Velocidad de internet recomendada<
+>Empfohlene Internetgeschwindigkeit<
+
+"Internet speed to aim for"
+"Débit internet à viser"
+"سرعة الإنترنت المستهدفة"
+"Velocidad de internet recomendada"
+"Empfohlene Internetgeschwindigkeit"
+
+"Data for your viewing time"
+"Données pour votre durée de visionnage"
+"البيانات لمدة مشاهدتك"
+"Datos para tu tiempo de visionado"
+"Daten für deine Sehdauer"
+
+4K has four times the pixels of 1080p but only needs about 2.5 times the bitrate, thanks to better compression. On a small screen or from far away, the difference is hard to see. Check your seating distance with the
+La 4K compte quatre fois plus de pixels que le 1080p mais ne demande qu’environ 2,5 fois plus de débit, grâce à une meilleure compression. Sur un petit écran ou de loin, la différence se voit à peine. Vérifiez votre distance avec le
+تحتوي دقة 4K على أربعة أضعاف بكسلات 1080p لكنها تحتاج فقط إلى نحو 2.5 ضعف معدل البت بفضل ضغط أفضل. على شاشة صغيرة أو من مسافة بعيدة يصعب رؤية الفرق. تحقق من مسافة جلوسك باستخدام
+El 4K tiene cuatro veces los píxeles del 1080p pero solo necesita unas 2,5 veces más bitrate, gracias a una mejor compresión. En una pantalla pequeña o de lejos, la diferencia apenas se nota. Comprueba tu distancia con la
+4K hat viermal so viele Pixel wie 1080p, braucht dank besserer Kompression aber nur etwa 2,5-mal so viel Bitrate. Auf kleinen Bildschirmen oder aus der Ferne sieht man den Unterschied kaum. Prüfe deinen Sitzabstand mit dem
+
+>TV size calculator<
+>calculateur de taille de TV<
+>حاسبة حجم التلفاز<
+>calculadora de tamaño de TV<
+>TV-Größenrechner<
+
+== M3U EDITOR
+
+Paste a playlist or open the file. Rename channels, change groups, untick what you do not want, then download the new file. Everything stays in your browser.
+Collez une playlist ou ouvrez le fichier. Renommez les chaînes, changez les groupes, décochez ce que vous ne voulez pas, puis téléchargez le nouveau fichier. Tout reste dans votre navigateur.
+الصق قائمة التشغيل أو افتح الملف. أعد تسمية القنوات وغيّر المجموعات وألغِ تحديد ما لا تريده، ثم نزّل الملف الجديد. كل شيء يبقى داخل متصفحك.
+Pega una lista o abre el archivo. Renombra canales, cambia grupos, desmarca lo que no quieras y descarga el nuevo archivo. Todo se queda en tu navegador.
+Füge eine Playlist ein oder öffne die Datei. Benenne Sender um, ändere Gruppen, entferne Haken bei allem, was du nicht willst, und lade die neue Datei herunter. Alles bleibt in deinem Browser.
+
+for="me-in">Playlist
+for="me-in">Playlist
+for="me-in">قائمة التشغيل
+for="me-in">Lista
+for="me-in">Playlist
+
+for="me-file">Open a file
+for="me-file">Ouvrir un fichier
+for="me-file">افتح ملفًا
+for="me-file">Abrir un archivo
+for="me-file">Datei öffnen
+
+>Load the playlist<
+>Charger la playlist<
+>حمّل قائمة التشغيل<
+>Cargar la lista<
+>Playlist laden<
+
+>Sort A to Z<
+>Trier de A à Z<
+>رتّب من A إلى Z<
+>Ordenar de la A a la Z<
+>Von A bis Z sortieren<
+
+>Remove duplicates<
+>Supprimer les doublons<
+>احذف المكررات<
+>Quitar duplicados<
+>Duplikate entfernen<
+
+>Download the new playlist<
+>Télécharger la nouvelle playlist<
+>نزّل قائمة التشغيل الجديدة<
+>Descargar la nueva lista<
+>Neue Playlist herunterladen<
+
+for="me-q">Filter channels
+for="me-q">Filtrer les chaînes
+for="me-q">صفِّ القنوات
+for="me-q">Filtrar canales
+for="me-q">Sender filtern
+
+<th>Keep</th><th>Channel name</th><th>Group</th>
+<th>Garder</th><th>Nom de la chaîne</th><th>Groupe</th>
+<th>إبقاء</th><th>اسم القناة</th><th>المجموعة</th>
+<th>Conservar</th><th>Nombre del canal</th><th>Grupo</th>
+<th>Behalten</th><th>Sendername</th><th>Gruppe</th>
+
+aria-label="Keep
+aria-label="Garder
+aria-label="إبقاء
+aria-label="Conservar
+aria-label="Behalten
+
+aria-label="Channel name"
+aria-label="Nom de la chaîne"
+aria-label="اسم القناة"
+aria-label="Nombre del canal"
+aria-label="Sendername"
+
+aria-label="Group"
+aria-label="Groupe"
+aria-label="المجموعة"
+aria-label="Grupo"
+aria-label="Gruppe"
+
+} channels, ${kept} kept${
+} chaînes, ${kept} gardées${
+} قناة، ${kept} محفوظة${
+} canales, ${kept} conservados${
+} Sender, ${kept} behalten${
+
+", first 500 shown, use the filter"
+", 500 premières affichées, utilisez le filtre"
+"، عُرضت أول 500، استخدم الفلتر"
+", se muestran los 500 primeros, usa el filtro"
+", die ersten 500 werden gezeigt, nutze den Filter"
+
+== AV SYNC
+
+A white flash and a beep play together once a second. Move the slider until they feel exactly in time.
+Un flash blanc et un bip passent ensemble chaque seconde. Déplacez le curseur jusqu’à ce qu’ils semblent parfaitement synchronisés.
+يظهر وميض أبيض وتُسمع نغمة معًا كل ثانية. حرّك المؤشر حتى تشعر أنهما متزامنان تمامًا.
+Un destello blanco y un pitido suenan juntos cada segundo. Mueve el control hasta que parezcan perfectamente sincronizados.
+Ein weißer Blitz und ein Piepton kommen einmal pro Sekunde zusammen. Verschiebe den Regler, bis beide genau gleichzeitig wirken.
+
+>Stop<
+>Arrêter<
+>إيقاف<
+>Parar<
+>Stopp<
+
+for="av-off">Sound offset
+for="av-off">Décalage du son
+for="av-off">إزاحة الصوت
+for="av-off">Desfase del sonido
+for="av-off">Tonversatz
+
+Turn the sound up. For a TV with a soundbar or receiver, open this page in the TV browser so the test runs through the same speakers.
+Montez le son. Pour une TV avec barre de son ou ampli, ouvrez cette page dans le navigateur de la TV pour que le test passe par les mêmes enceintes.
+ارفع الصوت. إذا كان تلفازك متصلًا بمكبر صوت أو جهاز استقبال، افتح هذه الصفحة في متصفح التلفاز ليمر الاختبار عبر السماعات نفسها.
+Sube el volumen. Si tu TV tiene barra de sonido o receptor, abre esta página en el navegador de la TV para que el test use los mismos altavoces.
+Mach den Ton lauter. Bei einem TV mit Soundbar oder Receiver öffne diese Seite im TV-Browser, damit der Test über dieselben Lautsprecher läuft.
+
+"In sync"
+"Synchronisé"
+"متزامن"
+"Sincronizado"
+"Synchron"
+
+Sound and picture match. No change needed.
+Le son et l’image correspondent. Aucun réglage nécessaire.
+الصوت والصورة متطابقان. لا حاجة لأي تغيير.
+Sonido e imagen coinciden. No hace falta cambiar nada.
+Ton und Bild passen zusammen. Keine Änderung nötig.
+
+Picture is ${ms} ms late
+L’image a ${ms} ms de retard
+الصورة متأخرة ${ms} ms
+La imagen va ${ms} ms tarde
+Das Bild ist ${ms} ms zu spät
+
+Add about ${ms} ms of audio delay (AV sync or lip sync setting) on your soundbar, receiver or TV.
+Ajoutez environ ${ms} ms de retard audio (réglage AV sync ou lip sync) sur votre barre de son, votre ampli ou votre TV.
+أضف نحو ${ms} ms من تأخير الصوت (إعداد AV sync أو lip sync) على مكبر الصوت أو جهاز الاستقبال أو التلفاز.
+Añade unos ${ms} ms de retraso de audio (ajuste AV sync o lip sync) en tu barra de sonido, receptor o TV.
+Stelle etwa ${ms} ms Audioverzögerung (AV-Sync oder Lip-Sync) an Soundbar, Receiver oder TV ein.
+
+Sound is ${-ms} ms late
+Le son a ${-ms} ms de retard
+الصوت متأخر ${-ms} ms
+El sonido va ${-ms} ms tarde
+Der Ton ist ${-ms} ms zu spät
+
+Lower the audio delay by about ${-ms} ms, or turn on automatic lip sync (often in the TV sound settings or HDMI eARC options).
+Réduisez le retard audio d’environ ${-ms} ms, ou activez la synchronisation labiale automatique (souvent dans les réglages son de la TV ou les options HDMI eARC).
+قلّل تأخير الصوت بنحو ${-ms} ms، أو فعّل مزامنة الشفاه التلقائية (غالبًا في إعدادات صوت التلفاز أو خيارات HDMI eARC).
+Reduce el retraso de audio unos ${-ms} ms, o activa la sincronía labial automática (suele estar en los ajustes de sonido de la TV o en las opciones HDMI eARC).
+Verringere die Audioverzögerung um etwa ${-ms} ms oder schalte die automatische Lippensynchronisation ein (oft in den TV-Toneinstellungen oder den HDMI-eARC-Optionen).
+
+== TOOL PAGES
+
+What Is My Screen Resolution? Instant Check
+Quelle est ma résolution d’écran ? Vérification instantanée
+ما دقة شاشتي؟ فحص فوري
+¿Cuál es mi resolución de pantalla? Comprobación al instante
+Welche Bildschirmauflösung habe ich? Sofort prüfen
+
+See your screen resolution, browser window size, pixel ratio and colour depth instantly. Works on TVs, phones, tablets and computers.
+Voyez tout de suite votre résolution d’écran, la taille de la fenêtre, le ratio de pixels et la profondeur de couleur. Fonctionne sur TV, téléphones, tablettes et ordinateurs.
+اعرف فورًا دقة شاشتك وحجم نافذة المتصفح ونسبة البكسل وعمق الألوان. يعمل على التلفاز والهواتف والأجهزة اللوحية والحواسيب.
+Mira al instante tu resolución de pantalla, el tamaño de la ventana, la relación de píxeles y la profundidad de color. Funciona en TV, móviles, tabletas y ordenadores.
+Sieh sofort deine Bildschirmauflösung, Fenstergröße, dein Pixelverhältnis und die Farbtiefe. Funktioniert auf TVs, Handys, Tablets und Computern.
+
+Why does my 4K screen show a lower resolution?
+Pourquoi mon écran 4K affiche une résolution plus basse ?
+لماذا تظهر شاشتي 4K بدقة أقل؟
+¿Por qué mi pantalla 4K muestra una resolución menor?
+Warum zeigt mein 4K-Bildschirm eine niedrigere Auflösung?
+
+Your system scales the picture to keep text readable. The browser reports CSS pixels; multiply by the pixel ratio to get the real panel resolution, which is shown at the top.
+Votre système agrandit l’affichage pour garder le texte lisible. Le navigateur donne des pixels CSS ; multipliez par le ratio de pixels pour obtenir la vraie résolution de la dalle, affichée en haut.
+يكبّر نظامك العرض لتبقى النصوص مقروءة. يعرض المتصفح بكسلات CSS؛ اضرب في نسبة البكسل لتحصل على الدقة الحقيقية للشاشة، وهي المعروضة في الأعلى.
+Tu sistema escala la imagen para que el texto se lea bien. El navegador da píxeles CSS; multiplica por la relación de píxeles para obtener la resolución real del panel, que aparece arriba.
+Dein System skaliert die Anzeige, damit Text lesbar bleibt. Der Browser meldet CSS-Pixel; multipliziere mit dem Pixelverhältnis, um die echte Panel-Auflösung zu erhalten, die oben steht.
+
+What is the difference between 1080p and 4K?
+Quelle différence entre 1080p et 4K ?
+ما الفرق بين 1080p و4K؟
+¿Qué diferencia hay entre 1080p y 4K?
+Was ist der Unterschied zwischen 1080p und 4K?
+
+1080p is 1920 × 1080 pixels and 4K UHD is 3840 × 2160, four times as many pixels.
+Le 1080p fait 1920 × 1080 pixels et la 4K UHD 3840 × 2160, soit quatre fois plus de pixels.
+دقة 1080p هي 1920 × 1080 بكسل، ودقة 4K UHD هي 3840 × 2160، أي أربعة أضعاف عدد البكسلات.
+1080p son 1920 × 1080 píxeles y 4K UHD son 3840 × 2160, cuatro veces más píxeles.
+1080p sind 1920 × 1080 Pixel und 4K UHD 3840 × 2160, also viermal so viele Pixel.
+
+4K vs 1080p: Bitrate and Data Calculator
+4K contre 1080p : calculateur de débit et de données
+4K مقابل 1080p: حاسبة معدل البت والبيانات
+4K frente a 1080p: calculadora de bitrate y datos
+4K gegen 1080p: Bitrate- und Datenrechner
+
+Compare 4K and 1080p streaming: typical bitrate, GB per hour, data for a film or match, and the internet speed you need. Free calculator.
+Comparez le streaming 4K et 1080p : débit habituel, Go par heure, données pour un film ou un match et débit internet nécessaire. Calculateur gratuit.
+قارن بث 4K و1080p: معدل البت المعتاد، والجيجابايت في الساعة، وبيانات فيلم أو مباراة، وسرعة الإنترنت التي تحتاجها. حاسبة مجانية.
+Compara el streaming 4K y 1080p: bitrate habitual, GB por hora, datos para una película o un partido y la velocidad de internet necesaria. Calculadora gratis.
+Vergleiche 4K- und 1080p-Streaming: übliche Bitrate, GB pro Stunde, Daten für einen Film oder ein Spiel und die nötige Internetgeschwindigkeit. Kostenloser Rechner.
+
+Is 4K worth it over 1080p?
+La 4K vaut-elle le coup face au 1080p ?
+هل تستحق 4K مقارنة بـ 1080p؟
+¿Merece la pena el 4K frente al 1080p?
+Lohnt sich 4K gegenüber 1080p?
+
+On a large TV watched from a normal distance, yes, the picture is visibly sharper. On a small screen or from far away the difference is hard to see, while 4K uses about 2.5 times more data.
+Sur une grande TV regardée à distance normale, oui, l’image est nettement plus fine. Sur un petit écran ou de loin, la différence se voit à peine, alors que la 4K consomme environ 2,5 fois plus de données.
+على تلفاز كبير ومن مسافة عادية، نعم، الصورة أوضح بشكل ملحوظ. أما على شاشة صغيرة أو من بعيد فيصعب رؤية الفرق، بينما تستهلك 4K نحو 2.5 ضعف البيانات.
+En una TV grande vista a distancia normal, sí, la imagen es claramente más nítida. En una pantalla pequeña o de lejos apenas se nota, y el 4K consume unas 2,5 veces más datos.
+Auf einem großen TV aus normalem Abstand ja, das Bild ist sichtbar schärfer. Auf kleinen Bildschirmen oder aus der Ferne sieht man den Unterschied kaum, während 4K etwa 2,5-mal so viele Daten verbraucht.
+
+How much data does a 90-minute match use in 4K?
+Combien de données consomme un match de 90 minutes en 4K ?
+كم تستهلك مباراة مدتها 90 دقيقة من البيانات بدقة 4K؟
+¿Cuántos datos consume un partido de 90 minutos en 4K?
+Wie viele Daten braucht ein 90-Minuten-Spiel in 4K?
+
+About 13.5 GB at 20 Mbps. Sport at 60 frames per second can use about 1.5 times more.
+Environ 13,5 Go à 20 Mbps. Le sport à 60 images par seconde peut consommer environ 1,5 fois plus.
+نحو 13.5 GB بسرعة 20 Mbps. وقد تستهلك الرياضة بمعدل 60 إطارًا في الثانية نحو 1.5 ضعف ذلك.
+Unos 13,5 GB a 20 Mbps. El deporte a 60 fotogramas por segundo puede consumir unas 1,5 veces más.
+Etwa 13,5 GB bei 20 Mbit/s. Sport mit 60 Bildern pro Sekunde kann etwa 1,5-mal so viel verbrauchen.
+
+M3U Editor: Rename, Regroup and Clean a Playlist Online
+Éditeur M3U : renommer, regrouper et nettoyer une playlist en ligne
+محرر M3U: أعد تسمية قائمة التشغيل وجمّعها ونظّفها عبر الإنترنت
+Editor M3U: renombra, reagrupa y limpia una lista en línea
+M3U-Editor: Playlist online umbenennen, gruppieren und bereinigen
+
+M3U Editor
+Éditeur M3U
+محرر M3U
+Editor M3U
+M3U-Editor
+
+Free online M3U playlist editor. Rename channels, change groups, remove duplicates, sort A to Z and download the new M3U file. Nothing is uploaded.
+Éditeur de playlist M3U gratuit en ligne. Renommez les chaînes, changez les groupes, supprimez les doublons, triez de A à Z et téléchargez le nouveau fichier M3U. Rien n’est envoyé.
+محرر مجاني لقوائم M3U عبر الإنترنت. أعد تسمية القنوات وغيّر المجموعات واحذف المكررات ورتّب من A إلى Z ونزّل ملف M3U الجديد. لا يُرفع أي شيء.
+Editor de listas M3U gratis en línea. Renombra canales, cambia grupos, quita duplicados, ordena de la A a la Z y descarga el nuevo archivo M3U. No se sube nada.
+Kostenloser Online-M3U-Editor. Sender umbenennen, Gruppen ändern, Duplikate entfernen, von A bis Z sortieren und die neue M3U-Datei herunterladen. Nichts wird hochgeladen.
+
+Does the editor keep the TV guide (EPG) links?
+L’éditeur garde-t-il les liens du guide TV (EPG) ?
+هل يحتفظ المحرر بروابط دليل البرامج (EPG)؟
+¿El editor conserva los enlaces de la guía de TV (EPG)?
+Behält der Editor die Links zum TV-Guide (EPG)?
+
+Yes. The header line and every channel attribute, such as tvg-id and logos, are kept. Only the name and group you change are rewritten.
+Oui. La ligne d’en-tête et tous les attributs des chaînes, comme tvg-id et les logos, sont conservés. Seuls le nom et le groupe que vous modifiez sont réécrits.
+نعم. يُحتفظ بسطر الرأس وكل خصائص القنوات مثل tvg-id والشعارات. يُعاد كتابة الاسم والمجموعة اللذين تغيّرهما فقط.
+Sí. Se conservan la línea de cabecera y todos los atributos de los canales, como tvg-id y los logos. Solo se reescriben el nombre y el grupo que cambies.
+Ja. Die Kopfzeile und alle Senderattribute wie tvg-id und Logos bleiben erhalten. Nur Name und Gruppe, die du änderst, werden neu geschrieben.
+
+Audio Delay Test: Check Lip Sync on Your TV
+Test de décalage audio : vérifiez la synchro labiale de votre TV
+اختبار تأخر الصوت: تحقق من مزامنة الشفاه على تلفازك
+Test de retraso de audio: comprueba la sincronía labial de tu TV
+Audioverzögerung-Test: Lippensynchronität am TV prüfen
+
+Audio Delay Test
+Test de décalage audio
+اختبار تأخر الصوت
+Test de retraso de audio
+Audioverzögerung-Test
+
+Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.
+Test gratuit de synchronisation son et image. Découvrez de combien de millisecondes le son est en avance ou en retard sur l’image, et quel retard audio régler sur votre TV ou votre barre de son.
+اختبار مجاني لمزامنة الصوت والصورة. اعرف بكم ميلي ثانية يسبق الصوت الصورة أو يتأخر عنها، وما تأخير الصوت الذي تضبطه على التلفاز أو مكبر الصوت.
+Test gratis de sincronía de audio y vídeo. Descubre cuántos milisegundos se adelanta o se retrasa el sonido y qué retraso de audio poner en tu TV o barra de sonido.
+Kostenloser Audio-Video-Sync-Test. Finde heraus, wie viele Millisekunden der Ton dem Bild voraus ist oder nachhängt und welche Audioverzögerung du an TV oder Soundbar einstellst.
+
+Why is the sound out of sync on my TV?
+Pourquoi le son est décalé sur ma TV ?
+لماذا الصوت غير متزامن على تلفازي؟
+¿Por qué el sonido va desfasado en mi TV?
+Warum ist der Ton an meinem TV nicht synchron?
+
+The TV needs time to process the picture, and soundbars or receivers add their own delay. When the two delays differ, voices no longer match lips.
+La TV a besoin de temps pour traiter l’image, et les barres de son ou les amplis ajoutent leur propre retard. Quand les deux retards diffèrent, les voix ne collent plus aux lèvres.
+يحتاج التلفاز إلى وقت لمعالجة الصورة، وتضيف مكبرات الصوت أو أجهزة الاستقبال تأخيرها الخاص. عندما يختلف التأخيران، لا تعود الأصوات متطابقة مع حركة الشفاه.
+La TV necesita tiempo para procesar la imagen, y las barras de sonido o receptores añaden su propio retraso. Cuando los dos retrasos no coinciden, las voces ya no encajan con los labios.
+Der TV braucht Zeit, um das Bild zu verarbeiten, und Soundbars oder Receiver fügen eigene Verzögerung hinzu. Wenn beide Verzögerungen abweichen, passen Stimmen nicht mehr zu den Lippen.
+
+Where is the audio delay setting?
+Où se trouve le réglage du retard audio ?
+أين أجد إعداد تأخير الصوت؟
+¿Dónde está el ajuste de retraso de audio?
+Wo finde ich die Einstellung für die Audioverzögerung?
+
+Usually called AV sync, lip sync or audio delay, in the sound settings of the TV, soundbar or receiver. Many TVs also offer automatic lip sync over HDMI eARC.
+Il s’appelle souvent AV sync, lip sync ou retard audio, dans les réglages son de la TV, de la barre de son ou de l’ampli. Beaucoup de TV proposent aussi une synchro labiale automatique via HDMI eARC.
+يُسمى عادةً AV sync أو lip sync أو تأخير الصوت، ويوجد في إعدادات الصوت للتلفاز أو مكبر الصوت أو جهاز الاستقبال. كما توفر كثير من أجهزة التلفاز مزامنة تلقائية عبر HDMI eARC.
+Suele llamarse AV sync, lip sync o retraso de audio, en los ajustes de sonido de la TV, la barra de sonido o el receptor. Muchas TV también ofrecen sincronía labial automática por HDMI eARC.
+Meist heißt sie AV-Sync, Lip-Sync oder Audioverzögerung und steckt in den Toneinstellungen von TV, Soundbar oder Receiver. Viele TVs bieten auch automatische Lippensynchronisation über HDMI eARC.
+
+No. The file is read and edited by your browser and never leaves your device.
+Non. Le fichier est lu et modifié par votre navigateur et ne quitte jamais votre appareil.
+لا. يقرأ متصفحك الملف ويعدّله ولا يغادر جهازك أبدًا.
+No. El archivo lo lee y edita tu navegador y nunca sale de tu dispositivo.
+Nein. Die Datei wird von deinem Browser gelesen und bearbeitet und verlässt nie dein Gerät.
