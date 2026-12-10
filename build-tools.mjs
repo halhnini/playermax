@@ -3,7 +3,6 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const DOMAIN = "https://iptvplayplus.com";   // REPLACE with your domain
-const PLAYER_URL = "https://iptvplayermax.com/";   // where every "Get the player" button on tool pages goes
 const src = readFileSync("tools-hub.html", "utf8");
 const between = (s, a, b) => s.split(a)[1].split(b)[0];
 
@@ -101,7 +100,7 @@ const footer = src.match(/<footer[\s\S]*?<\/footer>/)[0];
 const fonts = src.match(/<link rel="stylesheet" href="https:\/\/fonts[^>]+>/)[0];
 const cards = Object.fromEntries([...src.matchAll(/<a class="card" href="#([\w-]+)">([\s\S]*?)<\/a>/g)].map(m => [m[1], m[2]]));
 const sections = Object.fromEntries([...src.matchAll(/<section class="tool" id="([\w-]+)"([^>]*?) hidden>([\s\S]*?)<\/section>/g)]
-  .map(m => [m[1], `<section class="tool" id="${m[1]}"${m[2]}>${(m[3].includes('class="cta"') ? m[3] : m[3].replace(/\s*$/, `\n    <div class="cta"><a class="btn btn-solid btn-sm" href="${PLAYER_URL}">Get the player</a></div>\n  `)).replace(/<span class="eyebrow">Tool \d+<\/span><h2 (id="t\d+")>([\s\S]*?)<\/h2>/, '<span class="eyebrow">Free tool</span><h1 $1>$2</h1>')}</section>`]));
+  .map(m => [m[1], `<section class="tool" id="${m[1]}"${m[2]}>${m[3].replace(/\s*$/, "\n    <!--offers-->\n  ").replace(/<span class="eyebrow">Tool \d+<\/span><h2 (id="t\d+")>([\s\S]*?)<\/h2>/, '<span class="eyebrow">Free tool</span><h1 $1>$2</h1>')}</section>`]));
 
 // ---- JS: shared helpers + one guarded block per tool, routing dropped
 const js = between(src, "<script>", "</script>");

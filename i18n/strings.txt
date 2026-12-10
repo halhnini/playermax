@@ -1501,18 +1501,6 @@ Causes les plus probables
 Causas más probables
 Wahrscheinlichste Ursachen
 
-iptvplayermax lets you raise the buffer size and switch decoders in two taps.
-iptvplayermax vous permet d’augmenter le tampon et de changer de décodeur en deux clics.
-يتيح لك iptvplayermax زيادة حجم التخزين المؤقت وتبديل وحدة فك الترميز بلمستين.
-iptvplayermax te permite aumentar el búfer y cambiar de decodificador en dos toques.
-Mit iptvplayermax vergrößerst du den Puffer und wechselst den Decoder mit zwei Tipps.
-
-Try the player
-Essayer le lecteur
-جرّب المشغل
-Prueba el reproductor
-Player testen
-
 "Fix first"
 "À corriger d’abord"
 "أصلحه أولًا"

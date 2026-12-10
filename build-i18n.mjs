@@ -1,5 +1,6 @@
 // Builds /fr, /ar, /es, /de copies of every English page in /public, using i18n/strings.txt.
 // Run after build-tools.mjs:  node build-tools.mjs && node build-i18n.mjs
+import { offersHtml } from "./offers.mjs";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 
@@ -48,7 +49,7 @@ function inject(html, lang, rel) {
   const head = `<!--i18n-->\n${alt}${arabic}\n<style>.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
   const sw = `<!--i18n--><nav class="langs" aria-label="Language">${["en", ...LANGS].map(l =>
     `<a href="${langUrl(l, p)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ""}>${NAMES[l]}</a>`).join("")}</nav><!--/i18n-->`;
-  return html.replace("</head>", head + "</head>").replace("</footer>", sw + "</footer>");
+  return html.replace("<!--offers-->", `<!--offers--><!--i18n-->${offersHtml(lang)}<!--/i18n-->`).replace("</head>", head + "</head>").replace("</footer>", sw + "</footer>");
 }
 
 function translate(src, lang, i) {
