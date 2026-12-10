@@ -1,7 +1,7 @@
 {
   // Static site on Cloudflare Workers: no Worker script needed, assets are served directly.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "iptvplayplus",
+  "name": "playermax",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public",
