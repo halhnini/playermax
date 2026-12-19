@@ -2,7 +2,7 @@
 
 > Free streaming tools and device guides: internet speed calculator, IPTV buffering diagnostic, M3U playlist checker, MAC address formatter, football match time converter and streaming device picker. In English, French, Arabic, Spanish and German (/fr, /ar, /es, /de).
 
-Support: WhatsApp +1 701 885 0996.
+Support: WhatsApp +212 714 910 780.
 
 ## Free tools
 
@@ -10,39 +10,39 @@ Support: WhatsApp +1 701 885 0996.
 - [4K vs 1080p: Bitrate and Data Calculator | iptvplayplus](https://iptvplayplus.com/tools/4k-vs-1080p-bitrate-calculator): Compare 4K and 1080p streaming: typical bitrate, GB per hour, data for a film or match, and the internet speed you need. Free calculator.
 - [Aspect Ratio Calculator: Simplify and Resize | iptvplayplus](https://iptvplayplus.com/tools/aspect-ratio-calculator): Free aspect ratio calculator. Turn any width and height into a ratio like 16:9 and find the new height for any width without stretching the picture.
 - [Audio Delay Test: Check Lip Sync on Your TV | iptvplayplus](https://iptvplayplus.com/tools/audio-video-sync-test): Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.
-- [Best Streaming Device for Live TV: Free Picker | iptvplayplus](https://iptvplayplus.com/tools/best-streaming-device): Smart TV app, streaming stick or Android TV box? Answer 3 questions and get the best setup for your TV, priorities and budget.
-- [Football Match Time Converter: Kick-off in Your Time Zone | iptvplayplus](https://iptvplayplus.com/tools/football-match-time-converter): Convert kick-off times for Botola, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 and the Champions League into your local time.
+- [Best Streaming Device for Live TV: Free Picker](https://iptvplayplus.com/tools/best-streaming-device): Smart TV app, streaming stick or Android TV box? Answer 3 questions and get the best setup for your TV, priorities and budget.
+- [Football Match Time Converter: Kick-off in Your Time Zone](https://iptvplayplus.com/tools/football-match-time-converter): Convert kick-off times for Botola, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 and the Champions League into your local time.
 - [IPTV Buffering Fix: Free 1-Minute Diagnostic | iptvplayplus](https://iptvplayplus.com/tools/iptv-buffering-fix): Answer 6 quick questions and find out why your IPTV stream buffers: slow speed, Wi-Fi, peak hours, overloaded source or device. Free, no sign-up.
-- [IPTV Internet Speed Calculator: Mbps and Data per Month | iptvplayplus](https://iptvplayplus.com/tools/iptv-internet-speed-calculator): Find the internet speed you need for SD, HD, Full HD and 4K streaming on several screens, and how many GB you use per month.
-- [M3U Editor: Rename, Regroup and Clean a Playlist Online | iptvplayplus](https://iptvplayplus.com/tools/m3u-editor): Free online M3U playlist editor. Rename channels, change groups, remove duplicates, sort A to Z and download the new M3U file. Nothing is uploaded.
-- [M3U Playlist Checker: Find Broken Lines and Duplicates | iptvplayplus](https://iptvplayplus.com/tools/m3u-playlist-checker): Check an M3U or M3U8 playlist in your browser: channel count, groups, duplicates, invalid URLs and missing EPG ids. Nothing is uploaded.
-- [MAC Address Formatter and Checker for Smart TVs | iptvplayplus](https://iptvplayplus.com/tools/mac-address-formatter): Format a MAC address with colons or dashes, check it is valid, and find the MAC on Samsung, LG, Fire TV, Android TV and MAG.
-- [Mbps to MB/s Converter and Download Time Calculator | iptvplayplus](https://iptvplayplus.com/tools/mbps-to-mbs-converter): Convert Mbps to MB/s, Gbps and kbps, and find out how long a file takes to download at your internet speed. Free and instant.
-- [Ping Test: Check Latency, Jitter and Packet Loss | iptvplayplus](https://iptvplayplus.com/tools/ping-test): Free online ping and jitter test. Measure latency, jitter and failed requests in your browser and see if your connection is ready for live TV and gaming.
-- [Screen Test: Dead Pixels, Refresh Rate and HDR | iptvplayplus](https://iptvplayplus.com/tools/screen-test): Free full-screen test for TVs and monitors: find dead or stuck pixels, show test patterns, and check your resolution, refresh rate and HDR support.
-- [TV Size Calculator: Viewing Distance and Wall Height | iptvplayplus](https://iptvplayplus.com/tools/tv-size-calculator): Find the best TV size for your room, the ideal viewing distance for your screen and how high to mount it on the wall. Free, in cm or inches.
+- [IPTV Internet Speed Calculator: Mbps and Data per Month](https://iptvplayplus.com/tools/iptv-internet-speed-calculator): Find the internet speed you need for SD, HD, Full HD and 4K streaming on several screens, and how many GB you use per month.
+- [M3U Editor: Rename, Regroup and Clean a Playlist Online](https://iptvplayplus.com/tools/m3u-editor): Free online M3U playlist editor. Rename channels, change groups, remove duplicates, sort A to Z and download the new M3U file. Nothing is uploaded.
+- [M3U Playlist Checker: Find Broken Lines and Duplicates](https://iptvplayplus.com/tools/m3u-playlist-checker): Check an M3U or M3U8 playlist in your browser: channel count, groups, duplicates, invalid URLs and missing EPG ids. Nothing is uploaded.
+- [MAC Address Formatter and Checker for Smart TVs](https://iptvplayplus.com/tools/mac-address-formatter): Format a MAC address with colons or dashes, check it is valid, and find the MAC on Samsung, LG, Fire TV, Android TV and MAG.
+- [Mbps to MB/s Converter and Download Time Calculator](https://iptvplayplus.com/tools/mbps-to-mbs-converter): Convert Mbps to MB/s, Gbps and kbps, and find out how long a file takes to download at your internet speed. Free and instant.
+- [Ping Test: Check Latency, Jitter and Packet Loss](https://iptvplayplus.com/tools/ping-test): Free online ping and jitter test. Measure latency, jitter and failed requests in your browser and see if your connection is ready for live TV and gaming.
+- [Screen Test: Dead Pixels, Refresh Rate and HDR](https://iptvplayplus.com/tools/screen-test): Free full-screen test for TVs and monitors: find dead or stuck pixels, show test patterns, and check your resolution, refresh rate and HDR support.
+- [TV Size Calculator: Viewing Distance and Wall Height](https://iptvplayplus.com/tools/tv-size-calculator): Find the best TV size for your room, the ideal viewing distance for your screen and how high to mount it on the wall. Free, in cm or inches.
 - [What Is My Screen Resolution? Instant Check | iptvplayplus](https://iptvplayplus.com/tools/what-is-my-screen-resolution): See your screen resolution, browser window size, pixel ratio and colour depth instantly. Works on TVs, phones, tablets and computers.
 
 ## Device guides
 
-- [Device Guides: MAC Address and Buffering Fixes | iptvplayplus](https://iptvplayplus.com/guides): Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.
-- [Fix Buffering on Android TV Box: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/android-tv-box): Live TV buffering fixes for Android TV Box: the device settings to change, then a free 1-minute diagnostic.
-- [Fix Buffering on Apple TV: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/apple-tv): Live TV buffering fixes for Apple TV: the device settings to change, then a free 1-minute diagnostic.
-- [Fix Buffering on Fire TV Stick: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/fire-tv-stick): Live TV buffering fixes for Fire TV Stick: the device settings to change, then a free 1-minute diagnostic.
-- [Fix Buffering on LG TV: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/lg-tv): Live TV buffering fixes for LG TV: the device settings to change, then a free 1-minute diagnostic.
-- [Fix Buffering on Roku: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/roku): Live TV buffering fixes for Roku: the device settings to change, then a free 1-minute diagnostic.
-- [Fix Buffering on Samsung TV: Step-by-Step Guide | iptvplayplus](https://iptvplayplus.com/guides/buffering/samsung-tv): Live TV buffering fixes for Samsung TV: the device settings to change, then a free 1-minute diagnostic.
-- [How to Find the MAC Address on Android TV / Google TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/android-tv): Where to find the MAC address on Android TV / Google TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Apple TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/apple-tv): Where to find the MAC address on Apple TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Fire TV Stick | iptvplayplus](https://iptvplayplus.com/guides/mac-address/fire-tv-stick): Where to find the MAC address on Fire TV Stick, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Hisense TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/hisense-tv): Where to find the MAC address on Hisense TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on LG TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/lg-tv): Where to find the MAC address on LG TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on MAG Box | iptvplayplus](https://iptvplayplus.com/guides/mac-address/mag-box): Where to find the MAC address on MAG Box, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on PS5 | iptvplayplus](https://iptvplayplus.com/guides/mac-address/ps5): Where to find the MAC address on PS5, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Roku | iptvplayplus](https://iptvplayplus.com/guides/mac-address/roku): Where to find the MAC address on Roku, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Samsung TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/samsung-tv): Where to find the MAC address on Samsung TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on TCL TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/tcl-tv): Where to find the MAC address on TCL TV, with the exact menu path and a free checker to format it for your player app.
-- [How to Find the MAC Address on Xbox | iptvplayplus](https://iptvplayplus.com/guides/mac-address/xbox): Where to find the MAC address on Xbox, with the exact menu path and a free checker to format it for your player app.
+- [Device Guides: MAC Address and Buffering Fixes](https://iptvplayplus.com/guides): Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.
+- [Android TV Box Keeps Buffering? Fix It Step by Step](https://iptvplayplus.com/guides/buffering/android-tv-box): Live TV buffering fixes for Android TV Box: the device settings to change, then a free 1-minute diagnostic.
+- [Apple TV Keeps Buffering? Fix It Step by Step | iptvplayplus](https://iptvplayplus.com/guides/buffering/apple-tv): Live TV buffering fixes for Apple TV: the device settings to change, then a free 1-minute diagnostic.
+- [Fire TV Stick Keeps Buffering? Fix It Step by Step](https://iptvplayplus.com/guides/buffering/fire-tv-stick): Live TV buffering fixes for Fire TV Stick: the device settings to change, then a free 1-minute diagnostic.
+- [LG TV Keeps Buffering? Fix It Step by Step | iptvplayplus](https://iptvplayplus.com/guides/buffering/lg-tv): Live TV buffering fixes for LG TV: the device settings to change, then a free 1-minute diagnostic.
+- [Roku Keeps Buffering? Fix It Step by Step | iptvplayplus](https://iptvplayplus.com/guides/buffering/roku): Live TV buffering fixes for Roku: the device settings to change, then a free 1-minute diagnostic.
+- [Samsung TV Keeps Buffering? Fix It Step by Step](https://iptvplayplus.com/guides/buffering/samsung-tv): Live TV buffering fixes for Samsung TV: the device settings to change, then a free 1-minute diagnostic.
+- [How to Find the MAC Address on Android TV / Google TV](https://iptvplayplus.com/guides/mac-address/android-tv): Find the MAC address on Android TV / Google TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Apple TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/apple-tv): Find the MAC address on Apple TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Fire TV Stick | iptvplayplus](https://iptvplayplus.com/guides/mac-address/fire-tv-stick): Find the MAC address on Fire TV Stick in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Hisense TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/hisense-tv): Find the MAC address on Hisense TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on LG TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/lg-tv): Find the MAC address on LG TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on MAG Box | iptvplayplus](https://iptvplayplus.com/guides/mac-address/mag-box): Find the MAC address on MAG Box in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on PS5 | iptvplayplus](https://iptvplayplus.com/guides/mac-address/ps5): Find the MAC address on PS5 in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Roku | iptvplayplus](https://iptvplayplus.com/guides/mac-address/roku): Find the MAC address on Roku in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Samsung TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/samsung-tv): Find the MAC address on Samsung TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on TCL TV | iptvplayplus](https://iptvplayplus.com/guides/mac-address/tcl-tv): Find the MAC address on TCL TV in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+- [How to Find the MAC Address on Xbox | iptvplayplus](https://iptvplayplus.com/guides/mac-address/xbox): Find the MAC address on Xbox in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
 
 ## Site
 

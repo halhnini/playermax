@@ -9,6 +9,10 @@ const NAMES = { en: "English", fr: "Français", ar: "العربية", es: "Espa�
 const LOCALE = { fr: "fr-FR", ar: "ar-MA", es: "es-ES", de: "de-DE" };
 const DOMAIN = readFileSync("build-tools.mjs", "utf8").match(/const DOMAIN = "([^"]+)"/)[1];
 const PUB = "public";
+const OG_LOCALE = { en: "en_US", fr: "fr_FR", ar: "ar_MA", es: "es_ES", de: "de_DE" };
+const UPDATED = { en: "Updated", fr: "Mis à jour le", ar: "آخر تحديث:", es: "Actualizado el", de: "Aktualisiert am" };
+// shortcut: every page gets the build date as dateModified/lastmod; switch to per-file git dates if pages start changing at different times
+const TODAY = new Date().toISOString().slice(0, 10);
 
 // ---- load and check translations
 const rows = ["strings.txt", "strings-pseo.txt", "strings-tools2.txt", "strings-tools3.txt"].map(f => readFileSync(`i18n/${f}`, "utf8")).join("\n\n").replace(/\r/g, "").split(/\n\s*\n/)
@@ -41,15 +45,26 @@ const langUrl = (l, p) => l === "en" ? p : `/${l}${p === "/" ? "" : p}`;   // Cl
 const strip = s => s.replace(/<!--i18n-->[\s\S]*?<!--\/i18n-->\n?/g, "");
 function inject(html, lang, rel) {
   const p = urlPath(rel), indexable = !rel.endsWith("404.html");
+  // titles over 60 characters lose the brand suffix so Google shows the useful part
+  const title = html.match(/<title>(.*?)<\/title>/)[1], shortTitle = title.length > 60 ? title.replace(/ \| iptvplayplus$/, "") : title;
+  html = html.replace(`<title>${title}</title>`, `<title>${shortTitle}</title>`);
+  const desc = (html.match(/name="description" content="(.*?)"/) || [])[1] || "", url = DOMAIN + langUrl(lang, p);
+  const og = (html.includes('property="og:title"') ? "" : `\n<meta property="og:title" content="${shortTitle.replace(/ \| iptvplayplus$/, "")}">\n<meta property="og:description" content="${desc}">\n<meta property="og:type" content="website">`)
+    + `\n<meta property="og:url" content="${url}">\n<meta property="og:site_name" content="iptvplayplus">\n<meta property="og:locale" content="${OG_LOCALE[lang]}">\n<meta name="twitter:card" content="summary">`;
+  const webPage = { "@context": "https://schema.org", "@type": "WebPage", name: shortTitle, url, inLanguage: lang, dateModified: TODAY,
+    isPartOf: { "@type": "WebSite", name: "iptvplayplus", url: DOMAIN + "/" } };
+  const meta = indexable ? `${og}\n<script type="application/ld+json">${JSON.stringify(webPage)}</script>` : "";
+  const updated = indexable ? `<!--i18n--><p class="updated">${UPDATED[lang]} <time datetime="${TODAY}">${new Intl.DateTimeFormat(lang === "en" ? "en-US" : LOCALE[lang], { dateStyle: "long", timeZone: "UTC" }).format(new Date(TODAY))}</time></p><!--/i18n-->` : "";
   const alt = indexable ? ["en", ...LANGS].map(l => `<link rel="alternate" hreflang="${l}" href="${DOMAIN}${langUrl(l, p)}">`).join("\n")
     + `\n<link rel="alternate" hreflang="x-default" href="${DOMAIN}${p}">`
     + (html.includes('rel="canonical"') ? "" : `\n<link rel="canonical" href="${DOMAIN}${langUrl(lang, p)}">`) : "";
   const arabic = lang === "ar" ? `\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
 <style>body,h1,h2,h3,.logo,.big,.btn,input,select,textarea{font-family:"Cairo",system-ui,sans-serif!important}</style>` : "";
-  const head = `<!--i18n-->\n${alt}${arabic}\n<style>.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
+  const head = `<!--i18n-->\n${alt}${meta}${arabic}\n<style>.updated{font-size:.86rem;opacity:.7;margin-block:24px}.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
   const sw = `<!--i18n--><nav class="langs" aria-label="Language">${["en", ...LANGS].map(l =>
     `<a href="${langUrl(l, p)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ""}>${NAMES[l]}</a>`).join("")}</nav><!--/i18n-->`;
-  return html.replace("<!--offers-->", `<!--offers--><!--i18n-->${offersHtml(lang)}<!--/i18n-->`).replace("</head>", head + "</head>").replace("</footer>", sw + "</footer>");
+  return html.replace("<!--offers-->", `<!--offers--><!--i18n-->${offersHtml(lang)}<!--/i18n-->`).replace("</head>", head + "</head>").replace("</footer>", sw + "</footer>")
+    .replace(html.includes("</div></main>") ? "</div></main>" : "</main>", m => updated + m);
 }
 
 function translate(src, lang, i) {
@@ -85,7 +100,7 @@ for (const rel of files) {
 const enUrls = files.filter(f => f.endsWith(".html") && !f.endsWith("404.html")).map(urlPath);
 writeFileSync(join(PUB, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${enUrls.flatMap(p => ["en", ...LANGS].map(l => `  <url><loc>${DOMAIN}${langUrl(l, p)}</loc></url>`)).join("\n")}
+${enUrls.flatMap(p => ["en", ...LANGS].map(l => `  <url><loc>${DOMAIN}${langUrl(l, p)}</loc><lastmod>${TODAY}</lastmod></url>`)).join("\n")}
 </urlset>
 `);
 
@@ -102,7 +117,7 @@ if (unused.length) console.log("Strings never found (check spelling against the 
 
 > Free streaming tools and device guides: internet speed calculator, IPTV buffering diagnostic, M3U playlist checker, MAC address formatter, football match time converter and streaming device picker. In English, French, Arabic, Spanish and German (/fr, /ar, /es, /de).
 
-Support: WhatsApp +1 701 885 0996.
+Support: WhatsApp +212 714 910 780.
 
 ## Free tools
 

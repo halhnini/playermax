@@ -163,7 +163,9 @@ ${p.faq.map(([q, a]) => `<div><h2>${q}</h2><p>${a}</p></div>`).join("\n")}
 // hub; old /tools#hash links are sent to the matching page
 const hero = src.match(/<section class="hero">[\s\S]*?<\/section>/)[0];
 const redirect = `<script>{const m=${JSON.stringify(Object.fromEntries(IDS.map(id => [id, PAGES[id].slug])))}[location.hash.slice(1)];if(m)location.replace("/tools/"+m);}</script>`;
-writeFileSync("public/tools.html", head("Free Streaming Tools", "Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.", "/tools", [])
+const hubLd = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Free Streaming Tools", url: DOMAIN + "/tools",
+  mainEntity: { "@type": "ItemList", itemListElement: IDS.map((id, i) => ({ "@type": "ListItem", position: i + 1, name: PAGES[id].title, url: `${DOMAIN}/tools/${PAGES[id].slug}` })) } }];
+writeFileSync("public/tools.html", head("Free Streaming Tools", "Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.", "/tools", hubLd)
   .replace("</head>", redirect + "\n</head>") + `
 ${hero}
 <nav class="grid" aria-label="Tools">${IDS.map(id => cardLink(id)).join("")}</nav>
@@ -184,7 +186,7 @@ console.log("built", IDS.length, "tool pages + hub + sitemap");
   const faq = eval(s.match(/faq: (\[[\s\S]*?\n  \])/)[1]);
   const ld = [
     { "@context": "https://schema.org", "@type": "Organization", name: "iptvplayplus", legalName: "iptvplayermax", url: DOMAIN + "/",
-      contactPoint: { "@type": "ContactPoint", telephone: "+1-701-885-0996", contactType: "customer support", availableLanguage: ["English", "French", "Arabic", "Spanish", "German"] } },
+      contactPoint: { "@type": "ContactPoint", telephone: "+212-714-910-780", contactType: "customer support", availableLanguage: ["English", "French", "Arabic", "Spanish", "German"] } },
     { "@context": "https://schema.org", "@type": "WebSite", name: "iptvplayplus", url: DOMAIN + "/" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }
   ];

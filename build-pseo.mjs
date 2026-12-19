@@ -104,7 +104,7 @@ mkdirSync("public/guides/buffering", { recursive: true });
 const macBase = tpl("mac-address-formatter");
 for (const [slug, d] of Object.entries(MAC)) {
   const title = `How to Find the MAC Address on ${d.name}`, path = `/guides/mac-address/${slug}`;
-  const desc = `Where to find the MAC address on ${d.name}, with the exact menu path and a free checker to format it for your player app.`;
+  const desc = `Find the MAC address on ${d.name} in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.`;
   const faq = [[`Where is the MAC address on ${d.name}?`, `${d.path}. ${d.alt}`],
     ["Is the MAC address the same as the IP address?", "No. The MAC is tied to the network chip and does not change. The IP address comes from your router and can change."]];
   writeFileSync(`public/guides/mac-address/${slug}.html`, page(macBase, title, desc, path, [faqLd(faq), crumbsLd(title, path)], tool => `${crumbs(d.name)}
@@ -133,7 +133,7 @@ ${links("mac-address", MAC, slug)}
 const bufBase = tpl("iptv-buffering-fix");
 const STILL = "Then the source is probably overloaded at that moment. Try another stream or a lower quality. If everything buffers at once, call your internet provider.";
 for (const [slug, d] of Object.entries(BUF)) {
-  const title = `Fix Buffering on ${d.name}: Step-by-Step Guide`, path = `/guides/buffering/${slug}`;
+  const title = `${d.name} Keeps Buffering? Fix It Step by Step`, path = `/guides/buffering/${slug}`;
   const desc = `Live TV buffering fixes for ${d.name}: the device settings to change, then a free 1-minute diagnostic.`;
   const faq = [[`Still buffering after these fixes on ${d.name}?`, STILL]];
   writeFileSync(`public/guides/buffering/${slug}.html`, page(bufBase, title, desc, path, [faqLd(faq), crumbsLd(title, path)], tool => `${crumbs(d.name)}
@@ -160,7 +160,11 @@ ${links("buffering", BUF, slug)}
 // hub
 const hubT = "Device Guides: MAC Address and Buffering Fixes";
 const hubD = "Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.";
-writeFileSync("public/guides.html", page(macBase, hubT, hubD, "/guides", [], () => `<article class="guide">
+const guideList = [...Object.entries(MAC).map(([s, d]) => [`How to Find the MAC Address on ${d.name}`, `/guides/mac-address/${s}`]),
+  ...Object.entries(BUF).map(([s, d]) => [`${d.name} Keeps Buffering? Fix It Step by Step`, `/guides/buffering/${s}`])];
+const hubLd = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: hubT, url: DOMAIN + "/guides",
+  mainEntity: { "@type": "ItemList", itemListElement: guideList.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, url: DOMAIN + p })) } }];
+writeFileSync("public/guides.html", page(macBase, hubT, hubD, "/guides", hubLd, () => `<article class="guide">
 <h1>${hubT}</h1>
 <p>Short, device-by-device guides for two common problems: finding the MAC address an IPTV app asks for, and stopping a stream that keeps buffering. Each guide gives the exact menu path, then what to check if it does not work.</p>
 <h2>Find the MAC address</h2>

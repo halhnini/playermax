@@ -40,19 +40,19 @@ How to Find the MAC Address on
 Trouver l’adresse MAC sur
 كيفية العثور على عنوان MAC على
 Cómo encontrar la dirección MAC en
-So findest du die MAC-Adresse auf
+MAC-Adresse finden auf
 
-Where to find the MAC address on
-Où trouver l’adresse MAC sur
-أين تجد عنوان MAC على
-Dónde encontrar la dirección MAC en
-Wo du die MAC-Adresse findest auf
+Find the MAC address on
+Trouvez l’adresse MAC sur
+اعثر على عنوان MAC على
+Encuentra la dirección MAC en
+Finde die MAC-Adresse auf
 
-, with the exact menu path and a free checker to format it for your player app.
-, avec le chemin exact dans les menus et un vérificateur gratuit pour la formater pour votre application.
-، مع المسار الدقيق في القوائم وأداة مجانية لتنسيقه لتطبيق المشغل.
-, con la ruta exacta del menú y un verificador gratuito para darle formato en tu app.
-, mit dem genauen Menüpfad und einem kostenlosen Prüfer, der sie für deine Player-App formatiert.
+ in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
+ en 30 secondes : le chemin exact dans les menus pour chaque modèle, et un vérificateur gratuit qui la formate pour votre application.
+ في 30 ثانية: المسار الدقيق في القوائم لكل طراز، وأداة مجانية تنسّقه لتطبيق المشغل.
+ en 30 segundos: la ruta exacta del menú para cada modelo y un verificador gratuito que le da formato para tu app.
+ in 30 Sekunden: der genaue Menüpfad für jedes Modell und ein kostenloser Prüfer, der sie für deine Player-App formatiert.
 
 Where is the MAC address on
 Où se trouve l’adresse MAC sur
@@ -108,17 +108,11 @@ Ouvrir le formateur d’adresse MAC complet
 Abrir el formateador de MAC completo
 Zum vollständigen MAC-Adressen-Formatierer
 
-Fix Buffering on
-Corriger le buffering sur
-إصلاح التقطيع على
-Solucionar el buffering en
-Ruckeln beheben auf
-
-: Step-by-Step Guide
- : guide pas à pas
-: دليل خطوة بخطوة
-: guía paso a paso
-: Schritt-für-Schritt-Anleitung
+ Keeps Buffering? Fix It Step by Step
+ qui rame ? Les solutions pas à pas
+ يتقطع؟ الحل خطوة بخطوة
+ con buffering: solución paso a paso
+ ruckelt? So behebst du es Schritt für Schritt
 
 Live TV buffering fixes for
 Solutions au buffering de la TV en direct sur
