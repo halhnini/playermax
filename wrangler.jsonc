@@ -8,10 +8,10 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
   },
-  // Route (not custom_domain) because the zone already has a proxied DNS record for the apex.
-  // www has no DNS record, so custom_domain lets Cloudflare create it and its certificate; pages keep their apex canonical.
+  // Custom domains: Cloudflare creates the DNS records and certificates. A plain route has no DNS record,
+  // and deploying one in place of a custom domain deletes the apex record (site went down 2026-12-19).
   "routes": [
-    { "pattern": "iptvplayplus.com/*", "zone_name": "iptvplayplus.com" },
+    { "pattern": "iptvplayplus.com", "custom_domain": true },
     { "pattern": "www.iptvplayplus.com", "custom_domain": true }
   ]
 }
