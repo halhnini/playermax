@@ -496,7 +496,6 @@ Avec moins de 2 Go de RAM, une box peut saccader en 4K quoi que vous fassiez. Pa
 Con menos de 2 GB de RAM, un box puede dar tirones en 4K hagas lo que hagas. Cambia a Full HD en ese box.
 Mit weniger als 2 GB RAM kann eine Box bei 4K ruckeln, egal was du tust. Stell sie auf Full HD um.
 
-
 Short, device-by-device guides for two common problems: finding the MAC address an IPTV app asks for, and stopping a stream that keeps buffering. Each guide gives the exact menu path, then what to check if it does not work.
 Des guides courts, appareil par appareil, pour deux problèmes fréquents : trouver l’adresse MAC qu’une application IPTV demande, et arrêter un flux qui coupe sans cesse. Chaque guide donne le chemin exact dans les menus, puis quoi vérifier si cela ne marche pas.
 أدلة قصيرة لكل جهاز على حدة لمشكلتين شائعتين: العثور على عنوان MAC الذي يطلبه تطبيق IPTV، وإيقاف البث الذي يتقطع باستمرار. يعطيك كل دليل المسار الدقيق في القوائم، ثم ما يجب التحقق منه إذا لم ينجح ذلك.

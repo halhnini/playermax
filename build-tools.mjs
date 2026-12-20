@@ -185,11 +185,14 @@ console.log("built", IDS.length, "tool pages + hub + sitemap");
   const f = "public/index.html"; let s = readFileSync(f, "utf8");
   const faq = eval(s.match(/faq: (\[[\s\S]*?\n  \])/)[1]);
   const ld = [
-    { "@context": "https://schema.org", "@type": "Organization", name: "iptvplayplus", legalName: "iptvplayermax", url: DOMAIN + "/",
+    { "@context": "https://schema.org", "@type": "Organization", name: "iptvplayplus", url: DOMAIN + "/",
       contactPoint: { "@type": "ContactPoint", telephone: "+212-714-910-780", contactType: "customer support", availableLanguage: ["English", "French", "Arabic", "Spanish", "German"] } },
     { "@context": "https://schema.org", "@type": "WebSite", name: "iptvplayplus", url: DOMAIN + "/" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }
   ];
+  // homepage grid lists every tool, using the hub's card text (already translated)
+  s = s.replace(/<nav class="tgrid" aria-label="Free tools">[\s\S]*?<\/nav>/, `<nav class="tgrid" aria-label="Free tools">${IDS.map(id =>
+    `<a class="tcard" href="/tools/${PAGES[id].slug}">${cards[id].replace(/<(\/?)h2>/g, "<$1h3>")}</a>`).join("")}</nav>`);
   s = s.replace(/<!--ld-->[\s\S]*?<!--\/ld-->\n/, "")
     .replace("</head>", `<!--ld-->\n${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n")}\n<!--/ld-->\n</head>`);
   writeFileSync(f, s);

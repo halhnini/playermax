@@ -190,6 +190,13 @@ writeFileSync("public/tools/tools.css", readFileSync("public/tools/tools.css", "
 .links{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0 0 12px}
 .hub-guides{margin-block:24px 40px}`);
 
+// homepage: the same two device lists as the guides hub
+{
+  const f = "public/index.html";
+  writeFileSync(f, readFileSync(f, "utf8").replace(/<!--guides-->[\s\S]*?<!--\/guides-->/,
+    `<!--guides--><div class="home-guides"><div><h3>Find the MAC address</h3>${links("mac-address", MAC)}</div><div><h3>Fix buffering</h3>${links("buffering", BUF)}</div></div><!--/guides-->`));
+}
+
 const n = Object.keys(MAC).length + Object.keys(BUF).length;
 console.assert(n === 17, "guide count");
 console.log(`built ${n} guides + hub`);
