@@ -1,6 +1,7 @@
 // Programmatic SEO: one guide per device, built on top of the tool pages.
 // Run after build-tools.mjs, before build-i18n.mjs. Every English sentence here must also be in i18n/strings.txt.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { RICH } from "./guides-rich.mjs";
 
 const DOMAIN = readFileSync("build-tools.mjs", "utf8").match(/const DOMAIN = "([^"]+)"/)[1];
 
@@ -33,9 +34,7 @@ const MAC = {
   "tcl-tv": { name: "TCL TV", path: "Google TV models: Settings › System › About › Status",
     alt: "Roku TV models: Settings › Network › About. Android TV models: Settings › Device Preferences › About › Status.",
     note: "TCL sells TVs with three different systems. The logo on the start screen tells you which menu to follow." },
-  "hisense-tv": { name: "Hisense TV", path: "VIDAA models: Settings › Support › System Info",
-    alt: "Google TV models: Settings › System › About › Status. Roku TV models: Settings › Network › About.",
-    note: "Hisense uses VIDAA, Google TV or Roku depending on the model. The start screen shows which one you have." },
+  "hisense-tv": { name: "Hisense TV" },   // article in guides-rich.mjs
   "mag-box": { name: "MAG Box", path: "The sticker under the box, next to the serial number",
     alt: "On screen, open Settings and look for System info or Device info.",
     note: "MAG addresses usually start with 00:1A:79. That is the address your portal is linked to." }
@@ -62,11 +61,7 @@ const BUF = {
     "<b>Clear the app cache.</b> On 2020 and newer models: Settings › Support › Device Care › Manage Storage, select the app, then Clear cache.",
     "<b>Try the cable.</b> Many Samsung TVs have a 100 Mbps Ethernet port. That is enough for 4K and steadier than Wi-Fi."],
     note: "On a TV older than 6 or 7 years, the app itself can be too heavy. A cheap streaming stick often solves it." },
-  "lg-tv": { name: "LG TV", fixes: [
-    "<b>Turn off Quick Start+.</b> Settings › All Settings › General › Devices › TV Management › Quick Start+. With it on, the TV never fully restarts.",
-    "<b>Restart for real.</b> With Quick Start+ off, switch the TV off, wait 30 seconds and switch it back on.",
-    "<b>Use the cable.</b> Plug Ethernet into the LAN port. The TV then stops using Wi-Fi on its own."],
-    note: "webOS has no Clear cache button. If one app buffers and the others do not, delete it and reinstall it from the LG Content Store." },
+  "lg-tv": { name: "LG TV" },   // article in guides-rich.mjs
   "android-tv-box": { name: "Android TV Box", fixes: [
     "<b>Clear the app cache.</b> Settings › Apps › your player › Clear cache. Do not press Clear data, it removes your playlist.",
     "<b>Watch the heat.</b> Cheap boxes slow down when they get hot. Keep yours out of closed cabinets and off the top of the router.",
@@ -98,12 +93,33 @@ const links = (dir, set, cur) => `<ul class="links">${Object.entries(set).filter
   .map(([s, d]) => `<li><a href="/guides/${dir}/${s}">${d.name}</a></li>`).join("")}</ul>`;
 const crumbs = name => `<nav class="page-top crumbs" aria-label="Breadcrumb"><a href="/guides">Device guides</a> › ${name}</nav>`;
 
+// Full article instead of the short template: links to the tool instead of embedding it, keeps the call to action.
+function richPage(base, title, dir, set, slug) {
+  const r = RICH[`${dir}/${slug}`], path = `/guides/${dir}/${slug}`;
+  writeFileSync(`public${path}.html`, page(base, title, r.desc, path, [faqLd(r.faq), crumbsLd(title, path)], () => `${crumbs(set[slug].name)}
+<article class="guide">
+<h1>${title}</h1>
+${r.html}
+<h2>Where these steps come from</h2>
+<ul>
+${r.sources.map(([t, u]) => `<li><a href="${u}" rel="noopener">${t}</a></li>`).join("\n")}
+</ul>
+</article>
+<!--offers-->
+<section class="about" aria-label="Questions">
+${r.faq.map(([q, a]) => `<div><h3>${q}</h3><p>${a}</p></div>`).join("\n")}
+</section>
+<section class="more" aria-labelledby="rel-h"><h2 id="rel-h">Same guide for other devices</h2>
+${links(dir, set, slug)}</section>`).replace('<script src="/tools/tools.js"></script>\n', ""));
+}
+
 mkdirSync("public/guides/mac-address", { recursive: true });
 mkdirSync("public/guides/buffering", { recursive: true });
 
 const macBase = tpl("mac-address-formatter");
 for (const [slug, d] of Object.entries(MAC)) {
   const title = `How to Find the MAC Address on ${d.name}`, path = `/guides/mac-address/${slug}`;
+  if (RICH[`mac-address/${slug}`]) { richPage(macBase, title, "mac-address", MAC, slug); continue; }
   const desc = `Find the MAC address on ${d.name} in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.`;
   const faq = [[`Where is the MAC address on ${d.name}?`, `${d.path}. ${d.alt}`],
     ["Is the MAC address the same as the IP address?", "No. The MAC is tied to the network chip and does not change. The IP address comes from your router and can change."]];
@@ -134,6 +150,7 @@ const bufBase = tpl("iptv-buffering-fix");
 const STILL = "Then the source is probably overloaded at that moment. Try another stream or a lower quality. If everything buffers at once, call your internet provider.";
 for (const [slug, d] of Object.entries(BUF)) {
   const title = `${d.name} Keeps Buffering? Fix It Step by Step`, path = `/guides/buffering/${slug}`;
+  if (RICH[`buffering/${slug}`]) { richPage(bufBase, title, "buffering", BUF, slug); continue; }
   const desc = `Live TV buffering fixes for ${d.name}: the device settings to change, then a free 1-minute diagnostic.`;
   const faq = [[`Still buffering after these fixes on ${d.name}?`, STILL]];
   writeFileSync(`public/guides/buffering/${slug}.html`, page(bufBase, title, desc, path, [faqLd(faq), crumbsLd(title, path)], tool => `${crumbs(d.name)}
@@ -185,7 +202,7 @@ writeFileSync("public/tools.html", readFileSync("public/tools.html", "utf8").rep
 
 writeFileSync("public/tools/tools.css", readFileSync("public/tools/tools.css", "utf8") + `
 .guide{max-width:760px;display:grid;gap:12px;margin-block:8px 32px}
-.guide h2{font-size:1.15rem;margin-top:8px} .guide ol{padding-inline-start:22px;display:grid;gap:8px}
+.guide h2{font-size:1.15rem;margin-top:8px} .guide ol,.guide ul:not(.links){padding-inline-start:22px;display:grid;gap:8px} .guide th,.guide td{text-align:start} .offers+style+.about{margin-top:32px}
 .path{font-weight:600;padding:12px 14px;border:1px solid var(--line);border-radius:10px}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0 0 12px}
 .hub-guides{margin-block:24px 40px}`);

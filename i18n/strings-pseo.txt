@@ -314,24 +314,6 @@ TCL vend des téléviseurs avec trois systèmes différents. Le logo au démarra
 TCL vende televisores con tres sistemas distintos. El logotipo de la pantalla de inicio te dice qué menú seguir.
 TCL verkauft Fernseher mit drei verschiedenen Systemen. Das Logo beim Start zeigt dir, welchem Menü du folgen musst.
 
-VIDAA models: Settings › Support › System Info
-Modèles VIDAA : Paramètres › Assistance › Infos système
-طرازات VIDAA: الإعدادات › الدعم › معلومات النظام
-Modelos VIDAA: Ajustes › Soporte › Información del sistema
-VIDAA-Modelle: Einstellungen › Support › Systeminfo
-
-Google TV models: Settings › System › About › Status. Roku TV models: Settings › Network › About.
-Modèles Google TV : Paramètres › Système › À propos › État. Modèles Roku TV : Paramètres › Réseau › À propos.
-طرازات Google TV: الإعدادات › النظام › حول › الحالة. طرازات Roku TV: الإعدادات › الشبكة › حول.
-Modelos Google TV: Ajustes › Sistema › Información › Estado. Modelos Roku TV: Configuración › Red › Acerca de.
-Google-TV-Modelle: Einstellungen › System › Info › Status. Roku-TV-Modelle: Einstellungen › Netzwerk › Info.
-
-Hisense uses VIDAA, Google TV or Roku depending on the model. The start screen shows which one you have.
-Hisense utilise VIDAA, Google TV ou Roku selon le modèle. L’écran de démarrage montre lequel vous avez.
-تستخدم Hisense نظام VIDAA أو Google TV أو Roku حسب الطراز. شاشة البدء تُظهر أيها لديك.
-Hisense usa VIDAA, Google TV o Roku según el modelo. La pantalla de inicio muestra cuál tienes.
-Hisense nutzt je nach Modell VIDAA, Google TV oder Roku. Der Startbildschirm zeigt, welches du hast.
-
 The sticker under the box, next to the serial number
 L’étiquette sous le boîtier, à côté du numéro de série
 الملصق أسفل الجهاز، بجانب الرقم التسلسلي
@@ -448,30 +430,6 @@ Sur un téléviseur de plus de 6 ou 7 ans, l’application elle-même peut être
 En un televisor de más de 6 o 7 años, la propia app puede ser demasiado pesada. Un stick de streaming barato suele solucionarlo.
 Bei einem Fernseher, der älter als 6 oder 7 Jahre ist, kann die App selbst zu schwer sein. Ein günstiger Streaming-Stick löst das oft.
 
-<b>Turn off Quick Start+.</b> Settings › All Settings › General › Devices › TV Management › Quick Start+. With it on, the TV never fully restarts.
-<b>Désactivez Quick Start+.</b> Paramètres › Tous les paramètres › Général › Appareils › Gestion du téléviseur › Quick Start+. Tant qu’il est actif, le téléviseur ne redémarre jamais complètement.
-<b>أوقف Quick Start+.</b> الإعدادات › كل الإعدادات › عام › الأجهزة › إدارة التلفاز › Quick Start+. ما دام مفعلًا فلن يُعاد تشغيل التلفاز بالكامل أبدًا.
-<b>Desactiva Quick Start+.</b> Ajustes › Todos los ajustes › General › Dispositivos › Gestión del televisor › Quick Start+. Mientras esté activo, el televisor nunca se reinicia del todo.
-<b>Quick Start+ ausschalten.</b> Einstellungen › Alle Einstellungen › Allgemein › Geräte › TV-Verwaltung › Quick Start+. Solange es an ist, startet der Fernseher nie ganz neu.
-
-<b>Restart for real.</b> With Quick Start+ off, switch the TV off, wait 30 seconds and switch it back on.
-<b>Redémarrez pour de bon.</b> Quick Start+ désactivé, éteignez le téléviseur, attendez 30 secondes et rallumez-le.
-<b>أعد التشغيل فعليًا.</b> بعد إيقاف Quick Start+، أطفئ التلفاز وانتظر 30 ثانية ثم شغّله من جديد.
-<b>Reinicia de verdad.</b> Con Quick Start+ desactivado, apaga el televisor, espera 30 segundos y vuelve a encenderlo.
-<b>Wirklich neu starten.</b> Mit ausgeschaltetem Quick Start+ den Fernseher ausschalten, 30 Sekunden warten und wieder einschalten.
-
-<b>Use the cable.</b> Plug Ethernet into the LAN port. The TV then stops using Wi-Fi on its own.
-<b>Utilisez le câble.</b> Branchez l’Ethernet sur le port LAN. Le téléviseur arrête alors d’utiliser le Wi-Fi tout seul.
-<b>استخدم الكابل.</b> وصّل Ethernet بمنفذ LAN. عندها يتوقف التلفاز عن استخدام الواي فاي تلقائيًا.
-<b>Usa el cable.</b> Conecta el Ethernet al puerto LAN. El televisor deja de usar el wifi por sí solo.
-<b>Das Kabel nutzen.</b> Steck das Ethernet-Kabel in den LAN-Anschluss. Der Fernseher nutzt dann von selbst kein WLAN mehr.
-
-webOS has no Clear cache button. If one app buffers and the others do not, delete it and reinstall it from the LG Content Store.
-webOS n’a pas de bouton Vider le cache. Si une seule application coupe, supprimez-la et réinstallez-la depuis le LG Content Store.
-لا يوجد في webOS زر لمسح ذاكرة التخزين المؤقت. إذا كان تطبيق واحد فقط يتقطع، فاحذفه وأعد تثبيته من LG Content Store.
-webOS no tiene botón para borrar la caché. Si solo una app se corta, elimínala y reinstálala desde LG Content Store.
-webOS hat keine Schaltfläche zum Cache leeren. Wenn nur eine App ruckelt, lösche sie und installiere sie neu aus dem LG Content Store.
-
 <b>Clear the app cache.</b> Settings › Apps › your player › Clear cache. Do not press Clear data, it removes your playlist.
 <b>Videz le cache de l’application.</b> Paramètres › Applications › votre lecteur › Vider le cache. N’appuyez pas sur Effacer les données, cela supprime votre playlist.
 <b>امسح ذاكرة التخزين المؤقت للتطبيق.</b> الإعدادات › التطبيقات › المشغل › مسح ذاكرة التخزين المؤقت. لا تضغط مسح البيانات، فهو يحذف قائمة التشغيل.
@@ -513,3 +471,469 @@ Les coupures viennent le plus souvent d’un Wi-Fi lent ou instable, des heures 
 يأتي التقطيع غالبًا من شبكة Wi-Fi بطيئة أو غير مستقرة، أو من ساعات الذروة، أو من جهاز ضعيف. يسرد كل دليل الإعدادات التي يجب تغييرها على هذا الجهاز، بدءًا بالإعداد الذي يحل أكبر عدد من الحالات.
 Los cortes suelen venir de un Wi-Fi lento o inestable, de las horas punta o de un dispositivo demasiado débil. Cada guía enumera los ajustes que cambiar en ese dispositivo, empezando por el que resuelve más casos.
 Ruckeln kommt meist von langsamem oder instabilem WLAN, von Stoßzeiten oder von einem zu schwachen Gerät. Jede Anleitung listet die Einstellungen, die du an diesem Gerät ändern solltest, angefangen mit der, die die meisten Fälle löst.
+
+== Full guide: LG TV buffering
+
+LG TV keeps buffering? Find the cause in two tests, then follow the right Quick Start+, Wi-Fi and app menus for your webOS version.
+Votre TV LG rame ? Trouvez la cause en deux tests, puis suivez les bons menus Quick Start+, Wi-Fi et applications selon votre version de webOS.
+تلفاز LG يتقطع؟ اعرف السبب باختبارين، ثم اتبع قوائم Quick Start+ والواي فاي والتطبيقات المناسبة لإصدار webOS لديك.
+¿Tu TV LG se corta? Encuentra la causa con dos pruebas y sigue los menús de Quick Start+, wifi y apps de tu versión de webOS.
+LG-TV ruckelt? Finde die Ursache mit zwei Tests und folge den richtigen Menüs für Quick Start+, WLAN und Apps in deiner webOS-Version.
+
+When an LG TV buffers, the cause is usually the connection, a single app, or a TV that has not fully restarted for weeks. Two quick tests tell you which one it is.
+Quand un téléviseur LG rame, la cause est presque toujours la connexion, une seule application, ou un téléviseur qui n’a pas vraiment redémarré depuis des semaines. Deux tests rapides vous disent laquelle.
+عندما يتقطع البث على تلفاز LG، يكون السبب عادةً الاتصال، أو تطبيقًا واحدًا، أو تلفازًا لم يُعَد تشغيله بالكامل منذ أسابيع. اختباران سريعان يكشفان لك السبب.
+Cuando un televisor LG se corta, la causa suele ser la conexión, una sola app o un televisor que lleva semanas sin reiniciarse del todo. Dos pruebas rápidas te dicen cuál es.
+Wenn ein LG-Fernseher ruckelt, liegt es meist an der Verbindung, an einer einzelnen App oder daran, dass er seit Wochen nicht richtig neu gestartet wurde. Zwei kurze Tests zeigen dir, was es ist.
+
+Find the cause first
+Trouvez d’abord la cause
+اعرف السبب أولًا
+Encuentra primero la causa
+Finde zuerst die Ursache
+
+<b>Open a second streaming app.</b> If only one app buffers, skip to the app section below.
+<b>Ouvrez une deuxième application de streaming.</b> Si une seule application rame, passez directement à la partie sur les applications plus bas.
+<b>افتح تطبيق بث ثانيًا.</b> إذا كان تطبيق واحد فقط يتقطع، فانتقل إلى قسم التطبيقات أدناه.
+<b>Abre una segunda app de streaming.</b> Si solo se corta una, pasa a la sección de apps más abajo.
+<b>Öffne eine zweite Streaming-App.</b> Wenn nur eine App ruckelt, spring direkt zum Abschnitt über Apps weiter unten.
+
+<b>Connect the TV to your phone hotspot for two minutes.</b> If the picture becomes smooth, the TV is fine and the problem is your router or your internet line.
+<b>Connectez le téléviseur au partage de connexion de votre téléphone pendant deux minutes.</b> Si l’image devient fluide, le téléviseur va bien et le problème vient de votre box ou de votre ligne internet.
+<b>صِل التلفاز بنقطة اتصال هاتفك لمدة دقيقتين.</b> إذا أصبحت الصورة سلسة فالتلفاز سليم، والمشكلة في الراوتر أو في خط الإنترنت.
+<b>Conecta el televisor al punto de acceso de tu móvil durante dos minutos.</b> Si la imagen va fluida, el televisor está bien y el problema es tu router o tu línea de internet.
+<b>Verbinde den Fernseher zwei Minuten lang mit dem Hotspot deines Handys.</b> Läuft das Bild dann flüssig, ist der Fernseher in Ordnung und das Problem liegt am Router oder an der Internetleitung.
+
+Check your webOS version
+Vérifiez votre version de webOS
+تحقق من إصدار webOS
+Comprueba tu versión de webOS
+Prüfe deine webOS-Version
+
+Press the Settings button or the Mute button on the remote three times in a row. The TV shows its webOS version. LG moved its menus in 2021, 2023 and 2026, so many guides online send you to the wrong place.
+Appuyez trois fois de suite sur la touche Paramètres ou sur la touche Muet de la télécommande. Le téléviseur affiche sa version de webOS. LG a déplacé ses menus en 2021, 2023 et 2026, et beaucoup de guides en ligne vous envoient donc au mauvais endroit.
+اضغط زر الإعدادات أو زر كتم الصوت في جهاز التحكم ثلاث مرات متتالية، فيعرض التلفاز إصدار webOS. غيّرت LG أماكن القوائم في 2021 و2023 و2026، لذلك ترسلك أدلة كثيرة على الإنترنت إلى المكان الخطأ.
+Pulsa tres veces seguidas el botón Configuración o el botón Silencio del mando. El televisor muestra su versión de webOS. LG cambió los menús de sitio en 2021, 2023 y 2026, así que muchas guías de internet te mandan al lugar equivocado.
+Drücke dreimal hintereinander die Taste Einstellungen oder die Stummtaste auf der Fernbedienung. Der Fernseher zeigt dann seine webOS-Version. LG hat die Menüs 2021, 2023 und 2026 verschoben, deshalb führen dich viele Anleitungen im Netz an die falsche Stelle.
+
+Turn off Quick Start+, then unplug the TV
+Désactivez Quick Start+, puis débranchez le téléviseur
+أوقف Quick Start+ ثم افصل التلفاز عن الكهرباء
+Desactiva Quick Start+ y desenchufa el televisor
+Quick Start+ ausschalten, dann den Stecker ziehen
+
+Quick Start+ keeps the TV on standby instead of switching it off, so a small error can stay in memory. LG recommends turning it off when a streaming app freezes.
+Quick Start+ (Démarrage Rapide + sur les menus en français) laisse le téléviseur en veille au lieu de l’éteindre, et une petite erreur peut donc rester en mémoire. LG recommande de le désactiver quand une application de streaming se fige.
+تُبقي ميزة Quick Start+ التلفاز في وضع الاستعداد بدل إيقافه، فقد يبقى خطأ صغير في الذاكرة. توصي LG بإيقافها عندما يتجمد تطبيق البث.
+Quick Start+ (Inicio rápido+ en los menús en español) deja el televisor en espera en lugar de apagarlo, así que un pequeño error puede quedarse en memoria. LG recomienda desactivarlo cuando una app de streaming se congela.
+Quick Start+ hält den Fernseher im Standby, statt ihn auszuschalten, deshalb kann ein kleiner Fehler im Speicher bleiben. LG empfiehlt, es auszuschalten, wenn eine Streaming-App einfriert.
+
+Path to Quick Start+
+Chemin vers Quick Start+
+المسار إلى Quick Start+
+Ruta a Quick Start+
+Pfad zu Quick Start+
+
+2026 and later (webOS 26)
+2026 et après (webOS 26)
+2026 وما بعدها (webOS 26)
+2026 y posteriores (webOS 26)
+2026 und neuer (webOS 26)
+
+2023 to 2025 (webOS 23 to 25)
+2023 à 2025 (webOS 23 à 25)
+من 2023 إلى 2025 (webOS 23 إلى 25)
+2023 a 2025 (webOS 23 a 25)
+2023 bis 2025 (webOS 23 bis 25)
+
+2021 and 2022 (webOS 6 and 22)
+2021 et 2022 (webOS 6 et 22)
+2021 و2022 (webOS 6 و22)
+2021 y 2022 (webOS 6 y 22)
+2021 und 2022 (webOS 6 und 22)
+
+2019 and older
+2019 et avant
+2019 وما قبلها
+2019 y anteriores
+2019 und älter
+
+Settings › All Settings › System › Additional Settings › Quick Start+
+Paramètres › Tous les paramètres › Système › Paramètres supplémentaires › Démarrage Rapide +
+الإعدادات › كل الإعدادات › النظام › إعدادات إضافية › Quick Start+
+Configuración › Toda la configuración › Sistema › Configuración adicional › Inicio rápido+
+Einstellungen › Alle Einstellungen › System › Zusätzliche Einstellungen › Quick Start+
+
+Settings › All Settings › General › System › Additional Settings › Quick Start+
+Paramètres › Tous les paramètres › Général › Système › Paramètres supplémentaires › Démarrage Rapide +
+الإعدادات › كل الإعدادات › عام › النظام › إعدادات إضافية › Quick Start+
+Configuración › Toda la configuración › General › Sistema › Configuración adicional › Inicio rápido+
+Einstellungen › Alle Einstellungen › Allgemein › System › Zusätzliche Einstellungen › Quick Start+
+
+Settings › All Settings › General › Devices › TV Management › Quick Start+
+Paramètres › Tous les paramètres › Général › Appareils › Gestion du téléviseur › Démarrage Rapide +
+الإعدادات › كل الإعدادات › عام › الأجهزة › إدارة التلفاز › Quick Start+
+Configuración › Toda la configuración › General › Dispositivos › Gestión del televisor › Inicio rápido+
+Einstellungen › Alle Einstellungen › Allgemein › Geräte › TV-Verwaltung › Quick Start+
+
+Settings › All Settings › General › Additional Settings › Quick Start+
+Paramètres › Tous les paramètres › Général › Paramètres supplémentaires › Démarrage Rapide +
+الإعدادات › كل الإعدادات › عام › إعدادات إضافية › Quick Start+
+Configuración › Toda la configuración › General › Configuración adicional › Inicio rápido+
+Einstellungen › Alle Einstellungen › Allgemein › Zusätzliche Einstellungen › Quick Start+
+
+Settings › All Settings › General › Quick Start+
+Paramètres › Tous les paramètres › Général › Démarrage Rapide +
+الإعدادات › كل الإعدادات › عام › Quick Start+
+Configuración › Toda la configuración › General › Inicio rápido+
+Einstellungen › Alle Einstellungen › Allgemein › Quick Start+
+
+Then pull the power plug, wait a minute and plug it back in. The remote alone does not restart the TV fully while Quick Start+ is on.
+Débranchez ensuite la prise, attendez une minute et rebranchez. Tant que Quick Start+ est actif, la télécommande seule ne redémarre pas complètement le téléviseur.
+ثم انزع قابس الكهرباء وانتظر دقيقة وأعد توصيله. ما دامت ميزة Quick Start+ مفعّلة، فإن جهاز التحكم وحده لا يعيد تشغيل التلفاز بالكامل.
+Después desenchúfalo, espera un minuto y vuelve a enchufarlo. Con Quick Start+ activo, el mando por sí solo no reinicia el televisor del todo.
+Zieh dann den Netzstecker, warte eine Minute und steck ihn wieder ein. Solange Quick Start+ an ist, startet die Fernbedienung allein den Fernseher nicht vollständig neu.
+
+Fix the connection
+Réparez la connexion
+أصلح الاتصال
+Arregla la conexión
+Die Verbindung in Ordnung bringen
+
+<b>Restart the router.</b> Unplug it, wait 5 seconds, plug it back in and give it two minutes.
+<b>Redémarrez la box.</b> Débranchez-la, attendez 5 secondes, rebranchez-la et laissez-lui deux minutes.
+<b>أعد تشغيل الراوتر.</b> افصله وانتظر 5 ثوانٍ ثم أعد توصيله وامنحه دقيقتين.
+<b>Reinicia el router.</b> Desenchúfalo, espera 5 segundos, vuelve a enchufarlo y dale dos minutos.
+<b>Starte den Router neu.</b> Zieh den Stecker, warte 5 Sekunden, steck ihn wieder ein und gib ihm zwei Minuten.
+
+<b>Use a network cable if you can.</b> Run it from the router to the LAN port on the TV. With most routers the TV connects without any setting.
+<b>Utilisez un câble réseau si possible.</b> Reliez la box au port LAN du téléviseur. Avec la plupart des box, le téléviseur se connecte sans aucun réglage.
+<b>استخدم كابل شبكة إن أمكن.</b> مدّه من الراوتر إلى منفذ LAN في التلفاز. مع معظم أجهزة الراوتر يتصل التلفاز دون أي إعداد.
+<b>Usa un cable de red si puedes.</b> Llévalo del router al puerto LAN del televisor. Con la mayoría de routers, el televisor se conecta sin configurar nada.
+<b>Nimm wenn möglich ein Netzwerkkabel.</b> Verbinde den Router mit dem LAN-Anschluss des Fernsehers. Bei den meisten Routern verbindet er sich ohne weitere Einstellung.
+
+<b>On Wi-Fi, choose the 5 GHz network.</b> It is usually faster and less crowded than 2.4 GHz. On 2021 to 2025 models, open Settings › All Settings › General › Network › Wi-Fi Connection. On 2026 models, Network is under System.
+<b>En Wi-Fi, choisissez le réseau 5 GHz.</b> Il est en général plus rapide et moins encombré que le 2,4 GHz. Sur les modèles 2021 à 2025, ouvrez Paramètres › Tous les paramètres › Général › Réseau › Connexion Wi-Fi. Sur les modèles 2026, Réseau se trouve dans Système.
+<b>على الواي فاي، اختر شبكة 5 GHz.</b> فهي عادةً أسرع وأقل ازدحامًا من 2.4 GHz. في طرازات 2021 إلى 2025 افتح الإعدادات › كل الإعدادات › عام › الشبكة › اتصال Wi-Fi. وفي طرازات 2026 تجد الشبكة داخل قائمة النظام.
+<b>Con wifi, elige la red de 5 GHz.</b> Suele ser más rápida y estar menos saturada que la de 2,4 GHz. En modelos de 2021 a 2025, abre Configuración › Toda la configuración › General › Red › Conexión Wi-Fi. En los de 2026, Red está dentro de Sistema.
+<b>Nimm im WLAN das 5-GHz-Netz.</b> Es ist meist schneller und weniger überlastet als 2,4 GHz. Bei Modellen von 2021 bis 2025: Einstellungen › Alle Einstellungen › Allgemein › Netzwerk › Wi-Fi-Verbindung. Bei Modellen von 2026 liegt Netzwerk unter System.
+
+If only one app buffers
+Si une seule application rame
+إذا كان تطبيق واحد فقط يتقطع
+Si solo se corta una app
+Wenn nur eine App ruckelt
+
+LG TVs have no button to clear the cache of an app. LG advises you to delete the app and install it again. Keep your login or playlist link at hand, because the app will ask for it.
+Les téléviseurs LG n’ont pas de bouton pour vider le cache d’une application. LG conseille de supprimer l’application et de la réinstaller. Gardez votre identifiant ou le lien de votre playlist sous la main, l’application vous le redemandera.
+لا يوجد في أجهزة LG زر لمسح ذاكرة التخزين المؤقت لتطبيق. تنصح LG بحذف التطبيق وتثبيته من جديد. احتفظ ببيانات الدخول أو رابط قائمة التشغيل قريبًا منك، لأن التطبيق سيطلبها.
+Los televisores LG no tienen botón para borrar la caché de una app. LG aconseja eliminar la app e instalarla de nuevo. Ten a mano tu usuario o el enlace de tu lista, porque la app te lo pedirá.
+LG-Fernseher haben keine Taste, um den Cache einer App zu leeren. LG rät, die App zu löschen und neu zu installieren. Halte deine Zugangsdaten oder den Playlist-Link bereit, denn die App fragt danach.
+
+On the Home screen, move to the app and hold the wheel (OK) button for 3 seconds.
+Sur l’écran d’accueil, placez-vous sur l’application et maintenez la molette (OK) pendant 3 secondes.
+في الشاشة الرئيسية انتقل إلى التطبيق واضغط مطولًا على زر العجلة (OK) لمدة 3 ثوانٍ.
+En la pantalla de inicio, ve a la app y mantén pulsada la rueda (OK) 3 segundos.
+Geh auf dem Startbildschirm zur App und halte das Rad (OK) 3 Sekunden lang gedrückt.
+
+Select the trash or X icon above the app and confirm.
+Sélectionnez la corbeille ou le X au-dessus de l’application et confirmez.
+اختر رمز سلة المهملات أو X فوق التطبيق ثم أكّد.
+Elige el icono de la papelera o la X encima de la app y confirma.
+Wähle den Papierkorb oder das X über der App und bestätige.
+
+Open Apps, search for the same app and install it.
+Ouvrez Apps, cherchez la même application et installez-la.
+افتح Apps وابحث عن التطبيق نفسه وثبّته.
+Abre Apps, busca la misma app e instálala.
+Öffne Apps, such dieselbe App und installiere sie.
+
+If it still buffers
+Si ça rame encore
+إذا استمر التقطيع
+Si se sigue cortando
+Wenn es weiter ruckelt
+
+<b>Update the TV.</b> On 2020 and newer models: Settings › All Settings › Support › Software Update. On older ones: Settings › All Settings › General › About This TV.
+<b>Mettez le téléviseur à jour.</b> Sur les modèles 2020 et plus récents : Paramètres › Tous les paramètres › Assistance › Mise à jour du logiciel. Sur les plus anciens : Paramètres › Tous les paramètres › Général › À propos de ce téléviseur.
+<b>حدّث التلفاز.</b> في طرازات 2020 والأحدث: الإعدادات › كل الإعدادات › الدعم › تحديث البرنامج. وفي الأقدم: الإعدادات › كل الإعدادات › عام › حول هذا التلفاز.
+<b>Actualiza el televisor.</b> En modelos de 2020 y posteriores: Configuración › Toda la configuración › Soporte › Actualización de software. En los anteriores: Configuración › Toda la configuración › General › Acerca de este televisor.
+<b>Aktualisiere den Fernseher.</b> Bei Modellen ab 2020: Einstellungen › Alle Einstellungen › Support › Software-Update. Bei älteren: Einstellungen › Alle Einstellungen › Allgemein › Über dieses TV-Gerät.
+
+<b>Free some memory.</b> On 2025 and 2026 models: Settings › All Settings › Support › Memory Optimizer.
+<b>Libérez de la mémoire.</b> Sur les modèles 2025 et 2026 : Paramètres › Tous les paramètres › Assistance › Optimiseur de mémoire.
+<b>حرّر بعض الذاكرة.</b> في طرازات 2025 و2026: الإعدادات › كل الإعدادات › الدعم › محسّن الذاكرة.
+<b>Libera memoria.</b> En modelos de 2025 y 2026: Configuración › Toda la configuración › Soporte › Optimizador de memoria.
+<b>Gib Speicher frei.</b> Bei Modellen von 2025 und 2026: Einstellungen › Alle Einstellungen › Support › Speicheroptimierung.
+
+<b>Try Full HD instead of 4K.</b> If Full HD is smooth, your line is too slow for 4K. The
+<b>Essayez la Full HD au lieu de la 4K.</b> Si la Full HD est fluide, votre ligne est trop lente pour la 4K. Le
+<b>جرّب Full HD بدل 4K.</b> إذا كانت Full HD سلسة فخطك أبطأ من أن يشغّل 4K.
+<b>Prueba Full HD en lugar de 4K.</b> Si Full HD va fluido, tu línea es demasiado lenta para 4K. La
+<b>Nimm Full HD statt 4K.</b> Läuft Full HD flüssig, ist deine Leitung zu langsam für 4K. Der
+
+>internet speed calculator</a> shows how much you need.
+>calculateur de débit internet</a> indique la vitesse nécessaire.
+>حاسبة سرعة الإنترنت</a> تبيّن لك السرعة التي تحتاجها.
+>calculadora de velocidad de internet</a> te dice cuánta necesitas.
+>Internet-Geschwindigkeitsrechner</a> zeigt dir, wie viel du brauchst.
+
+<b>Keep the factory reset for last.</b> It deletes your apps, accounts and picture settings, and it does nothing for a slow connection.
+<b>Gardez la réinitialisation d’usine pour la fin.</b> Elle supprime vos applications, vos comptes et vos réglages d’image, et ne change rien à une connexion lente.
+<b>اترك إعادة ضبط المصنع إلى النهاية.</b> فهي تحذف التطبيقات والحسابات وإعدادات الصورة، ولا تفيد في الاتصال البطيء.
+<b>Deja el restablecimiento de fábrica para el final.</b> Borra tus apps, cuentas y ajustes de imagen, y no arregla una conexión lenta.
+<b>Heb dir das Zurücksetzen auf Werkseinstellungen für zuletzt auf.</b> Es löscht Apps, Konten und Bildeinstellungen und hilft nicht gegen eine langsame Verbindung.
+
+Still not sure where the problem is? Run the
+Vous ne savez toujours pas d’où vient le problème ? Lancez le
+ما زلت غير متأكد من مصدر المشكلة؟ شغّل
+¿Sigues sin saber dónde está el problema? Haz el
+Immer noch unsicher, woran es liegt? Mach die
+
+>1-minute buffering diagnostic</a> while the stream is stuttering.
+>diagnostic du buffering en 1 minute</a> pendant que l’image saccade.
+>تشخيص التقطيع في دقيقة واحدة</a> أثناء تقطّع البث.
+>diagnóstico de buffering de 1 minuto</a> mientras la imagen se corta.
+>1-Minuten-Diagnose</a>, während der Stream ruckelt.
+
+LG support: streaming app freezes on an LG TV
+Assistance LG : une application de streaming se fige sur un téléviseur LG (en anglais)
+دعم LG: تجمّد تطبيق بث على تلفاز LG (بالإنجليزية)
+Soporte de LG: una app de streaming se congela en un televisor LG (en inglés)
+LG-Support: Streaming-App friert auf einem LG-Fernseher ein (auf Englisch)
+
+LG user guide, 2025 models
+Guide de l’utilisateur LG, modèles 2025 (en anglais)
+دليل مستخدم LG، طرازات 2025 (بالإنجليزية)
+Guía de usuario de LG, modelos de 2025 (en inglés)
+LG-Benutzerhandbuch, Modelle 2025 (auf Englisch)
+
+LG user guide, 2026 models
+Guide de l’utilisateur LG, modèles 2026 (en anglais)
+دليل مستخدم LG، طرازات 2026 (بالإنجليزية)
+Guía de usuario de LG, modelos de 2026 (en inglés)
+LG-Benutzerhandbuch, Modelle 2026 (auf Englisch)
+
+Is it safe to turn off Quick Start+?
+Peut-on désactiver Quick Start+ sans risque ?
+هل إيقاف Quick Start+ آمن؟
+¿Es seguro desactivar Quick Start+?
+Kann ich Quick Start+ gefahrlos ausschalten?
+
+Yes. The only difference is that the TV takes a little longer to switch on. You can turn it back on at any time.
+Oui. La seule différence est que le téléviseur met un peu plus de temps à s’allumer. Vous pouvez le réactiver à tout moment.
+نعم. الفرق الوحيد أن التلفاز يستغرق وقتًا أطول قليلًا عند التشغيل. يمكنك تفعيلها من جديد في أي وقت.
+Sí. La única diferencia es que el televisor tarda un poco más en encenderse. Puedes volver a activarlo cuando quieras.
+Ja. Der einzige Unterschied ist, dass der Fernseher etwas länger zum Einschalten braucht. Du kannst es jederzeit wieder einschalten.
+
+Why does my LG TV buffer when my phone works fine on the same Wi-Fi?
+Pourquoi mon téléviseur LG rame-t-il alors que mon téléphone fonctionne bien sur le même Wi-Fi ?
+لماذا يتقطع البث على تلفاز LG بينما يعمل هاتفي جيدًا على شبكة الواي فاي نفسها؟
+¿Por qué mi TV LG se corta si el móvil va bien con el mismo wifi?
+Warum ruckelt mein LG-Fernseher, obwohl mein Handy im selben WLAN gut läuft?
+
+The phone is often closer to the router or on a faster Wi-Fi band. Test the TV with a network cable or a phone hotspot. If that is smooth, the Wi-Fi signal at the TV is the problem.
+Le téléphone est souvent plus près de la box ou sur une bande Wi-Fi plus rapide. Testez le téléviseur avec un câble réseau ou le partage de connexion du téléphone. Si c’est fluide, le problème est le signal Wi-Fi à l’endroit du téléviseur.
+غالبًا ما يكون الهاتف أقرب إلى الراوتر أو على نطاق واي فاي أسرع. اختبر التلفاز بكابل شبكة أو بنقطة اتصال الهاتف. إذا كان البث سلسًا، فالمشكلة في إشارة الواي فاي عند التلفاز.
+El móvil suele estar más cerca del router o en una banda wifi más rápida. Prueba el televisor con un cable de red o con el punto de acceso del móvil. Si va fluido, el problema es la señal wifi donde está el televisor.
+Das Handy ist oft näher am Router oder in einem schnelleren WLAN-Band. Teste den Fernseher mit einem Netzwerkkabel oder einem Handy-Hotspot. Läuft es dann flüssig, ist das WLAN-Signal am Fernseher das Problem.
+
+Where these steps come from
+D’où viennent ces étapes
+مصادر هذه الخطوات
+De dónde salen estos pasos
+Woher diese Schritte stammen
+
+== Full guide: Hisense TV MAC address
+
+Find the MAC address on any Hisense TV: menu paths for VIDAA, Google TV, Android TV, Roku TV and Fire TV, and what to do if it is missing.
+Trouvez l’adresse MAC d’un téléviseur Hisense : chemins de menu pour VIDAA, Google TV, Android TV, Roku TV et Fire TV, et que faire si elle manque.
+اعثر على عنوان MAC في أي تلفاز Hisense: مسارات القوائم في VIDAA وGoogle TV وAndroid TV وRoku TV وFire TV، وما العمل إذا لم يظهر.
+Encuentra la dirección MAC de tu TV Hisense: rutas de menú para VIDAA, Google TV, Android TV, Roku TV y Fire TV, y qué hacer si no aparece.
+MAC-Adresse am Hisense-TV finden: Menüpfade für VIDAA, Google TV, Android TV, Roku TV und Fire TV, und was hilft, wenn sie fehlt.
+
+Hisense sells TVs with five different systems, and each one keeps the MAC address in a different menu. Find your system first, then follow one line of the table.
+Hisense vend des téléviseurs avec cinq systèmes différents, et chacun range l’adresse MAC dans un menu différent. Repérez d’abord votre système, puis suivez une seule ligne du tableau.
+تبيع Hisense أجهزة تلفاز بخمسة أنظمة مختلفة، وكل نظام يضع عنوان MAC في قائمة مختلفة. حدّد نظامك أولًا، ثم اتبع سطرًا واحدًا من الجدول.
+Hisense vende televisores con cinco sistemas distintos y cada uno guarda la dirección MAC en un menú diferente. Averigua primero cuál es el tuyo y sigue una sola línea de la tabla.
+Hisense verkauft Fernseher mit fünf verschiedenen Systemen, und jedes zeigt die MAC-Adresse in einem anderen Menü. Finde zuerst dein System heraus und folge dann einer Zeile der Tabelle.
+
+Which system does your Hisense TV use?
+Quel système utilise votre téléviseur Hisense ?
+ما النظام الذي يعمل به تلفاز Hisense لديك؟
+¿Qué sistema usa tu TV Hisense?
+Welches System hat dein Hisense-Fernseher?
+
+<b>Google TV or Android TV:</b> the TV asked for a Google account during setup. If Settings contains Device Preferences, it is Android TV.
+<b>Google TV ou Android TV :</b> le téléviseur a demandé un compte Google à l’installation. Si les Paramètres contiennent Préférences relatives à l’appareil, c’est Android TV.
+<b>Google TV أو Android TV:</b> طلب التلفاز حساب Google أثناء الإعداد. إذا احتوت الإعدادات على تفضيلات الجهاز فهو Android TV.
+<b>Google TV o Android TV:</b> el televisor pidió una cuenta de Google al configurarlo. Si en Ajustes aparece Preferencias del dispositivo, es Android TV.
+<b>Google TV oder Android TV:</b> Der Fernseher hat beim Einrichten nach einem Google-Konto gefragt. Steht in den Einstellungen Geräteeinstellungen, ist es Android TV.
+
+<b>Roku TV:</b> the remote has a purple direction pad and the Roku logo.
+<b>Roku TV :</b> la télécommande a un pavé directionnel violet et le logo Roku.
+<b>Roku TV:</b> في جهاز التحكم لوحة اتجاهات بنفسجية وشعار Roku.
+<b>Roku TV:</b> el mando tiene una cruceta morada y el logotipo de Roku.
+<b>Roku TV:</b> Die Fernbedienung hat ein lila Steuerkreuz und das Roku-Logo.
+
+<b>Fire TV:</b> the remote has an Alexa button and the apps come from Amazon.
+<b>Fire TV :</b> la télécommande a un bouton Alexa et les applications viennent d’Amazon.
+<b>Fire TV:</b> في جهاز التحكم زر Alexa والتطبيقات تأتي من Amazon.
+<b>Fire TV:</b> el mando tiene un botón de Alexa y las apps vienen de Amazon.
+<b>Fire TV:</b> Die Fernbedienung hat eine Alexa-Taste und die Apps kommen von Amazon.
+
+<b>VIDAA:</b> none of the above. This is the system Hisense makes itself.
+<b>VIDAA :</b> rien de tout cela. C’est le système maison de Hisense.
+<b>VIDAA:</b> لا شيء مما سبق. وهو النظام الخاص بشركة Hisense نفسها.
+<b>VIDAA:</b> nada de lo anterior. Es el sistema propio de Hisense.
+<b>VIDAA:</b> nichts davon. Das ist das eigene System von Hisense.
+
+Menu path for each system
+Chemin de menu pour chaque système
+مسار القائمة لكل نظام
+Ruta del menú para cada sistema
+Menüpfad für jedes System
+
+TV system
+Système du téléviseur
+نظام التلفاز
+Sistema del televisor
+TV-System
+
+Where the MAC address is
+Où se trouve l’adresse MAC
+مكان عنوان MAC
+Dónde está la dirección MAC
+Wo die MAC-Adresse steht
+
+Settings › Network › Internet Connection › Network Information
+Paramètres › Réseau › Connexion Internet › Informations réseau
+الإعدادات › الشبكة › الاتصال بالإنترنت › معلومات الشبكة
+Ajustes › Red › Conexión a Internet › Información de red
+Einstellungen › Netzwerk › Internetverbindung › Netzwerkinformationen
+
+Settings › Device Preferences › About › Status
+Paramètres › Préférences relatives à l’appareil › À propos › État
+الإعدادات › تفضيلات الجهاز › حول › الحالة
+Ajustes › Preferencias del dispositivo › Información › Estado
+Einstellungen › Geräteeinstellungen › Info › Status
+
+On some VIDAA versions the Network menu sits inside a menu called Connection. VIDAA also shows network details under Settings › Support › System Info › Network Connection.
+Sur certaines versions de VIDAA, le menu Réseau se trouve dans un menu appelé Connexion. VIDAA affiche aussi des détails réseau dans Paramètres › Assistance › Infos système › Connexion réseau.
+في بعض إصدارات VIDAA توجد قائمة الشبكة داخل قائمة اسمها الاتصال. يعرض VIDAA أيضًا تفاصيل الشبكة في الإعدادات › الدعم › معلومات النظام › اتصال الشبكة.
+En algunas versiones de VIDAA, el menú Red está dentro de otro llamado Conexión. VIDAA también muestra datos de red en Ajustes › Soporte › Información del sistema › Conexión de red.
+Bei manchen VIDAA-Versionen liegt das Menü Netzwerk in einem Menü namens Verbindung. VIDAA zeigt Netzwerkdaten auch unter Einstellungen › Support › Systeminfo › Netzwerkverbindung.
+
+Which address should you copy?
+Quelle adresse faut-il copier ?
+أي عنوان يجب أن تنسخ؟
+¿Qué dirección hay que copiar?
+Welche Adresse musst du kopieren?
+
+<b>Wi-Fi or cable.</b> The two connections have different MAC addresses. Copy the one for the connection you use now. If you later switch from Wi-Fi to a cable, the address changes.
+<b>Wi-Fi ou câble.</b> Les deux connexions ont des adresses MAC différentes. Copiez celle de la connexion que vous utilisez maintenant. Si vous passez plus tard du Wi-Fi au câble, l’adresse change.
+<b>واي فاي أم كابل.</b> لكل اتصال عنوان MAC مختلف. انسخ عنوان الاتصال الذي تستخدمه الآن. إذا انتقلت لاحقًا من الواي فاي إلى الكابل فسيتغير العنوان.
+<b>Wifi o cable.</b> Las dos conexiones tienen direcciones MAC distintas. Copia la de la conexión que usas ahora. Si más adelante pasas de wifi a cable, la dirección cambia.
+<b>WLAN oder Kabel.</b> Beide Verbindungen haben verschiedene MAC-Adressen. Kopiere die der Verbindung, die du gerade nutzt. Wechselst du später vom WLAN zum Kabel, ändert sich die Adresse.
+
+<b>Not the Bluetooth address.</b> Google TV and Android TV list it on the same Status screen, and it looks exactly the same.
+<b>Pas l’adresse Bluetooth.</b> Google TV et Android TV l’affichent sur le même écran État, et elle a exactement la même forme.
+<b>ليس عنوان Bluetooth.</b> يعرضه Google TV وAndroid TV في شاشة الحالة نفسها، وشكله مطابق تمامًا.
+<b>No la dirección Bluetooth.</b> Google TV y Android TV la muestran en la misma pantalla de Estado y tiene el mismo aspecto.
+<b>Nicht die Bluetooth-Adresse.</b> Google TV und Android TV zeigen sie auf demselben Status-Bildschirm, und sie sieht genauso aus.
+
+<b>The address in your app comes first.</b> Some player apps show their own MAC address on the start screen. If yours does, use that one and not the address of the TV.
+<b>L’adresse de votre application passe en premier.</b> Certains lecteurs affichent leur propre adresse MAC à l’accueil. Si c’est le cas du vôtre, utilisez celle-là et non celle du téléviseur.
+<b>العنوان الظاهر في تطبيقك له الأولوية.</b> تعرض بعض تطبيقات التشغيل عنوان MAC خاصًا بها في شاشة البداية. إذا كان تطبيقك كذلك فاستخدم ذلك العنوان لا عنوان التلفاز.
+<b>La dirección de tu app va primero.</b> Algunos reproductores muestran su propia dirección MAC en la pantalla inicial. Si el tuyo lo hace, usa esa y no la del televisor.
+<b>Die Adresse in deiner App geht vor.</b> Manche Player-Apps zeigen auf dem Startbildschirm eine eigene MAC-Adresse. Wenn deine das tut, nimm diese und nicht die des Fernsehers.
+
+A MAC address has 12 characters, only digits and the letters A to F, for example 00:1A:2B:3C:4D:5E. An 8 is easily read as a B, so paste yours into the
+Une adresse MAC compte 12 caractères, uniquement des chiffres et les lettres A à F, par exemple 00:1A:2B:3C:4D:5E. Un 8 se lit facilement comme un B, alors collez la vôtre dans le
+يتكون عنوان MAC من 12 خانة، أرقام والحروف من A إلى F فقط، مثل 00:1A:2B:3C:4D:5E. من السهل قراءة 8 على أنها B، لذلك الصق عنوانك في
+Una dirección MAC tiene 12 caracteres, solo números y letras de la A a la F, por ejemplo 00:1A:2B:3C:4D:5E. Un 8 se confunde fácilmente con una B, así que pega la tuya en el
+Eine MAC-Adresse hat 12 Zeichen, nur Ziffern und die Buchstaben A bis F, zum Beispiel 00:1A:2B:3C:4D:5E. Eine 8 liest man leicht als B, also füge deine Adresse in den
+
+>MAC address formatter</a> to check it and get the format your app expects.
+>formateur d’adresse MAC</a> pour la vérifier et obtenir le format attendu par votre application.
+>منسّق عنوان MAC</a> للتحقق منه والحصول على الصيغة التي يطلبها تطبيقك.
+>formateador de direcciones MAC</a> para comprobarla y obtener el formato que pide tu app.
+>MAC-Adressen-Formatierer</a> ein. Er prüft sie und gibt dir das Format, das deine App erwartet.
+
+If the address does not appear
+Si l’adresse n’apparaît pas
+إذا لم يظهر العنوان
+Si la dirección no aparece
+Wenn die Adresse nicht erscheint
+
+<b>Connect the TV first.</b> Join your Wi-Fi or plug in a cable, then open the menu again.
+<b>Connectez d’abord le téléviseur.</b> Rejoignez votre Wi-Fi ou branchez un câble, puis rouvrez le menu.
+<b>صِل التلفاز بالشبكة أولًا.</b> اتصل بالواي فاي أو وصّل كابلًا، ثم افتح القائمة من جديد.
+<b>Conecta primero el televisor.</b> Únete a tu wifi o enchufa un cable y vuelve a abrir el menú.
+<b>Verbinde zuerst den Fernseher.</b> Melde ihn im WLAN an oder steck ein Kabel ein und öffne das Menü dann erneut.
+
+<b>Look in your router.</b> Its app or web page lists the connected devices with their MAC addresses. Switch the TV off and on again to see which entry is the TV.
+<b>Regardez dans votre box.</b> Son application ou sa page web liste les appareils connectés avec leur adresse MAC. Éteignez puis rallumez le téléviseur pour voir quelle ligne lui correspond.
+<b>ابحث في الراوتر.</b> يعرض تطبيقه أو صفحته قائمة الأجهزة المتصلة مع عناوين MAC. أطفئ التلفاز وشغّله من جديد لتعرف أي سطر يخصه.
+<b>Mira en tu router.</b> Su app o página web muestra los dispositivos conectados con sus direcciones MAC. Apaga y enciende el televisor para ver cuál es.
+<b>Schau in deinem Router nach.</b> Seine App oder Webseite listet die verbundenen Geräte mit ihren MAC-Adressen auf. Schalte den Fernseher aus und wieder ein, um zu sehen, welcher Eintrag er ist.
+
+<b>Open the manual of your model.</b> Menu names change between models. The model number is on the label on the back of the TV. Search for it on the Hisense support site.
+<b>Ouvrez le manuel de votre modèle.</b> Les noms de menu changent d’un modèle à l’autre. La référence est sur l’étiquette au dos du téléviseur. Cherchez-la sur le site d’assistance Hisense.
+<b>افتح دليل طرازك.</b> تختلف أسماء القوائم بين الطرازات. رقم الطراز موجود على الملصق خلف التلفاز. ابحث عنه في موقع دعم Hisense.
+<b>Abre el manual de tu modelo.</b> Los nombres de los menús cambian según el modelo. El número está en la etiqueta de la parte trasera del televisor. Búscalo en la web de soporte de Hisense.
+<b>Öffne das Handbuch deines Modells.</b> Menünamen unterscheiden sich je nach Modell. Die Modellnummer steht auf dem Etikett auf der Rückseite. Such sie auf der Support-Seite von Hisense.
+
+Hisense manual, VIDAA model A6GV
+Manuel Hisense, modèle VIDAA A6GV (en anglais)
+دليل Hisense، طراز VIDAA A6GV (بالإنجليزية)
+Manual de Hisense, modelo VIDAA A6GV (en inglés)
+Hisense-Handbuch, VIDAA-Modell A6GV (auf Englisch)
+
+Hisense manual, Google TV model U7H
+Manuel Hisense, modèle Google TV U7H (en anglais)
+دليل Hisense، طراز Google TV U7H (بالإنجليزية)
+Manual de Hisense, modelo Google TV U7H (en inglés)
+Hisense-Handbuch, Google-TV-Modell U7H (auf Englisch)
+
+Hisense manual, Android TV model A45FH
+Manuel Hisense, modèle Android TV A45FH (anglais, français, espagnol)
+دليل Hisense، طراز Android TV A45FH (بالإنجليزية والفرنسية)
+Manual de Hisense, modelo Android TV A45FH (incluye español)
+Hisense-Handbuch, Android-TV-Modell A45FH (auf Englisch)
+
+Roku support: check your network connection
+Assistance Roku : vérifier la connexion réseau (en anglais)
+دعم Roku: التحقق من اتصال الشبكة (بالإنجليزية)
+Soporte de Roku: comprobar la conexión de red (en inglés)
+Roku-Support: Netzwerkverbindung prüfen (auf Englisch)
+
+Hisense support site
+Site d’assistance Hisense (en anglais)
+موقع دعم Hisense (بالإنجليزية)
+Web de soporte de Hisense (en inglés)
+Support-Seite von Hisense (auf Englisch)
+
+Where is the MAC address on a Hisense VIDAA TV?
+Où est l’adresse MAC sur un téléviseur Hisense VIDAA ?
+أين يوجد عنوان MAC في تلفاز Hisense بنظام VIDAA؟
+¿Dónde está la dirección MAC en una TV Hisense con VIDAA?
+Wo steht die MAC-Adresse bei einem Hisense-Fernseher mit VIDAA?
+
+Open Settings › Network › Internet Connection › Network Information. On some versions, Network is inside a menu called Connection.
+Ouvrez Paramètres › Réseau › Connexion Internet › Informations réseau. Sur certaines versions, Réseau se trouve dans un menu appelé Connexion.
+افتح الإعدادات › الشبكة › الاتصال بالإنترنت › معلومات الشبكة. في بعض الإصدارات توجد الشبكة داخل قائمة اسمها الاتصال.
+Abre Ajustes › Red › Conexión a Internet › Información de red. En algunas versiones, Red está dentro de un menú llamado Conexión.
+Öffne Einstellungen › Netzwerk › Internetverbindung › Netzwerkinformationen. Bei manchen Versionen liegt Netzwerk in einem Menü namens Verbindung.
+
+Can I find the MAC address of my Hisense TV without the remote?
+Puis-je trouver l’adresse MAC de mon téléviseur Hisense sans la télécommande ?
+هل يمكنني معرفة عنوان MAC لتلفاز Hisense دون جهاز التحكم؟
+¿Puedo encontrar la dirección MAC de mi TV Hisense sin el mando?
+Kann ich die MAC-Adresse meines Hisense-Fernsehers ohne Fernbedienung finden?
+
+Yes, if the TV has already been connected to your network. Open the app or web page of your router and look for the TV in the list of connected devices.
+Oui, si le téléviseur a déjà été connecté à votre réseau. Ouvrez l’application ou la page web de votre box et cherchez le téléviseur dans la liste des appareils connectés.
+نعم، إذا سبق أن اتصل التلفاز بشبكتك. افتح تطبيق الراوتر أو صفحته وابحث عن التلفاز في قائمة الأجهزة المتصلة.
+Sí, si el televisor ya se ha conectado a tu red. Abre la app o la página web de tu router y busca el televisor en la lista de dispositivos conectados.
+Ja, wenn der Fernseher schon einmal mit deinem Netzwerk verbunden war. Öffne die App oder Webseite deines Routers und such den Fernseher in der Liste der verbundenen Geräte.

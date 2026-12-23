@@ -21,7 +21,7 @@ Based on: Search Console (24 Nov to 23 Dec), a crawl of all 190 live URLs, 10 UR
 
 Google says recovery comes when its systems see, **over a period of months**, that a site follows the policies. No fix brings traffic back overnight.
 
-## Phase 0: bugs fixed on 23 December (deploy needed)
+## Phase 0: bugs fixed on 23 December (live)
 
 | Bug | Fix |
 |---|---|
@@ -36,14 +36,16 @@ Google says recovery comes when its systems see, **over a period of months**, th
 | 13 titles and 37 descriptions too long | All titles fixed; 14 descriptions are still 2 to 21 characters over |
 | Heading level skipped on 3 tools | Fixed in all 5 languages |
 
-## Phase 1: this week (you, about 30 minutes)
+## Phase 1: this week
 
-1. Approve the deploy.
-2. Search Console: request indexing for `/`, `/terms`, `/guides`, `/tools/m3u-playlist-checker`, `/guides/buffering/lg-tv` and `/guides/mac-address/hisense-tv`.
-3. Search Console, Product snippets report: click **Validate fix**.
-4. Cloudflare, Rules, Redirect Rules: redirect `www.iptvplayplus.com/*` to `https://iptvplayplus.com/$1` with a 301. Today www shows a second copy of the site. The canonical tag limits the harm.
-5. Create Bing Webmaster Tools and import the site from Search Console.
-6. **Decide about the CTA** (see "The main risk").
+- [x] Deploy the fixes (23 December).
+- [x] Redirect www to the main domain with a 301 (Cloudflare Redirect Rule).
+- [x] Product errors: Google already marks them all as passed, 0 items left.
+- [x] Manual actions and security issues: none.
+- [x] Request indexing for `/`, `/terms`, `/guides` and `/tools/m3u-playlist-checker`.
+- [ ] Request indexing for `/guides/buffering/lg-tv` and `/guides/mac-address/hisense-tv` (once the rewrite is live, from 24 December).
+- [x] Bing Webmaster Tools: site imported and sitemap submitted (23 December, processing).
+- [x] CTA decision: it stays on the guides (owner decision, 23 December). See "The main risk".
 
 ## Phase 2: weeks 1 to 4, make the guides worth ranking
 
@@ -53,8 +55,8 @@ Rewrite in this order, English first, then the other languages:
 
 | Guide | Impressions | Position |
 |---|---|---|
-| `/guides/buffering/lg-tv` | 152 | 10.3 |
-| `/guides/mac-address/hisense-tv` | 116 | 7.1 |
+| `/guides/buffering/lg-tv` (rewritten 23 December, photo missing) | 152 | 10.3 |
+| `/guides/mac-address/hisense-tv` (rewritten 23 December, photo missing) | 116 | 7.1 |
 | `/de/guides/mac-address/fire-tv-stick` | 80 | 9.9 |
 | `/guides/buffering/apple-tv` | 64 | 11.5 |
 | `/de/guides/mac-address/samsung-tv` | 53 | 11.1 |
