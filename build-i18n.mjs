@@ -1,7 +1,8 @@
 // Builds /fr, /ar, /es, /de copies of every English page in /public, using i18n/strings.txt.
 // Run after build-tools.mjs:  node build-tools.mjs && node build-i18n.mjs
 import { offersHtml } from "./offers.mjs";
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, rmSync, existsSync } from "node:fs";
+import { textHash } from "./texthash.mjs";
 import { join, dirname } from "node:path";
 
 const LANGS = ["fr", "ar", "es", "de"];                      // English stays at the root
@@ -11,7 +12,8 @@ const DOMAIN = readFileSync("build-tools.mjs", "utf8").match(/const DOMAIN = "([
 const PUB = "public";
 const OG_LOCALE = { en: "en_US", fr: "fr_FR", ar: "ar_MA", es: "es_ES", de: "de_DE" };
 const UPDATED = { en: "Updated", fr: "Mis à jour le", ar: "آخر تحديث:", es: "Actualizado el", de: "Aktualisiert am" };
-// shortcut: every page gets the build date as dateModified/lastmod; switch to per-file git dates if pages start changing at different times
+// A page's date only moves when its main text changes (Google ignores lastmod dates that are not accurate).
+const LASTMOD = existsSync("lastmod.json") ? JSON.parse(readFileSync("lastmod.json", "utf8")) : {}, SEEN = {};
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // ---- load and check translations
@@ -44,23 +46,25 @@ const langUrl = (l, p) => l === "en" ? p : `/${l}${p === "/" ? "" : p}`;   // Cl
 
 const strip = s => s.replace(/<!--i18n-->[\s\S]*?<!--\/i18n-->\n?/g, "");
 function inject(html, lang, rel) {
-  const p = urlPath(rel), indexable = !rel.endsWith("404.html");
+  const p = urlPath(rel), indexable = !html.includes('name="robots" content="noindex"');
+  const h = textHash(html), key = langUrl(lang, p), date = LASTMOD[key]?.h === h ? LASTMOD[key].d : TODAY;
+  if (indexable) SEEN[key] = { h, d: date };
   // titles over 60 characters lose the brand suffix so Google shows the useful part
   const title = html.match(/<title>(.*?)<\/title>/)[1], shortTitle = title.length > 60 ? title.replace(/ \| iptvplayplus$/, "") : title;
   html = html.replace(`<title>${title}</title>`, `<title>${shortTitle}</title>`);
   const desc = (html.match(/name="description" content="(.*?)"/) || [])[1] || "", url = DOMAIN + langUrl(lang, p);
   const og = (html.includes('property="og:title"') ? "" : `\n<meta property="og:title" content="${shortTitle.replace(/ \| iptvplayplus$/, "")}">\n<meta property="og:description" content="${desc}">\n<meta property="og:type" content="website">`)
-    + `\n<meta property="og:url" content="${url}">\n<meta property="og:site_name" content="iptvplayplus">\n<meta property="og:locale" content="${OG_LOCALE[lang]}">\n<meta name="twitter:card" content="summary">`;
-  const webPage = { "@context": "https://schema.org", "@type": "WebPage", name: shortTitle, url, inLanguage: lang, dateModified: TODAY,
+    + `\n<meta property="og:url" content="${url}">\n<meta property="og:site_name" content="iptvplayplus">\n<meta property="og:locale" content="${OG_LOCALE[lang]}">\n<meta name="twitter:card" content="summary_large_image">\n<meta property="og:image" content="${DOMAIN}/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">`;
+  const webPage = { "@context": "https://schema.org", "@type": "WebPage", name: shortTitle, url, inLanguage: lang, dateModified: date,
     isPartOf: { "@type": "WebSite", name: "iptvplayplus", url: DOMAIN + "/" } };
   const meta = indexable ? `${og}\n<script type="application/ld+json">${JSON.stringify(webPage)}</script>` : "";
-  const updated = indexable ? `<!--i18n--><p class="updated">${UPDATED[lang]} <time datetime="${TODAY}">${new Intl.DateTimeFormat(lang === "en" ? "en-US" : LOCALE[lang], { dateStyle: "long", timeZone: "UTC" }).format(new Date(TODAY))}</time></p><!--/i18n-->` : "";
+  const updated = indexable ? `<!--i18n--><p class="updated">${UPDATED[lang]} <time datetime="${date}">${new Intl.DateTimeFormat(lang === "en" ? "en-US" : LOCALE[lang], { dateStyle: "long", timeZone: "UTC" }).format(new Date(date))}</time></p><!--/i18n-->` : "";
   const alt = indexable ? ["en", ...LANGS].map(l => `<link rel="alternate" hreflang="${l}" href="${DOMAIN}${langUrl(l, p)}">`).join("\n")
     + `\n<link rel="alternate" hreflang="x-default" href="${DOMAIN}${p}">`
     + (html.includes('rel="canonical"') ? "" : `\n<link rel="canonical" href="${DOMAIN}${langUrl(lang, p)}">`) : "";
   const arabic = lang === "ar" ? `\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
 <style>body,h1,h2,h3,.logo,.big,.btn,input,select,textarea{font-family:"Cairo",system-ui,sans-serif!important}</style>` : "";
-  const head = `<!--i18n-->\n${alt}${meta}${arabic}\n<style>.updated{font-size:.86rem;opacity:.7;margin-block:24px}.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
+  const head = `<!--i18n-->\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/favicon.png" sizes="96x96" type="image/png">\n${alt}${meta}${arabic}\n<style>.updated{font-size:.86rem;opacity:.7;margin-block:24px}.langs{display:flex;flex-wrap:wrap;gap:6px 14px;max-width:1120px;width:100%;margin:14px auto 0;font-size:.86rem}.langs a{color:inherit;opacity:.75}.langs a[aria-current]{opacity:1;font-weight:600;text-decoration:none}</style>\n<!--/i18n-->\n`;
   const sw = `<!--i18n--><nav class="langs" aria-label="Language">${["en", ...LANGS].map(l =>
     `<a href="${langUrl(l, p)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ""}>${NAMES[l]}</a>`).join("")}</nav><!--/i18n-->`;
   return html.replace("<!--offers-->", `<!--offers--><!--i18n-->${offersHtml(lang)}<!--/i18n-->`).replace("</head>", head + "</head>").replace("</footer>", sw + "</footer>")
@@ -97,12 +101,14 @@ for (const rel of files) {
 }
 
 // ---- sitemap with every language
-const enUrls = files.filter(f => f.endsWith(".html") && !f.endsWith("404.html")).map(urlPath);
+const enUrls = files.filter(f => f.endsWith(".html") && SEEN[urlPath(f)]).map(urlPath);
 writeFileSync(join(PUB, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${enUrls.flatMap(p => ["en", ...LANGS].map(l => `  <url><loc>${DOMAIN}${langUrl(l, p)}</loc><lastmod>${TODAY}</lastmod></url>`)).join("\n")}
+${enUrls.flatMap(p => ["en", ...LANGS].map(l => `  <url><loc>${DOMAIN}${langUrl(l, p)}</loc><lastmod>${SEEN[langUrl(l, p)].d}</lastmod></url>`)).join("\n")}
 </urlset>
 `);
+
+writeFileSync("lastmod.json", JSON.stringify(SEEN, null, 1) + "\n");
 
 const unused = [...hits].filter(([, n]) => !n).map(([k]) => k);
 console.log(`${files.length} files x ${LANGS.length} languages, ${rows.length} strings, ${enUrls.length * 5} URLs in sitemap`);
@@ -129,6 +135,6 @@ ${list(p => p.startsWith("/guides"))}
 
 ## Site
 
-${list(p => ["/", "/terms", "/privacy", "/refund"].includes(p))}
+${list(p => ["/", "/terms", "/privacy"].includes(p))}
 `);
 }

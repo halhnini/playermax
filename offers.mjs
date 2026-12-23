@@ -14,7 +14,7 @@ const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-
 const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true" class="arr"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 export const offersHtml = lang => {
   const [h, sub, go] = TEXT[lang];
-  return `<aside class="offers"><span class="ico">${PLAY}</span><div class="txt"><h2>${esc(h)}</h2><p>${esc(sub)}</p></div><a class="go" href="${OFFER_URL}" rel="noopener">${esc(go)} ${ARROW}</a></aside>`
+  return `<aside class="offers"><span class="ico">${PLAY}</span><div class="txt"><h2>${esc(h)}</h2><p>${esc(sub)}</p></div><a class="go" href="${OFFER_URL}" rel="sponsored nofollow noopener">${esc(go)} ${ARROW}</a></aside>`
     + `<style>
 .offers{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:18px 22px;margin-top:26px;padding:26px 28px;border-radius:20px;border:1px solid rgba(158,240,26,.45);background:radial-gradient(120% 140% at 0% 0%,rgba(158,240,26,.22),transparent 55%),linear-gradient(135deg,#17210d,#0b0f07 70%);box-shadow:0 0 0 1px rgba(158,240,26,.08),0 18px 50px -18px rgba(158,240,26,.45)}
 .offers::after{content:"";position:absolute;inset:-40% auto auto 60%;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(158,240,26,.18),transparent 65%);pointer-events:none}

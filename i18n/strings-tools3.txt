@@ -433,10 +433,10 @@ Unos 13,5 GB a 20 Mbps. El deporte a 60 fotogramas por segundo puede consumir un
 Etwa 13,5 GB bei 20 Mbit/s. Sport mit 60 Bildern pro Sekunde kann etwa 1,5-mal so viel verbrauchen.
 
 M3U Editor: Rename, Regroup and Clean a Playlist Online
-Éditeur M3U : renommer, regrouper et nettoyer une playlist en ligne
-محرر M3U: أعد تسمية قائمة التشغيل وجمّعها ونظّفها عبر الإنترنت
+Éditeur M3U en ligne : modifier et nettoyer une playlist
+محرر M3U: عدّل قائمة التشغيل ونظّفها عبر الإنترنت
 Editor M3U: renombra, reagrupa y limpia una lista en línea
-M3U-Editor: Playlist online umbenennen, gruppieren und bereinigen
+M3U-Editor: Playlist online bearbeiten und bereinigen
 
 M3U Editor
 Éditeur M3U
@@ -463,9 +463,9 @@ Sí. Se conservan la línea de cabecera y todos los atributos de los canales, co
 Ja. Die Kopfzeile und alle Senderattribute wie tvg-id und Logos bleiben erhalten. Nur Name und Gruppe, die du änderst, werden neu geschrieben.
 
 Audio Delay Test: Check Lip Sync on Your TV
-Test de décalage audio : vérifiez la synchro labiale de votre TV
+Test de décalage audio : synchro labiale de votre TV
 اختبار تأخر الصوت: تحقق من مزامنة الشفاه على تلفازك
-Test de retraso de audio: comprueba la sincronía labial de tu TV
+Test de retraso de audio: sincronía labial de tu TV
 Audioverzögerung-Test: Lippensynchronität am TV prüfen
 
 Audio Delay Test
@@ -475,10 +475,10 @@ Test de retraso de audio
 Audioverzögerung-Test
 
 Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.
-Test gratuit de synchronisation son et image. Découvrez de combien de millisecondes le son est en avance ou en retard sur l’image, et quel retard audio régler sur votre TV ou votre barre de son.
+Test gratuit de synchro son et image : mesurez le décalage en millisecondes et le retard audio à régler sur votre TV ou barre de son.
 اختبار مجاني لمزامنة الصوت والصورة. اعرف بكم ميلي ثانية يسبق الصوت الصورة أو يتأخر عنها، وما تأخير الصوت الذي تضبطه على التلفاز أو مكبر الصوت.
 Test gratis de sincronía de audio y vídeo. Descubre cuántos milisegundos se adelanta o se retrasa el sonido y qué retraso de audio poner en tu TV o barra de sonido.
-Kostenloser Audio-Video-Sync-Test. Finde heraus, wie viele Millisekunden der Ton dem Bild voraus ist oder nachhängt und welche Audioverzögerung du an TV oder Soundbar einstellst.
+Kostenloser Audio-Video-Sync-Test: Finde heraus, wie viele Millisekunden der Ton abweicht und was du an TV oder Soundbar einstellst.
 
 Why is the sound out of sync on my TV?
 Pourquoi le son est décalé sur ma TV ?
@@ -509,4 +509,3 @@ Non. Le fichier est lu et modifié par votre navigateur et ne quitte jamais votr
 لا. يقرأ متصفحك الملف ويعدّله ولا يغادر جهازك أبدًا.
 No. El archivo lo lee y edita tu navegador y nunca sale de tu dispositivo.
 Nein. Die Datei wird von deinem Browser gelesen und bearbeitet und verlässt nie dein Gerät.
-

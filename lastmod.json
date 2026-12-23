@@ -1,0 +1,742 @@
+{
+ "/guides/buffering/android-tv-box": {
+  "h": "5983ccc8d56c",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/android-tv-box": {
+  "h": "9c8ef7956665",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/android-tv-box": {
+  "h": "2775a3ca61ac",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/android-tv-box": {
+  "h": "7d0a1400d358",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/android-tv-box": {
+  "h": "1588f43c3116",
+  "d": "2026-12-19"
+ },
+ "/guides/buffering/apple-tv": {
+  "h": "9b715c3993b7",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/apple-tv": {
+  "h": "0b9b0e9af9de",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/apple-tv": {
+  "h": "9e3b8e1a9e5d",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/apple-tv": {
+  "h": "93688c6fa0ac",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/apple-tv": {
+  "h": "60ca4ee7824b",
+  "d": "2026-12-19"
+ },
+ "/guides/buffering/fire-tv-stick": {
+  "h": "918e6c75c31a",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/fire-tv-stick": {
+  "h": "d2cf971bebe8",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/fire-tv-stick": {
+  "h": "af0bd35efa36",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/fire-tv-stick": {
+  "h": "ba804a0a8cee",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/fire-tv-stick": {
+  "h": "471d4d4d6221",
+  "d": "2026-12-19"
+ },
+ "/guides/buffering/lg-tv": {
+  "h": "60b059820684",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/lg-tv": {
+  "h": "a90b1a2ea66a",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/lg-tv": {
+  "h": "f53dbf73260d",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/lg-tv": {
+  "h": "48af0e25ebfb",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/lg-tv": {
+  "h": "2be8f1fca150",
+  "d": "2026-12-19"
+ },
+ "/guides/buffering/roku": {
+  "h": "488489a51adb",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/roku": {
+  "h": "b764dd69ff73",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/roku": {
+  "h": "62d142e69b7c",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/roku": {
+  "h": "92a1dc66ed2d",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/roku": {
+  "h": "4692cc59c288",
+  "d": "2026-12-19"
+ },
+ "/guides/buffering/samsung-tv": {
+  "h": "37f6d55c7779",
+  "d": "2026-12-19"
+ },
+ "/fr/guides/buffering/samsung-tv": {
+  "h": "3336dde33939",
+  "d": "2026-12-19"
+ },
+ "/ar/guides/buffering/samsung-tv": {
+  "h": "d44bb52aaf49",
+  "d": "2026-12-19"
+ },
+ "/es/guides/buffering/samsung-tv": {
+  "h": "96b44240e151",
+  "d": "2026-12-19"
+ },
+ "/de/guides/buffering/samsung-tv": {
+  "h": "3c82317aba02",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/android-tv": {
+  "h": "3a22b5b81c6d",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/android-tv": {
+  "h": "63ef2db494f9",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/android-tv": {
+  "h": "5e3c9179e1fb",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/android-tv": {
+  "h": "b469d246b038",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/android-tv": {
+  "h": "f95daa7a27af",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/apple-tv": {
+  "h": "2c0014266146",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/apple-tv": {
+  "h": "171709dc024f",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/apple-tv": {
+  "h": "f5a85317c291",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/apple-tv": {
+  "h": "3c14f9bfc5dc",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/apple-tv": {
+  "h": "81f4f2ee5483",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/fire-tv-stick": {
+  "h": "ae6c3917f520",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/fire-tv-stick": {
+  "h": "4a1228a09759",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/fire-tv-stick": {
+  "h": "bca1b1289bbe",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/fire-tv-stick": {
+  "h": "15f1e803e255",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/fire-tv-stick": {
+  "h": "ab53ec6a0b78",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/hisense-tv": {
+  "h": "baaf978db476",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/hisense-tv": {
+  "h": "5324d251c6b4",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/hisense-tv": {
+  "h": "2b59547955b3",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/hisense-tv": {
+  "h": "862e57721ba8",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/hisense-tv": {
+  "h": "9544214a9b86",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/lg-tv": {
+  "h": "8965885fd855",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/lg-tv": {
+  "h": "d7e27f4a81bd",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/lg-tv": {
+  "h": "efc88a279471",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/lg-tv": {
+  "h": "0134a7839e95",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/lg-tv": {
+  "h": "b45e29be0a66",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/mag-box": {
+  "h": "7ea15655281b",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/mag-box": {
+  "h": "429f055cdc09",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/mag-box": {
+  "h": "e6a2c83b2eba",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/mag-box": {
+  "h": "7f6661886f87",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/mag-box": {
+  "h": "6b15536c8196",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/ps5": {
+  "h": "5c1244a3430f",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/ps5": {
+  "h": "7ee086a8436b",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/ps5": {
+  "h": "e7f745bcca98",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/ps5": {
+  "h": "a9b119fec54c",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/ps5": {
+  "h": "160912c565d4",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/roku": {
+  "h": "e37fdc8761ff",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/roku": {
+  "h": "664dce59c3b7",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/roku": {
+  "h": "d7e8c087c17b",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/roku": {
+  "h": "91bbafca0beb",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/roku": {
+  "h": "2e4649badde9",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/samsung-tv": {
+  "h": "4a71c95de608",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/samsung-tv": {
+  "h": "75ac34bce125",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/samsung-tv": {
+  "h": "2d8be10d27dc",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/samsung-tv": {
+  "h": "b70e02066e57",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/samsung-tv": {
+  "h": "1bb532e636a1",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/tcl-tv": {
+  "h": "f574ba8a5f5c",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/tcl-tv": {
+  "h": "af05cb0e2352",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/tcl-tv": {
+  "h": "86d44f545405",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/tcl-tv": {
+  "h": "f78080f46e3e",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/tcl-tv": {
+  "h": "131bad92df29",
+  "d": "2026-12-19"
+ },
+ "/guides/mac-address/xbox": {
+  "h": "65c4b1dab131",
+  "d": "2026-12-10"
+ },
+ "/fr/guides/mac-address/xbox": {
+  "h": "e26ddbc74d5b",
+  "d": "2026-12-10"
+ },
+ "/ar/guides/mac-address/xbox": {
+  "h": "7136632d443c",
+  "d": "2026-12-10"
+ },
+ "/es/guides/mac-address/xbox": {
+  "h": "65e57a3803a3",
+  "d": "2026-12-10"
+ },
+ "/de/guides/mac-address/xbox": {
+  "h": "03cacd07268d",
+  "d": "2026-12-19"
+ },
+ "/guides": {
+  "h": "9334ebfe2f3a",
+  "d": "2026-12-07"
+ },
+ "/fr/guides": {
+  "h": "d1b30b2b2bf5",
+  "d": "2026-12-07"
+ },
+ "/ar/guides": {
+  "h": "70bc383f0664",
+  "d": "2026-12-07"
+ },
+ "/es/guides": {
+  "h": "504b0e2d750b",
+  "d": "2026-12-23"
+ },
+ "/de/guides": {
+  "h": "9a1e02f4722a",
+  "d": "2026-12-07"
+ },
+ "/": {
+  "h": "05f1b24b1316",
+  "d": "2026-12-20"
+ },
+ "/fr": {
+  "h": "70397f5fd5ca",
+  "d": "2026-12-20"
+ },
+ "/ar": {
+  "h": "10fe963c460f",
+  "d": "2026-12-20"
+ },
+ "/es": {
+  "h": "161222466d6b",
+  "d": "2026-12-20"
+ },
+ "/de": {
+  "h": "f330ea7ae4fe",
+  "d": "2026-12-20"
+ },
+ "/privacy": {
+  "h": "ab7099349fba",
+  "d": "2026-12-23"
+ },
+ "/fr/privacy": {
+  "h": "82c5cc0e1eb2",
+  "d": "2026-12-23"
+ },
+ "/ar/privacy": {
+  "h": "a2d4b84acb12",
+  "d": "2026-12-23"
+ },
+ "/es/privacy": {
+  "h": "db3025d053fc",
+  "d": "2026-12-23"
+ },
+ "/de/privacy": {
+  "h": "747ce21d288e",
+  "d": "2026-12-23"
+ },
+ "/terms": {
+  "h": "deeb4a57161c",
+  "d": "2026-12-23"
+ },
+ "/fr/terms": {
+  "h": "c7556beaa7d3",
+  "d": "2026-12-23"
+ },
+ "/ar/terms": {
+  "h": "a70a40deb958",
+  "d": "2026-12-23"
+ },
+ "/es/terms": {
+  "h": "8810feea4926",
+  "d": "2026-12-23"
+ },
+ "/de/terms": {
+  "h": "2069847b7475",
+  "d": "2026-12-23"
+ },
+ "/tools/4k-vs-1080p-bitrate-calculator": {
+  "h": "6a65fcd122f7",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/4k-vs-1080p-bitrate-calculator": {
+  "h": "65c65d711cec",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/4k-vs-1080p-bitrate-calculator": {
+  "h": "56df361966dc",
+  "d": "2026-12-23"
+ },
+ "/es/tools/4k-vs-1080p-bitrate-calculator": {
+  "h": "5c9ad7325d17",
+  "d": "2026-12-23"
+ },
+ "/de/tools/4k-vs-1080p-bitrate-calculator": {
+  "h": "5b5240858da9",
+  "d": "2026-12-23"
+ },
+ "/tools/aspect-ratio-calculator": {
+  "h": "d67d1e17b728",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/aspect-ratio-calculator": {
+  "h": "8d2c4ccef9be",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/aspect-ratio-calculator": {
+  "h": "8f1df7f126a3",
+  "d": "2026-12-23"
+ },
+ "/es/tools/aspect-ratio-calculator": {
+  "h": "701c9d08a082",
+  "d": "2026-12-23"
+ },
+ "/de/tools/aspect-ratio-calculator": {
+  "h": "56727ebf5263",
+  "d": "2026-12-23"
+ },
+ "/tools/audio-video-sync-test": {
+  "h": "cb6910ca13df",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/audio-video-sync-test": {
+  "h": "c79211048130",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/audio-video-sync-test": {
+  "h": "6f3352eb0598",
+  "d": "2026-12-23"
+ },
+ "/es/tools/audio-video-sync-test": {
+  "h": "58c666d26dc4",
+  "d": "2026-12-23"
+ },
+ "/de/tools/audio-video-sync-test": {
+  "h": "2521aa24031e",
+  "d": "2026-12-23"
+ },
+ "/tools/best-streaming-device": {
+  "h": "c3df5ba068be",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/best-streaming-device": {
+  "h": "13808b44af23",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/best-streaming-device": {
+  "h": "028c801606c0",
+  "d": "2026-12-23"
+ },
+ "/es/tools/best-streaming-device": {
+  "h": "00bafd5d041f",
+  "d": "2026-12-23"
+ },
+ "/de/tools/best-streaming-device": {
+  "h": "9cf339bad048",
+  "d": "2026-12-23"
+ },
+ "/tools/football-match-time-converter": {
+  "h": "93cfe0a34818",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/football-match-time-converter": {
+  "h": "b5d6142763cd",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/football-match-time-converter": {
+  "h": "bca8f0c78c45",
+  "d": "2026-12-23"
+ },
+ "/es/tools/football-match-time-converter": {
+  "h": "f6bc38561cd0",
+  "d": "2026-12-23"
+ },
+ "/de/tools/football-match-time-converter": {
+  "h": "3e75290d682a",
+  "d": "2026-12-23"
+ },
+ "/tools/iptv-buffering-fix": {
+  "h": "94a3bcef225c",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/iptv-buffering-fix": {
+  "h": "639d4370b59a",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/iptv-buffering-fix": {
+  "h": "9c9e9e6cf7b5",
+  "d": "2026-12-23"
+ },
+ "/es/tools/iptv-buffering-fix": {
+  "h": "7c33c137aa1e",
+  "d": "2026-12-23"
+ },
+ "/de/tools/iptv-buffering-fix": {
+  "h": "20d148c878da",
+  "d": "2026-12-23"
+ },
+ "/tools/iptv-internet-speed-calculator": {
+  "h": "efa52f0a24ae",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/iptv-internet-speed-calculator": {
+  "h": "2a5a467ac2dc",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/iptv-internet-speed-calculator": {
+  "h": "c9e290ee64b0",
+  "d": "2026-12-23"
+ },
+ "/es/tools/iptv-internet-speed-calculator": {
+  "h": "c8705e23fe2b",
+  "d": "2026-12-23"
+ },
+ "/de/tools/iptv-internet-speed-calculator": {
+  "h": "01cf77c5d077",
+  "d": "2026-12-23"
+ },
+ "/tools/m3u-editor": {
+  "h": "dd155d47c70d",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/m3u-editor": {
+  "h": "fc48ec74cf52",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/m3u-editor": {
+  "h": "f1771dd6f36a",
+  "d": "2026-12-23"
+ },
+ "/es/tools/m3u-editor": {
+  "h": "3d6556bafc95",
+  "d": "2026-12-23"
+ },
+ "/de/tools/m3u-editor": {
+  "h": "74c50a72f5aa",
+  "d": "2026-12-23"
+ },
+ "/tools/m3u-playlist-checker": {
+  "h": "ffc4e367a294",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/m3u-playlist-checker": {
+  "h": "7ec862222b13",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/m3u-playlist-checker": {
+  "h": "8dc0d8880e50",
+  "d": "2026-12-23"
+ },
+ "/es/tools/m3u-playlist-checker": {
+  "h": "0d5869dd24d3",
+  "d": "2026-12-23"
+ },
+ "/de/tools/m3u-playlist-checker": {
+  "h": "0b06696516ec",
+  "d": "2026-12-23"
+ },
+ "/tools/mac-address-formatter": {
+  "h": "9f37ccb20b8c",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/mac-address-formatter": {
+  "h": "72b17efc00ba",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/mac-address-formatter": {
+  "h": "dad1c4d93486",
+  "d": "2026-12-23"
+ },
+ "/es/tools/mac-address-formatter": {
+  "h": "1e61a247b98a",
+  "d": "2026-12-23"
+ },
+ "/de/tools/mac-address-formatter": {
+  "h": "8a23925e7b75",
+  "d": "2026-12-23"
+ },
+ "/tools/mbps-to-mbs-converter": {
+  "h": "b6d261504513",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/mbps-to-mbs-converter": {
+  "h": "ddde34a338a1",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/mbps-to-mbs-converter": {
+  "h": "877628940bfd",
+  "d": "2026-12-23"
+ },
+ "/es/tools/mbps-to-mbs-converter": {
+  "h": "c300639d69c9",
+  "d": "2026-12-23"
+ },
+ "/de/tools/mbps-to-mbs-converter": {
+  "h": "742e6cb1ea68",
+  "d": "2026-12-23"
+ },
+ "/tools/ping-test": {
+  "h": "4188c0b33af0",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/ping-test": {
+  "h": "da6dcc9478a4",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/ping-test": {
+  "h": "343243dfe5b9",
+  "d": "2026-12-23"
+ },
+ "/es/tools/ping-test": {
+  "h": "43f710823692",
+  "d": "2026-12-23"
+ },
+ "/de/tools/ping-test": {
+  "h": "328af6205adf",
+  "d": "2026-12-23"
+ },
+ "/tools/screen-test": {
+  "h": "bc35e5a9cbc0",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/screen-test": {
+  "h": "b5bdef73287b",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/screen-test": {
+  "h": "a5d1a231f3b5",
+  "d": "2026-12-23"
+ },
+ "/es/tools/screen-test": {
+  "h": "c66bc9771482",
+  "d": "2026-12-23"
+ },
+ "/de/tools/screen-test": {
+  "h": "25c6fbfb961a",
+  "d": "2026-12-23"
+ },
+ "/tools/tv-size-calculator": {
+  "h": "118359653152",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/tv-size-calculator": {
+  "h": "69638c846519",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/tv-size-calculator": {
+  "h": "f424b1d44b31",
+  "d": "2026-12-23"
+ },
+ "/es/tools/tv-size-calculator": {
+  "h": "3a031aca800f",
+  "d": "2026-12-23"
+ },
+ "/de/tools/tv-size-calculator": {
+  "h": "f54abbeebb33",
+  "d": "2026-12-23"
+ },
+ "/tools/what-is-my-screen-resolution": {
+  "h": "1761ba25fa1a",
+  "d": "2026-12-23"
+ },
+ "/fr/tools/what-is-my-screen-resolution": {
+  "h": "34100b325cc5",
+  "d": "2026-12-23"
+ },
+ "/ar/tools/what-is-my-screen-resolution": {
+  "h": "9ba569edbe3c",
+  "d": "2026-12-23"
+ },
+ "/es/tools/what-is-my-screen-resolution": {
+  "h": "0d2230b77006",
+  "d": "2026-12-23"
+ },
+ "/de/tools/what-is-my-screen-resolution": {
+  "h": "301ddeadebb4",
+  "d": "2026-12-23"
+ },
+ "/tools": {
+  "h": "ab8bf293b294",
+  "d": "2026-12-10"
+ },
+ "/fr/tools": {
+  "h": "8813cd27e8d3",
+  "d": "2026-12-10"
+ },
+ "/ar/tools": {
+  "h": "14caffe148b9",
+  "d": "2026-12-10"
+ },
+ "/es/tools": {
+  "h": "fe964be9dee4",
+  "d": "2026-12-10"
+ },
+ "/de/tools": {
+  "h": "28f541056fc1",
+  "d": "2026-12-10"
+ }
+}

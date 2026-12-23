@@ -587,7 +587,7 @@ Manchmal. Schnell wechselnde Farben eine Weile laufen zu lassen, kann einen hän
 Aspect Ratio Calculator: Simplify and Resize
 Calculateur de ratio d’image : simplifier et redimensionner
 حاسبة نسبة العرض إلى الارتفاع: التبسيط وتغيير الحجم
-Calculadora de relación de aspecto: simplificar y redimensionar
+Calculadora de relación de aspecto (16:9, 21:9, 4:3)
 Seitenverhältnis-Rechner: kürzen und skalieren
 
 Aspect Ratio Calculator
@@ -627,7 +627,7 @@ No exactamente. La mayoría de pantallas ultrapanorámicas son 2560 × 1080 (64:
 Nicht ganz. Die meisten Ultrawide-Bildschirme haben 2560 × 1080 (64:27) oder 3440 × 1440 (43:18). Beide werden als 21:9 verkauft.
 
 Mbps to MB/s Converter and Download Time Calculator
-Convertisseur Mbps en Mo/s et calcul du temps de téléchargement
+Convertisseur Mbps en Mo/s et temps de téléchargement
 محوّل Mbps إلى MB/s وحاسبة وقت التنزيل
 Conversor de Mbps a MB/s y calculadora de tiempo de descarga
 Mbit/s-in-MB/s-Umrechner und Downloadzeit-Rechner
@@ -663,9 +663,9 @@ Unos 5 minutos y 20 segundos en teoría, algo más en la práctica.
 Theoretisch etwa 5 Minuten 20 Sekunden, in der Praxis etwas länger.
 
 TV Size Calculator: Viewing Distance and Wall Height
-Calculateur de taille de TV : distance de vision et hauteur au mur
+Taille de TV : calculateur de distance et de hauteur
 حاسبة حجم التلفاز: مسافة المشاهدة وارتفاع التثبيت
-Calculadora de tamaño de TV: distancia de visión y altura en la pared
+Calculadora de tamaño de TV: pulgadas y distancia
 TV-Größenrechner: Sitzabstand und Wandhöhe
 
 TV Size Calculator
@@ -703,4 +703,3 @@ Placez le centre de l’écran à hauteur de vos yeux en position assise, souven
 اجعل مركز الشاشة بمستوى عينيك وأنت جالس، وغالبًا ما يكون ذلك بين 100 و110 سم من الأرض.
 Pon el centro de la pantalla a la altura de tus ojos sentado, normalmente entre 100 y 110 cm del suelo.
 Setze die Bildschirmmitte auf deine Augenhöhe im Sitzen, meist etwa 100 bis 110 cm über dem Boden.
-

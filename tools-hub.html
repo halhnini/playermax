@@ -17,7 +17,7 @@ body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
 .band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .in{max-width:1080px;margin:0 auto}
 h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(2rem,4.6vw,3rem)} h2{font-size:clamp(1.5rem,3vw,2rem)} h3{font-size:1.1rem}
+h1{font-size:clamp(2rem,4.6vw,3rem)} h2{font-size:clamp(1.5rem,3vw,2rem)} h3,h2.sub{font-size:1.1rem}
 p{margin:0}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -170,7 +170,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
           <label><input type="radio" name="others" value="no"><span>No, mostly me</span></label>
         </div></fieldset>
       </form>
-      <div class="out" aria-live="polite"><h3>Most likely causes</h3><div id="buf-out" style="display:grid;gap:10px"></div></div>
+      <div class="out" aria-live="polite"><h2 class="sub">Most likely causes</h2><div id="buf-out" style="display:grid;gap:10px"></div></div>
     </div>
   </section>
 
@@ -217,7 +217,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <div class="out" aria-live="polite" id="mac-out"></div>
       </div>
       <div class="out">
-        <h3>Where to find it</h3>
+        <h2 class="sub">Where to find it</h2>
         <div class="tablewrap"><table>
           <thead><tr><th>Device</th><th>Path</th></tr></thead>
           <tbody>
@@ -380,7 +380,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <div class="kv" id="res-kv"></div>
       </div>
       <div class="out">
-        <h3>Common resolutions</h3>
+        <h2 class="sub">Common resolutions</h2>
         <div class="tablewrap"><table>
           <thead><tr><th>Name</th><th>Pixels</th></tr></thead>
           <tbody>
@@ -471,7 +471,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 </div>
 </main>
 
-<footer class="band"><div class="in"><span>iptvplayermax is a media player. It does not provide, sell or include any channels or content.</span><span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></span></div></footer>
+<footer class="band"><div class="in"><span>iptvplayplus offers free tools and guides. It does not host or provide any channels or content.</span><span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></span></div></footer>
 
 <script>
 const $ = id => document.getElementById(id);

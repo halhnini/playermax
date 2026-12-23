@@ -86,6 +86,18 @@ const PAGES = {
           ["Where is the audio delay setting?", "Usually called AV sync, lip sync or audio delay, in the sound settings of the TV, soundbar or receiver. Many TVs also offer automatic lip sync over HDMI eARC."]] }
 };
 const IDS = Object.keys(PAGES);
+// 4 related tools per page, by topic; the hub and homepage list all of them
+const RELATED = {
+  "buffering": ["ping", "bandwidth", "mbps", "device"], "bandwidth": ["mbps", "bitrate", "ping", "buffering"],
+  "m3u": ["m3u-editor", "mac", "buffering", "bandwidth"], "mac": ["m3u", "m3u-editor", "device", "buffering"],
+  "match-times": ["buffering", "bandwidth", "tv", "device"], "device": ["tv", "bandwidth", "screen", "mac"],
+  "ping": ["mbps", "bandwidth", "buffering", "avsync"], "screen": ["resolution", "avsync", "aspect", "tv"],
+  "aspect": ["resolution", "tv", "screen", "bitrate"], "mbps": ["bandwidth", "ping", "bitrate", "buffering"],
+  "tv": ["aspect", "resolution", "screen", "device"], "resolution": ["aspect", "screen", "tv", "bitrate"],
+  "bitrate": ["bandwidth", "mbps", "resolution", "tv"], "m3u-editor": ["m3u", "mac", "buffering", "device"],
+  "avsync": ["screen", "ping", "tv", "device"]
+};
+console.assert(IDS.every(id => RELATED[id]?.length === 4 && RELATED[id].every(r => r !== id && PAGES[r])), "related tools");
 
 // ---- pieces from the source
 const css = between(src, "<style>", "</style>") + `
@@ -156,7 +168,8 @@ ${sections[id]}
 ${p.faq.map(([q, a]) => `<div><h2>${q}</h2><p>${a}</p></div>`).join("\n")}
 </section>
 <section class="more" aria-labelledby="more-h"><h2 id="more-h">More free tools</h2>
-<nav class="grid" aria-label="Other tools">${IDS.filter(x => x !== id).map(x => cardLink(x)).join("")}</nav></section>
+<nav class="grid" aria-label="Other tools">${RELATED[id].map(x => cardLink(x)).join("")}</nav>
+<p><a href="/tools">Open the free tools</a></p></section>
 ` + tail);
 }
 
@@ -165,7 +178,7 @@ const hero = src.match(/<section class="hero">[\s\S]*?<\/section>/)[0];
 const redirect = `<script>{const m=${JSON.stringify(Object.fromEntries(IDS.map(id => [id, PAGES[id].slug])))}[location.hash.slice(1)];if(m)location.replace("/tools/"+m);}</script>`;
 const hubLd = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Free Streaming Tools", url: DOMAIN + "/tools",
   mainEntity: { "@type": "ItemList", itemListElement: IDS.map((id, i) => ({ "@type": "ListItem", position: i + 1, name: PAGES[id].title, url: `${DOMAIN}/tools/${PAGES[id].slug}` })) } }];
-writeFileSync("public/tools.html", head("Free Streaming Tools", "Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.", "/tools", hubLd)
+writeFileSync("public/tools.html", head("Free Streaming Tools", "Fifteen free tools to fix buffering, size your connection, check an M3U playlist, format a MAC address, convert match times and pick a device.", "/tools", hubLd)
   .replace("</head>", redirect + "\n</head>") + `
 ${hero}
 <nav class="grid" aria-label="Tools">${IDS.map(id => cardLink(id)).join("")}</nav>

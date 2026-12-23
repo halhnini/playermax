@@ -3,7 +3,7 @@
 Device Guides: MAC Address and Buffering Fixes
 Guides appareils : adresse MAC et solutions au buffering
 أدلة الأجهزة: عنوان MAC وحلول التقطيع
-Guías por dispositivo: dirección MAC y soluciones al buffering
+Guías por dispositivo: dirección MAC y buffering
 Geräte-Anleitungen: MAC-Adresse finden und Ruckeln beheben
 
 Step-by-step guides for Samsung, LG, Fire TV, Android TV, Apple TV, Roku and more: find the MAC address and stop buffering.
@@ -49,10 +49,10 @@ Encuentra la dirección MAC en
 Finde die MAC-Adresse auf
 
  in 30 seconds: the exact menu path for each model, plus a free checker that formats it for your player app.
- en 30 secondes : le chemin exact dans les menus pour chaque modèle, et un vérificateur gratuit qui la formate pour votre application.
+ en 30 secondes : le chemin exact dans les menus, modèle par modèle, et un vérificateur gratuit.
  في 30 ثانية: المسار الدقيق في القوائم لكل طراز، وأداة مجانية تنسّقه لتطبيق المشغل.
- en 30 segundos: la ruta exacta del menú para cada modelo y un verificador gratuito que le da formato para tu app.
- in 30 Sekunden: der genaue Menüpfad für jedes Modell und ein kostenloser Prüfer, der sie für deine Player-App formatiert.
+ en 30 segundos: la ruta exacta del menú para cada modelo y un verificador gratuito.
+ in 30 Sekunden: der genaue Menüpfad für jedes Modell und ein kostenloser Prüfer.
 
 Where is the MAC address on
 Où se trouve l’adresse MAC sur

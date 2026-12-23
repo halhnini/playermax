@@ -6,7 +6,7 @@ Support: WhatsApp +212 714 910 780.
 
 ## Free tools
 
-- [Free Streaming Tools | iptvplayplus](https://iptvplayplus.com/tools): Fifteen free tools to fix buffering, size your internet connection, check an M3U playlist, format a MAC address, convert match times and pick a streaming device.
+- [Free Streaming Tools | iptvplayplus](https://iptvplayplus.com/tools): Fifteen free tools to fix buffering, size your connection, check an M3U playlist, format a MAC address, convert match times and pick a device.
 - [4K vs 1080p: Bitrate and Data Calculator | iptvplayplus](https://iptvplayplus.com/tools/4k-vs-1080p-bitrate-calculator): Compare 4K and 1080p streaming: typical bitrate, GB per hour, data for a film or match, and the internet speed you need. Free calculator.
 - [Aspect Ratio Calculator: Simplify and Resize | iptvplayplus](https://iptvplayplus.com/tools/aspect-ratio-calculator): Free aspect ratio calculator. Turn any width and height into a ratio like 16:9 and find the new height for any width without stretching the picture.
 - [Audio Delay Test: Check Lip Sync on Your TV | iptvplayplus](https://iptvplayplus.com/tools/audio-video-sync-test): Free audio and video sync test. Find how many milliseconds your sound is ahead of or behind the picture and what audio delay to set on your TV or soundbar.
@@ -47,6 +47,5 @@ Support: WhatsApp +212 714 910 780.
 ## Site
 
 - [Free Streaming Tools and Device Guides | iptvplayplus](https://iptvplayplus.com/): 15 free tools and 17 device guides to fix buffering, check your internet speed, edit M3U playlists and find the MAC address on your TV. No sign-up.
-- [Privacy Policy | iptvplayplus](https://iptvplayplus.com/privacy): What personal data iptvplayplus collects, why, how long we keep it and how to delete it.
-- [Refund Policy | iptvplayplus](https://iptvplayplus.com/refund): Full refund within 10 days of purchase. How to ask for it and how long it takes.
-- [Terms of Service | iptvplayplus](https://iptvplayplus.com/terms): The rules that apply when you subscribe to iptvplayplus: plans, payment, use of the service, refunds and support.
+- [Privacy Policy | iptvplayplus](https://iptvplayplus.com/privacy): What data iptvplayplus.com handles, what stays in your browser, and how to ask for deletion.
+- [Terms of Service | iptvplayplus](https://iptvplayplus.com/terms): The rules for using the free streaming tools and device guides on iptvplayplus.com.
